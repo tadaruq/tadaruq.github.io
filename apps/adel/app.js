@@ -12,12 +12,11 @@
     return h ? h + ':' + pad2(m) + ':' + pad2(s) : m + ':' + pad2(s);
   }
   function dur(sec) { // مدة التلاوة: من غير صفر في الأول
-    return hms(sec);
+    return ar(hms(sec));
   }
   function hoursMin(sec) {
-    var h = Math.floor(sec / 3600), m = Math.round((sec % 3600) / 60);
-    if (m === 60) { h++; m = 0; }
-    return h + ' س ' + m + ' د';
+    var h = Math.floor(sec / 3600), m = Math.floor((sec % 3600) / 60);
+    return ar(h) + ' س ' + ar(m) + ' د';
   }
   function norm(s) {
     return (s || '')
@@ -149,8 +148,9 @@
       audioEl.addEventListener('timeupdate', function () { P.pos = audioEl.currentTime; P.dur = audioEl.duration || P.dur; syncPlayer(); });
       audioEl.addEventListener('play', function () { P.playing = true; syncPlayer(); syncMini(); });
       audioEl.addEventListener('pause', function () { P.playing = false; syncPlayer(); syncMini(); });
+      audioEl.addEventListener('playing', function () { P.loading = false; syncPlayer(); syncMini(); });
       audioEl.addEventListener('ended', function () { onFinish(); });
-      audioEl.addEventListener('error', function () { toast('الملف الصوتي مش متاح دلوقتي.'); });
+      audioEl.addEventListener('error', function () { P.loading = false; P.playing = false; syncPlayer(); syncMini(); toast('الملف الصوتي مش متاح دلوقتي.'); });
     }
     return audioEl;
   }
@@ -195,6 +195,7 @@
       if (!q.length) return;
       P.queue = tracksOf(D.series[0].id); playAt(0); return;
     }
+    if (directUrl(t) && !(P.mode === 'file' && audioEl && audioEl.src)) { playAt(P.i); return; }
     if (P.mode === 'file') {
       var a = ensureAudio();
       if (a.paused) { var pr = a.play(); if (pr && pr.catch) pr.catch(function () {}); } else a.pause();
@@ -275,6 +276,33 @@
     return all.slice(0, 4);
   }
 
+  function seriesHeardSeconds(id) {
+    var sum = 0;
+    tracksOf(id).forEach(function (t) { if ((S.pos[t.id] || 0) > (t.dur || 0) * 0.95) sum += (t.dur || 0); });
+    return sum;
+  }
+
+  function mostListened() {
+    var order = {};
+    D.series.forEach(function (s, i) { order[s.id] = i; });
+    return D.series.slice().sort(function (a, b) {
+      var d = seriesHeardSeconds(b.id) - seriesHeardSeconds(a.id);
+      if (d !== 0) return d;
+      return order[a.id] - order[b.id];
+    });
+  }
+
+  function mostHTML() {
+    if (!D.series.length) return '';
+    var h = '<div class="sect"><div class="hd"><b>الأكثر استماعًا</b><span></span></div><div class="most">';
+    mostListened().forEach(function (s) {
+      var art = cov(s.id);
+      h += '<button class="mcard" data-series="' + s.id + '">' + art +
+        '<b>' + esc(s.name) + '</b><span class="mt"><i>' + ar(tracksOf(s.id).length) + ' تلاوة</i><em>' + hoursMin(seriesSeconds(s.id)) + '</em></span></button>';
+    });
+    return h + '</div></div>';
+  }
+
   function recentHTML() {
     var rec = recentList();
     if (!rec.length) return '';
@@ -304,23 +332,10 @@
     var h = '';
     h += '<div class="top"><a class="icb" href="#/about" aria-label="عن التطبيق"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.6v.1"/></svg></a>' +
       '<div class="ttl">الرئيسية</div><div class="icb spacer"></div></div>';
-    h += '<div class="greet"><div class="tx"><div class="hi">أهلًا بك</div><div class="nm">الشيخ محمد عادل إبراهيم</div></div>' +
+    var totalSec = D.tracks.reduce(function (a, t) { return a + (t.dur || 0); }, 0);
+    h += '<div class="greet"><div class="tx"><div class="hi">أهلًا بك</div><div class="nm">الشيخ محمد عادل إبراهيم</div>' +
+      '<div class="gstats">' + ar(D.tracks.length) + ' تلاوة · ' + ar(D.series.length) + ' قوائم · ' + hoursMin(totalSec) + '</div></div>' +
       '<img src="img/khatma-1445-avatar.jpg" alt=""></div>';
-
-    var lastT = S.lastId ? byId[S.lastId] : null;
-    if (lastT) {
-      var ls = seriesInfo(lastT.series) || { name: '' };
-      h += '<button class="hero" data-play="' + esc(lastT.id) + '">' + cov(lastT.series) +
-        '<span class="htx"><i>كمّل من حيث وقفت</i><b>' + displayTitleHTML(lastT) + '</b>' +
-        '<span>' + esc(ls.name) + '</span></span>' +
-        '<span class="hplay"><svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></svg></span></button>';
-    } else if (heroS) {
-      var hc = tracksOf(heroS.id).length;
-      h += '<button class="hero" data-series="' + heroS.id + '">' + cov(heroS.id) +
-        '<span class="htx"><i>ابدأ من هنا</i><b>' + esc(heroS.name) + '</b>' +
-        '<span>' + ar(hc) + ' تلاوة · ' + hoursMin(seriesSeconds(heroS.id)) + '</span></span>' +
-        '<span class="hplay"><svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></svg></span></button>';
-    }
 
     h += '<div class="sect lists"><div class="hd"><b>القوائم</b><span>' + ar(D.series.length) + '</span></div>';
     ranked.forEach(function (s, i) {
@@ -328,7 +343,7 @@
       var heard = 0;
       list.forEach(function (t) { if ((S.pos[t.id] || 0) > (t.dur || 0) * 0.95) heard += (t.dur || 0); });
       var pct = total ? Math.min(1, heard / total) : 0;
-      h += '<button class="trk" data-series="' + s.id + '"><span class="n">' + ar(i + 1) + '</span>' +
+      h += '<button class="trk" data-series="' + s.id + '">' + cov(s.id, 'sm') +
         '<span class="tx"><b>' + esc(s.name) + '</b><span>' + ar(list.length) + ' تلاوة' +
         (pct > 0.005 ? ' · اكتمل ' + ar(Math.round(pct * 100)) + '٪' : '') + '</span></span>' +
         '<span class="dur">' + hoursMin(total) + '</span>' +
@@ -337,6 +352,7 @@
     h += '</div>';
 
     h += recentHTML();
+    h += mostHTML();
     h += '<a class="sheikhrow" href="#/sheikh">' +
       '<img src="img/khatma-1445-avatar.jpg" alt="">' +
       '<span class="stx"><b>عن الشيخ محمد عادل إبراهيم</b><span>صورته وقوائمه ومصادر التلاوات</span></span>' +
@@ -346,7 +362,7 @@
       '<div class="it"><span class="lbl">عدد القوائم</span><span class="val">' + ar(D.series.length) + '</span></div>' +
       '<div class="it"><span class="lbl">إجمالي المدد</span><span class="val">' + hoursMin(D.tracks.reduce(function (a, t) { return a + (t.dur || 0); }, 0)) + '</span></div>' +
       '</div>';
-    h += '<div class="note">المصدر: قوائم «تدارُك» على ساوند كلاود · التطبيق بلا إعلانات</div>';
+    h += '<div class="note">المصدر: أرشيف الإنترنت · وقوائم «تدارُك» على ساوند كلاود · التطبيق بلا إعلانات</div>';
     return h;
   }
 
@@ -377,7 +393,7 @@
 
     h += '<div class="titles"><h1>' + displayTitleHTML(t) + '</h1><div class="sub2">' + esc(s.name) + ' · ' + ar(idx + 1) + ' من ' + ar(n) + '</div></div>';
 
-    h += '<div class="wavewrap"><div class="times"><span class="tot">' + hms(t.dur || total) + '</span><span class="sep">/</span><span class="el">' + hms(P.pos) + '</span></div>' +
+    h += '<div class="wavewrap"><div class="times"><span class="tot">' + ar(hms(t.dur || total)) + '</span><span class="sep">/</span><span class="el">' + ar(hms(P.pos)) + '</span></div>' +
       '<div class="wave" data-act="seek">' + waveBars(pct) + '</div></div>';
 
     h += '<div class="ctl">' +
@@ -490,12 +506,12 @@
   }
 
   function viewAbout() {
-    var v = '١٫٠٫٠';
+    var v = '١٫٠٫١';
     return '<div class="top">' + BACK +
       '<div class="ttl">عن التطبيق</div><div class="icb spacer"></div></div>' +
       '<div class="h1">تلاوات الشيخ محمد عادل إبراهيم</div>' +
       '<div class="set" style="margin-top:14px">' +
-      '<div class="it"><span class="lbl">المصدر</span><span class="val">قوائم «تدارُك» على ساوند كلاود</span></div>' +
+      '<div class="it"><span class="lbl">المصدر</span><span class="val">أرشيف الإنترنت · قوائم «تدارُك» على ساوند كلاود</span></div>' +
       '<div class="it"><span class="lbl">عدد التلاوات</span><span class="val">' + ar(D.tracks.length) + '</span></div>' +
       '<div class="it"><span class="lbl">إجمالي المدد</span><span class="val">' + hoursMin(D.tracks.reduce(function (a, t) { return a + t.dur; }, 0)) + '</span></div>' +
       '<div class="it"><span class="lbl">إعلانات</span><span class="val">مفيش</span></div>' +
@@ -508,22 +524,22 @@
     var h = '<div class="top">' + BACK + '<div class="ttl">الإعدادات</div><div class="icb spacer"></div></div>';
     h += '<div class="set">';
     if (anyDirect()) {
-      h += '<div class="it"><span class="lbl">السرعة الافتراضية</span><span class="seg">';
+      h += '<div class="it segrow"><span class="lbl">السرعة الافتراضية</span><span class="seg">';
       [0.75, 1, 1.25, 1.5, 2].forEach(function (v) {
         h += '<button data-speed="' + v + '" class="' + (S.speed === v ? 'on' : '') + '">' + speedLabel(v) + '</button>';
       });
       h += '</span></div>';
     }
-    h += '<div class="it"><span class="lbl">مؤقت النوم</span><span class="seg">';
+    h += '<div class="it segrow"><span class="lbl">مؤقت النوم</span><span class="seg">';
     [0, 15, 30, 60].forEach(function (m) {
       var on = (sleepEnd && m === sleepMins) || (!sleepEnd && m === 0);
-      h += '<button data-sleep="' + m + '" class="' + (on ? 'on' : '') + '">' + (m ? m + ' د' : 'مقفول') + '</button>';
+      h += '<button data-sleep="' + m + '" class="' + (on ? 'on' : '') + '">' + (m ? ar(m) + ' د' : 'مقفول') + '</button>';
     });
     h += '</span></div>';
     h += '<div class="it"><span class="lbl">اتسمعت قريبًا</span><button class="val" data-act="clear-recent">مسح</button></div>';
-    h += '<div class="it"><span class="lbl">المفضلة</span><span class="val">' + ar(S.fav.length) + '</span></div>';
+    h += '<div class="it"><span class="lbl">المفضلة</span><span class="val">' + (S.fav.length ? ar(S.fav.length) : 'مفيش') + '</span></div>';
     h += '</div>';
-    h += '<div class="set"><div class="it"><span class="lbl">النسخة</span><span class="val">١٫٠٫٠</span></div>' +
+    h += '<div class="set"><div class="it"><span class="lbl">النسخة</span><span class="val">١٫٠٫١</span></div>' +
       '<div class="it"><span class="lbl">عدد التلاوات</span><span class="val">' + ar(D.tracks.length) + '</span></div>' +
       '<div class="it"><span class="lbl">إجمالي المدد</span><span class="val">' + hoursMin(D.tracks.reduce(function (a, t) { return a + (t.dur || 0); }, 0)) + '</span></div>' +
       '<div class="it"><span class="lbl">آخر تحديث للملف</span><span class="val">' + esc(arDate(D.updated)) + '</span></div></div>';
@@ -531,7 +547,7 @@
     h += '<div class="sect quiet" style="margin-top:16px"><div class="hd"><b>المصادر</b><span></span></div>';
     D.series.forEach(function (s2) {
       h += '<a class="trk" href="' + esc(s2.url) + '" target="_blank" rel="noopener"><span class="tx"><b>' + esc(s2.name) + '</b>' +
-        '<span>قائمة على ساوند كلاود</span></span><span class="dur">' + ar(s2.count) + ' تلاوة</span></a>';
+        '<span>أرشيف الإنترنت · ساوند كلاود</span></span><span class="dur">' + ar(s2.count) + ' تلاوة</span></a>';
     });
     h += '</div>';
 
@@ -731,8 +747,8 @@
     var t = track(); if (!t) return;
     var total = P.dur || t.dur || 0, pct = total ? Math.min(1, P.pos / total) : 0;
     var elx = wrap.querySelector('.times .el'), totx = wrap.querySelector('.times .tot');
-    if (elx) elx.textContent = hms(P.pos);
-    if (totx) totx.textContent = hms(t.dur || total);
+    if (elx) elx.textContent = ar(hms(P.pos));
+    if (totx) totx.textContent = ar(hms(t.dur || total));
     var bars = wrap.querySelectorAll('.wave i');
     var played = pct > 0 ? Math.max(1, Math.round(bars.length * pct)) : 0;
     bars.forEach(function (b, i) { b.classList.toggle('p', i < played); });
