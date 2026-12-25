@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta name="robots" content="noindex">
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/apps/jaber/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="دروس الشيخ جابر عبد الحميد رحمه الله — أرشيف كامل من ٢٠١٣ إلى ٢٠٢٦">
+
+  <!--
+    Uncomment the tag below to lay the app out underneath the parts of the
+    screen that the device obstructs, such as a display cutout, the rounded
+    corners of the screen, or a home indicator.
+
+    Without it, the browser keeps the app clear of them, and `SafeArea` and
+    `MediaQuery.paddingOf` report no padding. With it, the app covers the whole
+    screen, and it is up to the app to keep its own content out of the way,
+    which is what `SafeArea` is for.
+  -->
+  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> -->
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="الشيخ جابر عبدالحميد">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>الشيخ جابر عبدالحميد</title>
+  <meta name="theme-color" content="#F8F3EA">
+  <link rel="manifest" href="manifest.json">
+  <style>
+    html, body { margin: 0; padding: 0; background: #F8F3EA; height: 100%; }
+    #splash {
+      position: fixed; inset: 0; background: #F8F3EA;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 18px; transition: opacity .35s ease; z-index: 9;
+    }
+    #splash img {
+      width: 132px; height: 132px; border-radius: 50%;
+      box-shadow: 0 10px 26px rgba(30,36,56,.16); background: #F8F3EA;
+    }
+    #splash .nm { font-family: "Amiri", "Scheherazade New", serif; font-size: 20px; color: #1E2438; font-weight: 700; }
+    #splash .sb { font-size: 12px; color: #7C7F8A; }
+  </style>
+</head>
+<body>
+  <script>
+  /* بيانات المستخدم الجاية من اللينك القديم: تتكتب مرة واحدة، ومن غير ما تمسح حاجة موجودة */
+  (function(){
+    if(location.hash.indexOf('#m=')!==0)return;
+    var K={"flutter.gaber.last":"S","flutter.gaber.pos":"S","flutter.gaber.favs":"L","flutter.gaber.sibha.n":"N","flutter.gaber.sibha.t":"N","flutter.ac_on":"B","flutter.ac_wifi_only":"B"};
+    function ok(t,r){if(typeof r!=='string'||r.length>300000)return false;var v=JSON.parse(r);
+      return t==='J'||(t==='L'?Array.isArray(v)&&v.every(function(x){return typeof x==='string'}):t==='N'?typeof v==='number':t==='B'?typeof v==='boolean':typeof v==='string')}
+    try{
+      var d=JSON.parse(decodeURIComponent(location.hash.slice(3)));
+      Object.keys(K).forEach(function(k){
+        try{if(Object.prototype.hasOwnProperty.call(d,k)&&ok(K[k],d[k])&&localStorage.getItem(k)===null)localStorage.setItem(k,d[k])}catch(e){}
+      });
+    }catch(e){}
+    history.replaceState(null,'',location.pathname+location.search);
+  })();
+  </script>
+  <!-- شاشة فتح الويب: صورة الشيخ على خلفية التطبيق، بتتشال أول ما فلاتر يرسم أول إطار -->
+  <div id="splash">
+    <img src="icons/Icon-512.png" alt="الشيخ جابر عبد الحميد">
+    <div class="nm">الشيخ جابر عبد الحميد</div>
+    <div class="sb">دروس ومصحف مرتل</div>
+  </div>
+  <script>
+    (function () {
+      function kill() {
+        var s = document.getElementById('splash');
+        if (!s) return;
+        s.style.opacity = '0';
+        setTimeout(function () { if (s && s.parentNode) s.parentNode.removeChild(s); }, 400);
+      }
+      window.addEventListener('flutter-first-frame', kill);
+      setTimeout(kill, 9000);
+    })();
+  </script>
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <script>
+window.__errs=[];
+window.addEventListener('error',function(e){try{window.__errs.push((e.message||'')+' @ '+(e.filename||'')+':'+(e.lineno||''));}catch(_){}});
+window.addEventListener('unhandledrejection',function(e){try{window.__errs.push('rej:'+((e.reason&&(e.reason.stack||e.reason.message))||e.reason));}catch(_){}});
+(function(){var ce=console.error;console.error=function(){try{window.__errs.push('cerr:'+Array.prototype.map.call(arguments,String).join(' '));}catch(_){}ce.apply(console,arguments);};})();
+</script>
+<script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

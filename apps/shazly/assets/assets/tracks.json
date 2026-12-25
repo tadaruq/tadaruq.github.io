@@ -1,0 +1,1086 @@
+{
+ "version": 1,
+ "app": "com.tadaruq.shazly",
+ "generated": "2026-11-30",
+ "sections": [
+  {
+   "id": "khutab",
+   "title": "خطب",
+   "tracks": [
+    {
+     "id": 1,
+     "title": "خطبة العيد",
+     "url": "https://soundcloud.com/tadaruq/h4gzrxlxv1ho",
+     "duration": 736,
+     "source": "soundcloud"
+    },
+    {
+     "id": 2,
+     "title": "خطبة بدون عنوان",
+     "url": "https://soundcloud.com/tadaruq/lq7oybzabaqn",
+     "duration": 1815,
+     "source": "soundcloud"
+    },
+    {
+     "id": 3,
+     "title": "خطبة عن النبي صلى الله عليه وسلم",
+     "url": "https://soundcloud.com/tadaruq/ujwyodullfnd",
+     "duration": 1283,
+     "source": "soundcloud"
+    },
+    {
+     "id": 4,
+     "title": "خطبة عيد الفطر 1446 هـ",
+     "url": "https://soundcloud.com/tadaruq/1446a1",
+     "duration": 605,
+     "source": "soundcloud"
+    },
+    {
+     "id": 5,
+     "title": "خطبة عيد الفطر 1447 هـ",
+     "url": "https://soundcloud.com/tadaruq/1447a2",
+     "duration": 1063,
+     "source": "soundcloud"
+    }
+   ]
+  },
+  {
+   "id": "mawasim",
+   "title": "رمضان والعشر والمواسم",
+   "tracks": [
+    {
+     "id": 6,
+     "title": "آثار رحمة الله في تشريع الصيام",
+     "url": "https://soundcloud.com/tadaruq/0a0mmeuzr6wt",
+     "duration": 1738,
+     "source": "soundcloud"
+    },
+    {
+     "id": 7,
+     "title": "اعتناء العبد بقلبه في رمضان",
+     "url": "https://soundcloud.com/tadaruq/3u4u129zeg9v",
+     "duration": 1929,
+     "source": "soundcloud"
+    },
+    {
+     "id": 8,
+     "title": "الأسباب العشرة لرفع العذاب عن العبد",
+     "url": "https://soundcloud.com/tadaruq/3sq9rih9u53b",
+     "duration": 1499,
+     "source": "soundcloud"
+    },
+    {
+     "id": 9,
+     "title": "المنح الربانية في العشر من ذي الحجة",
+     "url": "https://soundcloud.com/tadaruq/ox5pv39h9aoh",
+     "duration": 1785,
+     "source": "soundcloud"
+    },
+    {
+     "id": 10,
+     "title": "تحقيق العبد لعبودية الجود في رمضان",
+     "url": "https://soundcloud.com/tadaruq/ttefmilaiznu",
+     "duration": 1743,
+     "source": "soundcloud"
+    },
+    {
+     "id": 11,
+     "title": "حتى ينتفع العبد بصلاة القيام في رمضان",
+     "url": "https://soundcloud.com/tadaruq/vprkcbc62grl",
+     "duration": 1881,
+     "source": "soundcloud"
+    },
+    {
+     "id": 12,
+     "title": "حسن إدراك ما تبقى من العشر",
+     "url": "https://soundcloud.com/tadaruq/ebfezxza0wml",
+     "duration": 1286,
+     "source": "soundcloud"
+    },
+    {
+     "id": 13,
+     "title": "حقيقة الدنيا والاستعداد لرمضان",
+     "url": "https://soundcloud.com/tadaruq/7uezrzex7jaj",
+     "duration": 1657,
+     "source": "soundcloud"
+    },
+    {
+     "id": 14,
+     "title": "رمضان ثروة إيمانية",
+     "url": "https://soundcloud.com/tadaruq/dn7wv9iig4kq",
+     "duration": 1551,
+     "source": "soundcloud"
+    },
+    {
+     "id": 15,
+     "title": "رمضان سبب لصلاح أحوالك فاغتنمه",
+     "url": "https://soundcloud.com/tadaruq/gj2fdc6an2fp",
+     "duration": 1796,
+     "source": "soundcloud"
+    },
+    {
+     "id": 16,
+     "title": "رمضان وحاجتك إليه",
+     "url": "https://soundcloud.com/tadaruq/51fttk4xgvkc",
+     "duration": 2062,
+     "source": "soundcloud"
+    },
+    {
+     "id": 17,
+     "title": "عام هجري جديد كيف نحسن استقباله؟",
+     "url": "https://soundcloud.com/tadaruq/p4d2595qz95q",
+     "duration": 1264,
+     "source": "soundcloud"
+    },
+    {
+     "id": 18,
+     "title": "عشر ذي الحجة فرصة للتغيير",
+     "url": "https://soundcloud.com/tadaruq/hjpfzd2ikdo6",
+     "duration": 1726,
+     "source": "soundcloud"
+    },
+    {
+     "id": 19,
+     "title": "علامات التوفيق بعد رمضان",
+     "url": "https://soundcloud.com/tadaruq/nfjczhds8uw7",
+     "duration": 1707,
+     "source": "soundcloud"
+    },
+    {
+     "id": 20,
+     "title": "علامات الصيام الذي يقبله الله",
+     "url": "https://soundcloud.com/tadaruq/z4p64kpqjsvi",
+     "duration": 1849,
+     "source": "soundcloud"
+    },
+    {
+     "id": 21,
+     "title": "فضائل شهر شعبان التي لا تفوتك",
+     "url": "https://soundcloud.com/tadaruq/av3ghdl5jidx",
+     "duration": 1369,
+     "source": "soundcloud"
+    },
+    {
+     "id": 22,
+     "title": "فضل الاجتهاد في العشر الأواخر من رمضان",
+     "url": "https://soundcloud.com/tadaruq/g1wvsytlkjbb",
+     "duration": 1678,
+     "source": "soundcloud"
+    },
+    {
+     "id": 23,
+     "title": "فضل الصدقة وزكاة الفطر",
+     "url": "https://soundcloud.com/tadaruq/5wspuoqrhald",
+     "duration": 1626,
+     "source": "soundcloud"
+    }
+   ]
+  },
+  {
+   "id": "seerah",
+   "title": "السيرة والصحابة والأنبياء",
+   "tracks": [
+    {
+     "id": 24,
+     "title": "أثر القرآن في الصحابة",
+     "url": "https://soundcloud.com/tadaruq/h5zd1dkeunni",
+     "duration": 1248,
+     "source": "soundcloud"
+    },
+    {
+     "id": 25,
+     "title": "أخبار الصحابة رضي الله عنهم في إخلاص العمل لله",
+     "url": "https://soundcloud.com/tadaruq/wbpdbj7nnf7n",
+     "duration": 1386,
+     "source": "soundcloud"
+    },
+    {
+     "id": 26,
+     "title": "أهمية أعمال القلوب عند الصحابة",
+     "url": "https://soundcloud.com/tadaruq/t1wayqmifxwc",
+     "duration": 1716,
+     "source": "soundcloud"
+    },
+    {
+     "id": 27,
+     "title": "الابتلاء بين أهل غزة والصحابة رضي الله عنهم في بئر معونة",
+     "url": "https://soundcloud.com/tadaruq/z8kcq3yur0l0",
+     "duration": 2007,
+     "source": "soundcloud"
+    },
+    {
+     "id": 28,
+     "title": "الصلاة على النبي",
+     "url": "https://soundcloud.com/tadaruq/oqlobvjsskj8",
+     "duration": 2602,
+     "source": "soundcloud"
+    },
+    {
+     "id": 29,
+     "title": "العبرة من قصة أصحاب الأخدود",
+     "url": "https://soundcloud.com/tadaruq/0itbz6ex7n7o",
+     "duration": 1861,
+     "source": "soundcloud"
+    },
+    {
+     "id": 30,
+     "title": "بركة النبي صلى الله عليه وسلم على أصحابه",
+     "url": "https://soundcloud.com/tadaruq/nripnakogquz",
+     "duration": 1336,
+     "source": "soundcloud"
+    },
+    {
+     "id": 31,
+     "title": "جعفر بن أبي طالب",
+     "url": "https://soundcloud.com/tadaruq/4io7zqsnsx0n",
+     "duration": 3184,
+     "source": "soundcloud"
+    },
+    {
+     "id": 32,
+     "title": "حاجتنا إلى الاقتداء بأحوال الأنبياء التي وردت في القرآن",
+     "url": "https://soundcloud.com/tadaruq/ssjjibhy7m5s",
+     "duration": 1665,
+     "source": "soundcloud"
+    },
+    {
+     "id": 33,
+     "title": "حال النبي صلى الله عليه وسلم مع النعم",
+     "url": "https://soundcloud.com/tadaruq/uxwd0ckv60lc",
+     "duration": 1230,
+     "source": "soundcloud"
+    },
+    {
+     "id": 34,
+     "title": "حب الأنصار",
+     "url": "https://soundcloud.com/tadaruq/nmmyfcxjecxp",
+     "duration": 2983,
+     "source": "soundcloud"
+    },
+    {
+     "id": 35,
+     "title": "حسن التأسي بالنبي صلى الله عليه وسلم في الشدائد",
+     "url": "https://soundcloud.com/tadaruq/7tevq9llgljk",
+     "duration": 1790,
+     "source": "soundcloud"
+    },
+    {
+     "id": 36,
+     "title": "حياة نبي الله يوسف عليه السلام",
+     "url": "https://soundcloud.com/tadaruq/dt2ywhcrphd1",
+     "duration": 1882,
+     "source": "soundcloud"
+    },
+    {
+     "id": 37,
+     "title": "خوف الأنبياء ورغبتهم فيما عند الله عز وجل",
+     "url": "https://soundcloud.com/tadaruq/p40rakkyvosk",
+     "duration": 1908,
+     "source": "soundcloud"
+    },
+    {
+     "id": 38,
+     "title": "رحلة الإسراء والمعراج وصور من أهل العذاب",
+     "url": "https://soundcloud.com/tadaruq/jdspfavycfds",
+     "duration": 1671,
+     "source": "soundcloud"
+    },
+    {
+     "id": 39,
+     "title": "سيدنا سعد بن معاذ",
+     "url": "https://soundcloud.com/tadaruq/lnk9pkg0oskd",
+     "duration": 2843,
+     "source": "soundcloud"
+    },
+    {
+     "id": 40,
+     "title": "سير أعلام النبلاء أبو عبيدة",
+     "url": "https://soundcloud.com/tadaruq/68ufmutpwoos",
+     "duration": 3016,
+     "source": "soundcloud"
+    },
+    {
+     "id": 41,
+     "title": "شفقة النبي صلى الله عليه وسلم علينا",
+     "url": "https://soundcloud.com/tadaruq/cthohqqbgbcb",
+     "duration": 1500,
+     "source": "soundcloud"
+    },
+    {
+     "id": 42,
+     "title": "غزوة أحد وتشابهها مع واقعنا",
+     "url": "https://soundcloud.com/tadaruq/hqnlobcwto4l",
+     "duration": 2156,
+     "source": "soundcloud"
+    },
+    {
+     "id": 43,
+     "title": "غزوة أحد وكيف انتفع الصحابة بالدروس التي فيها",
+     "url": "https://soundcloud.com/tadaruq/aqf2czvxs0om",
+     "duration": 1813,
+     "source": "soundcloud"
+    },
+    {
+     "id": 44,
+     "title": "قدر النبي صلى الله عليه وسلم كما بينه لنا الشافعي",
+     "url": "https://soundcloud.com/tadaruq/9v3uphga2rzv",
+     "duration": 1566,
+     "source": "soundcloud"
+    },
+    {
+     "id": 45,
+     "title": "قدر النبي صلى الله عليه وسلم ومكانته",
+     "url": "https://soundcloud.com/tadaruq/dcoxjac9buqz",
+     "duration": 1551,
+     "source": "soundcloud"
+    },
+    {
+     "id": 46,
+     "title": "كعب بن مالك",
+     "url": "https://soundcloud.com/tadaruq/pob6uksnrsfh",
+     "duration": 3989,
+     "source": "soundcloud"
+    }
+   ]
+  },
+  {
+   "id": "quran",
+   "title": "القرآن وتأملات في السور",
+   "tracks": [
+    {
+     "id": 47,
+     "title": "آداب حامل القرآن",
+     "url": "https://soundcloud.com/tadaruq/grorkktdyyf1",
+     "duration": 1940,
+     "source": "soundcloud"
+    },
+    {
+     "id": 48,
+     "title": "تأملات في سورة التغابن والتفريط في العمل الصالح",
+     "url": "https://soundcloud.com/tadaruq/ahlp2kbypepo",
+     "duration": 1715,
+     "source": "soundcloud"
+    },
+    {
+     "id": 49,
+     "title": "تأملات في سورة الطور",
+     "url": "https://soundcloud.com/tadaruq/wa82sxikg4vh",
+     "duration": 1466,
+     "source": "soundcloud"
+    },
+    {
+     "id": 50,
+     "title": "تأملات في سورة يونس حول معنى النصر",
+     "url": "https://soundcloud.com/tadaruq/nofvwdj2ytnq",
+     "duration": 2069,
+     "source": "soundcloud"
+    },
+    {
+     "id": 51,
+     "title": "تأملات في معنى إن الله كتب الإحسان على كل شيء",
+     "url": "https://soundcloud.com/tadaruq/uwwcavdberws",
+     "duration": 1440,
+     "source": "soundcloud"
+    },
+    {
+     "id": 52,
+     "title": "حديث سورة الإنسان عن الإنسان",
+     "url": "https://soundcloud.com/tadaruq/4f5sow7dd2nb",
+     "duration": 2151,
+     "source": "soundcloud"
+    },
+    {
+     "id": 53,
+     "title": "حول معنى أخلصناهم بخالصة ذكرى الدار",
+     "url": "https://soundcloud.com/tadaruq/lqd2evylw1ok",
+     "duration": 1903,
+     "source": "soundcloud"
+    },
+    {
+     "id": 54,
+     "title": "خواطر حول سورة الشرح",
+     "url": "https://soundcloud.com/tadaruq/ocx63stf2bnk",
+     "duration": 1733,
+     "source": "soundcloud"
+    },
+    {
+     "id": 55,
+     "title": "سورة العصر منهج لضبط حياة المسلم",
+     "url": "https://soundcloud.com/tadaruq/hwyu3n0qwgy9",
+     "duration": 1741,
+     "source": "soundcloud"
+    },
+    {
+     "id": 56,
+     "title": "سورة المعارج وأثر العبادة على استقامة الإنسان",
+     "url": "https://soundcloud.com/tadaruq/wk9ay2lnyrb5",
+     "duration": 1652,
+     "source": "soundcloud"
+    },
+    {
+     "id": 57,
+     "title": "سورة ق سنة مهجورة",
+     "url": "https://soundcloud.com/tadaruq/t2ldxavh129u",
+     "duration": 1242,
+     "source": "soundcloud"
+    },
+    {
+     "id": 58,
+     "title": "علامات القلب الحي من خلال سورة آل عمران",
+     "url": "https://soundcloud.com/tadaruq/sjhibxdfkhoz",
+     "duration": 1527,
+     "source": "soundcloud"
+    },
+    {
+     "id": 59,
+     "title": "قد أفلح المؤمنون",
+     "url": "https://soundcloud.com/tadaruq/hjaparsg18g6",
+     "duration": 1651,
+     "source": "soundcloud"
+    }
+   ]
+  },
+  {
+   "id": "kutub",
+   "title": "كتب وشروح",
+   "tracks": [
+    {
+     "id": 60,
+     "title": "التحرير والتنوير",
+     "url": "https://soundcloud.com/tadaruq/b4gaodzhaarb",
+     "duration": 4480,
+     "source": "soundcloud"
+    },
+    {
+     "id": 61,
+     "title": "الجزء الثالث من كتاب طريق الهجرتين",
+     "url": "https://soundcloud.com/tadaruq/owkui1r8gfku",
+     "duration": 3459,
+     "source": "soundcloud"
+    },
+    {
+     "id": 62,
+     "title": "الجزء الثاني من كتاب طريق الهجرتين",
+     "url": "https://soundcloud.com/tadaruq/klqtuaf9aam7",
+     "duration": 1773,
+     "source": "soundcloud"
+    },
+    {
+     "id": 63,
+     "title": "فرحتك وأنت تؤتى كتابك بيمينك",
+     "url": "https://soundcloud.com/tadaruq/k9na4zoneesq",
+     "duration": 1826,
+     "source": "soundcloud"
+    },
+    {
+     "id": 64,
+     "title": "كتاب الإيمان 4",
+     "url": "https://soundcloud.com/tadaruq/4a1",
+     "duration": 3392,
+     "source": "soundcloud"
+    }
+   ]
+  },
+  {
+   "id": "mawaiz",
+   "title": "مواعظ وتزكية القلوب",
+   "tracks": [
+    {
+     "id": 65,
+     "title": "أثر الاستجابة لله وللرسول في حياتنا",
+     "url": "https://soundcloud.com/tadaruq/lbhq4jhy3yky",
+     "duration": 2433,
+     "source": "soundcloud"
+    },
+    {
+     "id": 66,
+     "title": "أثر التكبير في طهارة القلب",
+     "url": "https://soundcloud.com/tadaruq/rxhuknixflty",
+     "duration": 2025,
+     "source": "soundcloud"
+    },
+    {
+     "id": 67,
+     "title": "أثر التكبير في هداية القلب",
+     "url": "https://soundcloud.com/tadaruq/th2stlq8dthy",
+     "duration": 1684,
+     "source": "soundcloud"
+    },
+    {
+     "id": 68,
+     "title": "أثر العبادة في دفع الفتن عن القلب",
+     "url": "https://soundcloud.com/tadaruq/b9bt6trtowf4",
+     "duration": 1430,
+     "source": "soundcloud"
+    },
+    {
+     "id": 69,
+     "title": "أثر العمل الصالح في الاستقامة",
+     "url": "https://soundcloud.com/tadaruq/xmyacmr3rfgc",
+     "duration": 2006,
+     "source": "soundcloud"
+    },
+    {
+     "id": 70,
+     "title": "أثر تعبد الله باسمه الشكور",
+     "url": "https://soundcloud.com/tadaruq/bevobkgv0xup",
+     "duration": 1758,
+     "source": "soundcloud"
+    },
+    {
+     "id": 71,
+     "title": "أثر ذكر الآخرة على استقامة القلب",
+     "url": "https://soundcloud.com/tadaruq/pvfbieuv14mq",
+     "duration": 1623,
+     "source": "soundcloud"
+    },
+    {
+     "id": 72,
+     "title": "أثر غياب التقوى على حياة المسلم",
+     "url": "https://soundcloud.com/tadaruq/zkqccnqnymtd",
+     "duration": 1668,
+     "source": "soundcloud"
+    },
+    {
+     "id": 73,
+     "title": "أنت فاهم يعني إيه تعتق من النار؟",
+     "url": "https://soundcloud.com/tadaruq/huy5wloatqek",
+     "duration": 2010,
+     "source": "soundcloud"
+    },
+    {
+     "id": 74,
+     "title": "أنت ليه مش عايز تتغير؟",
+     "url": "https://soundcloud.com/tadaruq/go3klqgx8jqw",
+     "duration": 1623,
+     "source": "soundcloud"
+    },
+    {
+     "id": 75,
+     "title": "أهل غزة وهوان الدنيا في قلوبهم",
+     "url": "https://soundcloud.com/tadaruq/nq9sbig7vpjt",
+     "duration": 1406,
+     "source": "soundcloud"
+    },
+    {
+     "id": 76,
+     "title": "أهمية الاستغفار في حياة المسلم",
+     "url": "https://soundcloud.com/tadaruq/iqfssk0sohqn",
+     "duration": 1237,
+     "source": "soundcloud"
+    },
+    {
+     "id": 77,
+     "title": "إضاعة الوقت من علامة المقت",
+     "url": "https://soundcloud.com/tadaruq/5ztnsqh3ptru",
+     "duration": 1705,
+     "source": "soundcloud"
+    },
+    {
+     "id": 78,
+     "title": "استحضار أجور الطاعات سبب للاستقامة",
+     "url": "https://soundcloud.com/tadaruq/djpowwvzg5ib",
+     "duration": 1443,
+     "source": "soundcloud"
+    },
+    {
+     "id": 79,
+     "title": "استعجال النصر وتربية المحن لنا",
+     "url": "https://soundcloud.com/tadaruq/druzzch3ddoo",
+     "duration": 1781,
+     "source": "soundcloud"
+    },
+    {
+     "id": 80,
+     "title": "الأسباب المعينة على ترك المعصية",
+     "url": "https://soundcloud.com/tadaruq/fqfrp6pwfmge",
+     "duration": 1432,
+     "source": "soundcloud"
+    },
+    {
+     "id": 81,
+     "title": "الأعمال الثلاثة التي ينجو بها العبد",
+     "url": "https://soundcloud.com/tadaruq/6u7a0jpeeq1w",
+     "duration": 2120,
+     "source": "soundcloud"
+    },
+    {
+     "id": 82,
+     "title": "الإيمان حين تخالط بشاشته القلوب",
+     "url": "https://soundcloud.com/tadaruq/3kqttjnpdvfb",
+     "duration": 1845,
+     "source": "soundcloud"
+    },
+    {
+     "id": 83,
+     "title": "الاستغفار",
+     "url": "https://soundcloud.com/tadaruq/g8jwgbvsvodr",
+     "duration": 3023,
+     "source": "soundcloud"
+    },
+    {
+     "id": 84,
+     "title": "التشريك في النية",
+     "url": "https://soundcloud.com/tadaruq/0lq2njrtqlul",
+     "duration": 3658,
+     "source": "soundcloud"
+    },
+    {
+     "id": 85,
+     "title": "التفريط في العمل الصالح",
+     "url": "https://soundcloud.com/tadaruq/drwxdg3eqplq",
+     "duration": 2190,
+     "source": "soundcloud"
+    },
+    {
+     "id": 86,
+     "title": "التفريط في محبة الله",
+     "url": "https://soundcloud.com/tadaruq/par3yierodz7",
+     "duration": 2001,
+     "source": "soundcloud"
+    },
+    {
+     "id": 87,
+     "title": "التواصي بالمرحمة",
+     "url": "https://soundcloud.com/tadaruq/jzmltfjf3mle",
+     "duration": 1360,
+     "source": "soundcloud"
+    },
+    {
+     "id": 88,
+     "title": "الثبات على المواعظ",
+     "url": "https://soundcloud.com/tadaruq/64sjebzqsn1j",
+     "duration": 1647,
+     "source": "soundcloud"
+    },
+    {
+     "id": 89,
+     "title": "الجنة نور يتلألأ",
+     "url": "https://soundcloud.com/tadaruq/ielrkzt9mmnl",
+     "duration": 2132,
+     "source": "soundcloud"
+    },
+    {
+     "id": 90,
+     "title": "الجنة ونعيمها",
+     "url": "https://soundcloud.com/tadaruq/4zdziuqrnrqf",
+     "duration": 1986,
+     "source": "soundcloud"
+    },
+    {
+     "id": 91,
+     "title": "الحياة الطيبة وكيف نبنيها؟",
+     "url": "https://soundcloud.com/tadaruq/uodqd6c7uwyb",
+     "duration": 1748,
+     "source": "soundcloud"
+    },
+    {
+     "id": 92,
+     "title": "الخمسة الذين من أهل النار",
+     "url": "https://soundcloud.com/tadaruq/em9qygujqjgx",
+     "duration": 1256,
+     "source": "soundcloud"
+    },
+    {
+     "id": 93,
+     "title": "الخوف من عذاب النار",
+     "url": "https://soundcloud.com/tadaruq/ihnepqddnunc",
+     "duration": 2029,
+     "source": "soundcloud"
+    },
+    {
+     "id": 94,
+     "title": "الخيانة ورفع الأمانة",
+     "url": "https://soundcloud.com/tadaruq/hvjl25ke0mxi",
+     "duration": 1493,
+     "source": "soundcloud"
+    },
+    {
+     "id": 95,
+     "title": "الذين لا يحزنهم الفزع الأكبر",
+     "url": "https://soundcloud.com/tadaruq/tyyyhgqdtkbd",
+     "duration": 1403,
+     "source": "soundcloud"
+    },
+    {
+     "id": 96,
+     "title": "الشكر عبودية ضائعة",
+     "url": "https://soundcloud.com/tadaruq/liou9ulfwxit",
+     "duration": 1194,
+     "source": "soundcloud"
+    },
+    {
+     "id": 97,
+     "title": "العبادة الحقة لله",
+     "url": "https://soundcloud.com/tadaruq/wrxtktfxps31",
+     "duration": 1390,
+     "source": "soundcloud"
+    },
+    {
+     "id": 98,
+     "title": "العبد الغيور على نفسه",
+     "url": "https://soundcloud.com/tadaruq/m3yusam1z3tv",
+     "duration": 1686,
+     "source": "soundcloud"
+    },
+    {
+     "id": 99,
+     "title": "العبودية الحقة التي يحبها الله",
+     "url": "https://soundcloud.com/tadaruq/u92vyqbukrv5",
+     "duration": 1771,
+     "source": "soundcloud"
+    },
+    {
+     "id": 100,
+     "title": "العطاء الإيماني ونصيبك منه في الدنيا",
+     "url": "https://soundcloud.com/tadaruq/ekybqrpggezk",
+     "duration": 2395,
+     "source": "soundcloud"
+    },
+    {
+     "id": 101,
+     "title": "العمر الممحوق والعمر المبارك",
+     "url": "https://soundcloud.com/tadaruq/vhyrprbymfma",
+     "duration": 1810,
+     "source": "soundcloud"
+    },
+    {
+     "id": 102,
+     "title": "الغفلة وخطرها على الإيمان",
+     "url": "https://soundcloud.com/tadaruq/wvxoq3shu0on",
+     "duration": 1985,
+     "source": "soundcloud"
+    },
+    {
+     "id": 103,
+     "title": "الغيرة على نفسك ووقتك",
+     "url": "https://soundcloud.com/tadaruq/xzn2rcjkqzox",
+     "duration": 1581,
+     "source": "soundcloud"
+    },
+    {
+     "id": 104,
+     "title": "القلب الممسوخ والقلب الناجي",
+     "url": "https://soundcloud.com/tadaruq/nujjqkxzmqpx",
+     "duration": 1687,
+     "source": "soundcloud"
+    },
+    {
+     "id": 105,
+     "title": "القلق على أمر الرزق والخوف من المستقبل",
+     "url": "https://soundcloud.com/tadaruq/xpvhwngmit1b",
+     "duration": 1982,
+     "source": "soundcloud"
+    },
+    {
+     "id": 106,
+     "title": "القناعة وكيف ترضى عن أقدار الله فيك",
+     "url": "https://soundcloud.com/tadaruq/jbpi6yr2avjo",
+     "duration": 1435,
+     "source": "soundcloud"
+    },
+    {
+     "id": 107,
+     "title": "القيام بالدين",
+     "url": "https://soundcloud.com/tadaruq/yun1zd8bgagj",
+     "duration": 1948,
+     "source": "soundcloud"
+    },
+    {
+     "id": 108,
+     "title": "اللهم لا عيش إلا عيش الآخرة",
+     "url": "https://soundcloud.com/tadaruq/8furzhetzauq",
+     "duration": 1573,
+     "source": "soundcloud"
+    },
+    {
+     "id": 109,
+     "title": "المؤمن والنحل وأوجه التشابه بينهما",
+     "url": "https://soundcloud.com/tadaruq/ywwnr2ypu8p1",
+     "duration": 1923,
+     "source": "soundcloud"
+    },
+    {
+     "id": 110,
+     "title": "المال الحرام وعاقبته",
+     "url": "https://soundcloud.com/tadaruq/jelwgmnfainb",
+     "duration": 1091,
+     "source": "soundcloud"
+    },
+    {
+     "id": 111,
+     "title": "المحافظة على العمل الصالح سبب لرفع الدرجات",
+     "url": "https://soundcloud.com/tadaruq/prqiisbblpka",
+     "duration": 1740,
+     "source": "soundcloud"
+    },
+    {
+     "id": 112,
+     "title": "المشاهد الخمس لتقوية باعث الدين في القلب",
+     "url": "https://soundcloud.com/tadaruq/dawigjopij0z",
+     "duration": 1959,
+     "source": "soundcloud"
+    },
+    {
+     "id": 113,
+     "title": "النجاة في اجتناب الموبقات",
+     "url": "https://soundcloud.com/tadaruq/3rk73umucpan",
+     "duration": 1410,
+     "source": "soundcloud"
+    },
+    {
+     "id": 114,
+     "title": "اليقين والأعمال الثلاثة التي تقويه في القلب",
+     "url": "https://soundcloud.com/tadaruq/m80yoiqug4rz",
+     "duration": 1554,
+     "source": "soundcloud"
+    },
+    {
+     "id": 115,
+     "title": "بركة أن تسعى أن يكون ولدك صالحا",
+     "url": "https://soundcloud.com/tadaruq/qpaxg0xg6zgz",
+     "duration": 1529,
+     "source": "soundcloud"
+    },
+    {
+     "id": 116,
+     "title": "جدول لتوبة من أمرضته الذنوب وأضعفت سيره",
+     "url": "https://soundcloud.com/tadaruq/mo01dhzdemmo",
+     "duration": 1597,
+     "source": "soundcloud"
+    },
+    {
+     "id": 117,
+     "title": "جزاء التخلق بالخلق الحسن",
+     "url": "https://soundcloud.com/tadaruq/mzhmusvekzbw",
+     "duration": 1923,
+     "source": "soundcloud"
+    },
+    {
+     "id": 118,
+     "title": "حاجة المؤمن إلى خوف يسوقه ورجاء يقوده",
+     "url": "https://soundcloud.com/tadaruq/ady7czbaavfa",
+     "duration": 1732,
+     "source": "soundcloud"
+    },
+    {
+     "id": 119,
+     "title": "حتى لا ينفد رصيد حسناتك",
+     "url": "https://soundcloud.com/tadaruq/vj2etvrtemwx",
+     "duration": 1806,
+     "source": "soundcloud"
+    },
+    {
+     "id": 120,
+     "title": "حسن الظن بالله وكيف نحييه في قلوبنا",
+     "url": "https://soundcloud.com/tadaruq/mywenwihol3g",
+     "duration": 2082,
+     "source": "soundcloud"
+    },
+    {
+     "id": 121,
+     "title": "حقيقة الصلاة التي يريدها رب العالمين",
+     "url": "https://soundcloud.com/tadaruq/n8kdskzcgrbs",
+     "duration": 1699,
+     "source": "soundcloud"
+    },
+    {
+     "id": 122,
+     "title": "حلاوة الإيمان وكيف تبلغها؟",
+     "url": "https://soundcloud.com/tadaruq/kxfe55wfdt4r",
+     "duration": 1846,
+     "source": "soundcloud"
+    },
+    {
+     "id": 123,
+     "title": "خشية الله وأثرها على زيادة الإيمان",
+     "url": "https://soundcloud.com/tadaruq/vmdnudfy2gq0",
+     "duration": 1708,
+     "source": "soundcloud"
+    },
+    {
+     "id": 124,
+     "title": "خطورة اتباع الهوى",
+     "url": "https://soundcloud.com/tadaruq/okvgvku1msl4",
+     "duration": 1702,
+     "source": "soundcloud"
+    },
+    {
+     "id": 125,
+     "title": "خطورة المخدرات على دين متعاطيها وشاربها",
+     "url": "https://soundcloud.com/tadaruq/ij43axng4ode",
+     "duration": 1836,
+     "source": "soundcloud"
+    },
+    {
+     "id": 126,
+     "title": "خلال يحبها الله",
+     "url": "https://soundcloud.com/tadaruq/stxe70nkcmce",
+     "duration": 1512,
+     "source": "soundcloud"
+    },
+    {
+     "id": 127,
+     "title": "خلق الرفق وأثر بركته على العبد",
+     "url": "https://soundcloud.com/tadaruq/pspdldc4djby",
+     "duration": 1560,
+     "source": "soundcloud"
+    },
+    {
+     "id": 128,
+     "title": "خوف المؤمن أن يحبط عمله",
+     "url": "https://soundcloud.com/tadaruq/0b4g287xujad",
+     "duration": 1700,
+     "source": "soundcloud"
+    },
+    {
+     "id": 129,
+     "title": "دواء من تحكمت فيه الذنوب",
+     "url": "https://soundcloud.com/tadaruq/uhp52xtitncs",
+     "duration": 1424,
+     "source": "soundcloud"
+    },
+    {
+     "id": 130,
+     "title": "رحمة الله بهذه الأمة وحكمة ابتلائها",
+     "url": "https://soundcloud.com/tadaruq/piza3yeg6ru5",
+     "duration": 2020,
+     "source": "soundcloud"
+    },
+    {
+     "id": 131,
+     "title": "سر فرح الرب بتوبة عبده",
+     "url": "https://soundcloud.com/tadaruq/reaeq0utj1q4",
+     "duration": 1457,
+     "source": "soundcloud"
+    },
+    {
+     "id": 132,
+     "title": "سرعة إفاقة المسلمين بعد المصائب",
+     "url": "https://soundcloud.com/tadaruq/leg02z4j3e5x",
+     "duration": 2091,
+     "source": "soundcloud"
+    },
+    {
+     "id": 133,
+     "title": "سعة رحمة الله بعباده",
+     "url": "https://soundcloud.com/tadaruq/j3q4tt4it78x",
+     "duration": 1941,
+     "source": "soundcloud"
+    },
+    {
+     "id": 134,
+     "title": "ضعف اليقين",
+     "url": "https://soundcloud.com/tadaruq/h9pqcim71fzl",
+     "duration": 1358,
+     "source": "soundcloud"
+    },
+    {
+     "id": 135,
+     "title": "عاقبة بغي اليهود والمشركين",
+     "url": "https://soundcloud.com/tadaruq/jpigjoccpxr2",
+     "duration": 1828,
+     "source": "soundcloud"
+    },
+    {
+     "id": 136,
+     "title": "عبودية الكائنات ومشاركتها للمسلم في عبادة الله",
+     "url": "https://soundcloud.com/tadaruq/9vk6esqcnonm",
+     "duration": 1294,
+     "source": "soundcloud"
+    },
+    {
+     "id": 137,
+     "title": "عبودية تعظيم الله وكيف نتلذذ بها",
+     "url": "https://soundcloud.com/tadaruq/joho32alj4sh",
+     "duration": 3133,
+     "source": "soundcloud"
+    },
+    {
+     "id": 138,
+     "title": "عداء اليهود لنبينا عليه الصلاة والسلام",
+     "url": "https://soundcloud.com/tadaruq/ixp1s9cm5r1z",
+     "duration": 1448,
+     "source": "soundcloud"
+    },
+    {
+     "id": 139,
+     "title": "عز الطاعة وبركتها على صاحبها",
+     "url": "https://soundcloud.com/tadaruq/xrctz5u0hbja",
+     "duration": 1775,
+     "source": "soundcloud"
+    },
+    {
+     "id": 140,
+     "title": "علامات العبد الموفق",
+     "url": "https://soundcloud.com/tadaruq/ke5main3uwnn",
+     "duration": 1978,
+     "source": "soundcloud"
+    },
+    {
+     "id": 141,
+     "title": "علامات القلب المنيب",
+     "url": "https://soundcloud.com/tadaruq/mhcdnbcqso0t",
+     "duration": 1834,
+     "source": "soundcloud"
+    },
+    {
+     "id": 142,
+     "title": "عليك بالاستقامة حتى تنصلح أحوالك",
+     "url": "https://soundcloud.com/tadaruq/cavilhjn7uug",
+     "duration": 1889,
+     "source": "soundcloud"
+    },
+    {
+     "id": 143,
+     "title": "فائدة ذكر الموت",
+     "url": "https://soundcloud.com/tadaruq/7yun6dfapuhi",
+     "duration": 1489,
+     "source": "soundcloud"
+    },
+    {
+     "id": 144,
+     "title": "فضل أن تتعلم ومنزلة العلم",
+     "url": "https://soundcloud.com/tadaruq/nslry8sadsqp",
+     "duration": 1520,
+     "source": "soundcloud"
+    },
+    {
+     "id": 145,
+     "title": "فضل الأخلاق الحسنة وجزاؤها عند الله",
+     "url": "https://soundcloud.com/tadaruq/uwsvndd8bzed",
+     "duration": 1408,
+     "source": "soundcloud"
+    },
+    {
+     "id": 146,
+     "title": "فضل التعبد لله بحسن الخلق في هذا الزمان",
+     "url": "https://soundcloud.com/tadaruq/tcrkcaorw18r",
+     "duration": 1184,
+     "source": "soundcloud"
+    },
+    {
+     "id": 147,
+     "title": "فلسطين أرض الانتصارات",
+     "url": "https://soundcloud.com/tadaruq/xmf8zufbaiud",
+     "duration": 1802,
+     "source": "soundcloud"
+    },
+    {
+     "id": 148,
+     "title": "كرامة العبد على ربه",
+     "url": "https://soundcloud.com/tadaruq/flaas1ls7hso",
+     "duration": 1418,
+     "source": "soundcloud"
+    },
+    {
+     "id": 149,
+     "title": "كن رفيقا تكن مرحوما",
+     "url": "https://soundcloud.com/tadaruq/t7vagap6yryj",
+     "duration": 1370,
+     "source": "soundcloud"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3153 @@
+{
+ "schema": 2,
+ "version": 3,
+ "item": "abdelrahman-almansi-recitations-collection",
+ "collection": "abdelrahman-almansi-recitations-collection",
+ "reciter": "عبد الرحمن المنسي",
+ "sections": [
+  {
+   "id": "khatma1445q1",
+   "title": "تهجد الختمة الأولى",
+   "kind": "khatma",
+   "folder": "ختمة التهجد الأولى",
+   "fileCount": 107,
+   "totalMs": 55529420,
+   "tracks": [
+    {
+     "id": "khatma1445q1-s001",
+     "order": 1,
+     "kind": "surah",
+     "title": "سورة الفاتحة",
+     "durationMs": 24580,
+     "surah": 1,
+     "ia": {
+      "file": "ختمة التهجد الأولى/001.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s002",
+     "order": 2,
+     "kind": "surah",
+     "title": "سورة البقرة",
+     "durationMs": 4752600,
+     "surah": 2,
+     "ia": {
+      "file": "ختمة التهجد الأولى/002.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s003",
+     "order": 3,
+     "kind": "surah",
+     "title": "سورة آل عمران",
+     "durationMs": 2829050,
+     "surah": 3,
+     "ia": {
+      "file": "ختمة التهجد الأولى/003 سورة آل عمران.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s004",
+     "order": 4,
+     "kind": "surah",
+     "title": "سورة النساء",
+     "durationMs": 2907430,
+     "surah": 4,
+     "ia": {
+      "file": "ختمة التهجد الأولى/004 سورة النساء.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s005",
+     "order": 5,
+     "kind": "surah",
+     "title": "سورة المائدة",
+     "durationMs": 2224080,
+     "surah": 5,
+     "ia": {
+      "file": "ختمة التهجد الأولى/005 سورة المائدة.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s006",
+     "order": 6,
+     "kind": "surah",
+     "title": "سورة الأنعام",
+     "durationMs": 2468450,
+     "surah": 6,
+     "ia": {
+      "file": "ختمة التهجد الأولى/006 سورة الأنعام.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s007",
+     "order": 7,
+     "kind": "surah",
+     "title": "سورة الأعراف",
+     "durationMs": 2779490,
+     "surah": 7,
+     "ia": {
+      "file": "ختمة التهجد الأولى/007 سورة الأعراف.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s008",
+     "order": 8,
+     "kind": "surah",
+     "title": "سورة الأنفال",
+     "durationMs": 1035670,
+     "surah": 8,
+     "ia": {
+      "file": "ختمة التهجد الأولى/008 سورة الأنفال.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s009",
+     "order": 9,
+     "kind": "surah",
+     "title": "سورة التوبة",
+     "durationMs": 2191580,
+     "surah": 9,
+     "ia": {
+      "file": "ختمة التهجد الأولى/009 سورة التوبة.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s015",
+     "order": 10,
+     "kind": "surah",
+     "title": "سورة الحجر",
+     "durationMs": 563640,
+     "surah": 15,
+     "ia": {
+      "file": "ختمة التهجد الأولى/015 سورة الحجر.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s016",
+     "order": 11,
+     "kind": "surah",
+     "title": "سورة النحل",
+     "durationMs": 1497500,
+     "surah": 16,
+     "ia": {
+      "file": "ختمة التهجد الأولى/016 سورة النحل.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s017",
+     "order": 12,
+     "kind": "surah",
+     "title": "سورة الإسراء",
+     "durationMs": 1323770,
+     "surah": 17,
+     "ia": {
+      "file": "ختمة التهجد الأولى/017 سورة الإسراء.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s018",
+     "order": 13,
+     "kind": "surah",
+     "title": "سورة الكهف",
+     "durationMs": 1171100,
+     "surah": 18,
+     "ia": {
+      "file": "ختمة التهجد الأولى/018 سورة الكهف.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s019",
+     "order": 14,
+     "kind": "surah",
+     "title": "سورة مريم",
+     "durationMs": 777170,
+     "surah": 19,
+     "ia": {
+      "file": "ختمة التهجد الأولى/019 سورة مريم.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s020",
+     "order": 15,
+     "kind": "surah",
+     "title": "سورة طه",
+     "durationMs": 1014290,
+     "surah": 20,
+     "ia": {
+      "file": "ختمة التهجد الأولى/020 سورة طه.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s023",
+     "order": 16,
+     "kind": "surah",
+     "title": "سورة المؤمنون",
+     "durationMs": 892920,
+     "surah": 23,
+     "ia": {
+      "file": "ختمة التهجد الأولى/023 سورة المؤمنون.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s024",
+     "order": 17,
+     "kind": "surah",
+     "title": "سورة النور",
+     "durationMs": 1116860,
+     "surah": 24,
+     "ia": {
+      "file": "ختمة التهجد الأولى/024 سورة النور.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s025",
+     "order": 18,
+     "kind": "surah",
+     "title": "سورة الفرقان",
+     "durationMs": 782900,
+     "surah": 25,
+     "ia": {
+      "file": "ختمة التهجد الأولى/025 سورة الفرقان.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s026",
+     "order": 19,
+     "kind": "surah",
+     "title": "سورة الشعراء",
+     "durationMs": 1127160,
+     "surah": 26,
+     "ia": {
+      "file": "ختمة التهجد الأولى/026 سورة الشعراء.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s027",
+     "order": 20,
+     "kind": "surah",
+     "title": "سورة النمل",
+     "durationMs": 969260,
+     "surah": 27,
+     "ia": {
+      "file": "ختمة التهجد الأولى/027 سورة النمل.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s028",
+     "order": 21,
+     "kind": "surah",
+     "title": "سورة القصص",
+     "durationMs": 1144940,
+     "surah": 28,
+     "ia": {
+      "file": "ختمة التهجد الأولى/028 سورة القصص.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s029",
+     "order": 22,
+     "kind": "surah",
+     "title": "سورة العنكبوت",
+     "durationMs": 813050,
+     "surah": 29,
+     "ia": {
+      "file": "ختمة التهجد الأولى/029 سورة العنكبوت.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s030",
+     "order": 23,
+     "kind": "surah",
+     "title": "سورة الروم",
+     "durationMs": 682940,
+     "surah": 30,
+     "ia": {
+      "file": "ختمة التهجد الأولى/030 سورة الروم.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s031",
+     "order": 24,
+     "kind": "surah",
+     "title": "سورة لقمان",
+     "durationMs": 436390,
+     "surah": 31,
+     "ia": {
+      "file": "ختمة التهجد الأولى/031 سورة لقمان.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s032",
+     "order": 25,
+     "kind": "surah",
+     "title": "سورة السجدة",
+     "durationMs": 310340,
+     "surah": 32,
+     "ia": {
+      "file": "ختمة التهجد الأولى/032 سورة السجدة.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s033",
+     "order": 26,
+     "kind": "surah",
+     "title": "سورة الأحزاب",
+     "durationMs": 1112110,
+     "surah": 33,
+     "ia": {
+      "file": "ختمة التهجد الأولى/033 سورة الأحزاب.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s034",
+     "order": 27,
+     "kind": "surah",
+     "title": "سورة سبأ",
+     "durationMs": 657360,
+     "surah": 34,
+     "ia": {
+      "file": "ختمة التهجد الأولى/034 سورة سبأ.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s035",
+     "order": 28,
+     "kind": "surah",
+     "title": "سورة فاطر",
+     "durationMs": 615600,
+     "surah": 35,
+     "ia": {
+      "file": "ختمة التهجد الأولى/035 سورة فاطر.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s036",
+     "order": 29,
+     "kind": "surah",
+     "title": "سورة يس",
+     "durationMs": 582190,
+     "surah": 36,
+     "ia": {
+      "file": "ختمة التهجد الأولى/036 سورة يس.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s037",
+     "order": 30,
+     "kind": "surah",
+     "title": "سورة الصافات",
+     "durationMs": 752980,
+     "surah": 37,
+     "ia": {
+      "file": "ختمة التهجد الأولى/037 سورة الصافات.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s038",
+     "order": 31,
+     "kind": "surah",
+     "title": "سورة ص",
+     "durationMs": 585650,
+     "surah": 38,
+     "ia": {
+      "file": "ختمة التهجد الأولى/038 سورة ص.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s039",
+     "order": 32,
+     "kind": "surah",
+     "title": "سورة الزمر",
+     "durationMs": 909020,
+     "surah": 39,
+     "ia": {
+      "file": "ختمة التهجد الأولى/039 سورة الزمر.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s040",
+     "order": 33,
+     "kind": "surah",
+     "title": "سورة غافر",
+     "durationMs": 930670,
+     "surah": 40,
+     "ia": {
+      "file": "ختمة التهجد الأولى/040 سورة غافر.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s041",
+     "order": 34,
+     "kind": "surah",
+     "title": "سورة فصلت",
+     "durationMs": 656230,
+     "surah": 41,
+     "ia": {
+      "file": "ختمة التهجد الأولى/041 سورة فصلت.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s042",
+     "order": 35,
+     "kind": "surah",
+     "title": "سورة الشورى",
+     "durationMs": 683060,
+     "surah": 42,
+     "ia": {
+      "file": "ختمة التهجد الأولى/042 سورة الشورى.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s043",
+     "order": 36,
+     "kind": "surah",
+     "title": "سورة الزخرف",
+     "durationMs": 740470,
+     "surah": 43,
+     "ia": {
+      "file": "ختمة التهجد الأولى/043 سورة الزخرف  .mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s044",
+     "order": 37,
+     "kind": "surah",
+     "title": "سورة الدخان",
+     "durationMs": 315620,
+     "surah": 44,
+     "ia": {
+      "file": "ختمة التهجد الأولى/044 سورة الدخان.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s045",
+     "order": 38,
+     "kind": "surah",
+     "title": "سورة الجاثية",
+     "durationMs": 399620,
+     "surah": 45,
+     "ia": {
+      "file": "ختمة التهجد الأولى/045 سورة الجاثية .mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s046",
+     "order": 39,
+     "kind": "surah",
+     "title": "سورة الأحقاف",
+     "durationMs": 484780,
+     "surah": 46,
+     "ia": {
+      "file": "ختمة التهجد الأولى/046 سورة الأحقاف.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s047",
+     "order": 40,
+     "kind": "surah",
+     "title": "سورة محمد",
+     "durationMs": 440980,
+     "surah": 47,
+     "ia": {
+      "file": "ختمة التهجد الأولى/047 سورة محمد.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s048",
+     "order": 41,
+     "kind": "surah",
+     "title": "سورة الفتح",
+     "durationMs": 444240,
+     "surah": 48,
+     "ia": {
+      "file": "ختمة التهجد الأولى/048 سورة الفتح.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s049",
+     "order": 42,
+     "kind": "surah",
+     "title": "سورة الحجرات",
+     "durationMs": 275900,
+     "surah": 49,
+     "ia": {
+      "file": "ختمة التهجد الأولى/049 سورة الحجرات.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s050",
+     "order": 43,
+     "kind": "surah",
+     "title": "سورة ق",
+     "durationMs": 303700,
+     "surah": 50,
+     "ia": {
+      "file": "ختمة التهجد الأولى/050 سورة ق.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s051",
+     "order": 44,
+     "kind": "surah",
+     "title": "سورة الذاريات",
+     "durationMs": 285100,
+     "surah": 51,
+     "ia": {
+      "file": "ختمة التهجد الأولى/051 سورة الذاريات.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s052",
+     "order": 45,
+     "kind": "surah",
+     "title": "سورة الطور",
+     "durationMs": 260590,
+     "surah": 52,
+     "ia": {
+      "file": "ختمة التهجد الأولى/052 سورة الطور.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s053",
+     "order": 46,
+     "kind": "surah",
+     "title": "سورة النجم",
+     "durationMs": 288670,
+     "surah": 53,
+     "ia": {
+      "file": "ختمة التهجد الأولى/053 سورة النجم.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s054",
+     "order": 47,
+     "kind": "surah",
+     "title": "سورة القمر",
+     "durationMs": 286420,
+     "surah": 54,
+     "ia": {
+      "file": "ختمة التهجد الأولى/054 سورة القمر.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s055",
+     "order": 48,
+     "kind": "surah",
+     "title": "سورة الرحمن",
+     "durationMs": 370220,
+     "surah": 55,
+     "ia": {
+      "file": "ختمة التهجد الأولى/055 سورة الرحمن.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s056",
+     "order": 49,
+     "kind": "surah",
+     "title": "سورة الواقعة",
+     "durationMs": 356160,
+     "surah": 56,
+     "ia": {
+      "file": "ختمة التهجد الأولى/056 سورة الواقعة.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s057",
+     "order": 50,
+     "kind": "surah",
+     "title": "سورة الحديد",
+     "durationMs": 470180,
+     "surah": 57,
+     "ia": {
+      "file": "ختمة التهجد الأولى/057 سورة الحديد.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s058",
+     "order": 51,
+     "kind": "surah",
+     "title": "سورة المجادلة",
+     "durationMs": 374060,
+     "surah": 58,
+     "ia": {
+      "file": "ختمة التهجد الأولى/058 سورة المجادلة.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s059",
+     "order": 52,
+     "kind": "surah",
+     "title": "سورة الحشر",
+     "durationMs": 349460,
+     "surah": 59,
+     "ia": {
+      "file": "ختمة التهجد الأولى/059 سورة الحشر.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s060",
+     "order": 53,
+     "kind": "surah",
+     "title": "سورة الممتحنة",
+     "durationMs": 285890,
+     "surah": 60,
+     "ia": {
+      "file": "ختمة التهجد الأولى/060 سورة الممتحنة.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s061",
+     "order": 54,
+     "kind": "surah",
+     "title": "سورة الصف",
+     "durationMs": 175560,
+     "surah": 61,
+     "ia": {
+      "file": "ختمة التهجد الأولى/061 سورة الصف.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s062",
+     "order": 55,
+     "kind": "surah",
+     "title": "سورة الجمعة",
+     "durationMs": 121340,
+     "surah": 62,
+     "ia": {
+      "file": "ختمة التهجد الأولى/062 سورة الجمعة.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s063",
+     "order": 56,
+     "kind": "surah",
+     "title": "سورة المنافقون",
+     "durationMs": 142010,
+     "surah": 63,
+     "ia": {
+      "file": "ختمة التهجد الأولى/063 سورة المنافقون.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s064",
+     "order": 57,
+     "kind": "surah",
+     "title": "سورة التغابن",
+     "durationMs": 187660,
+     "surah": 64,
+     "ia": {
+      "file": "ختمة التهجد الأولى/064 سورة التغابن.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s065",
+     "order": 58,
+     "kind": "surah",
+     "title": "سورة الطلاق",
+     "durationMs": 223820,
+     "surah": 65,
+     "ia": {
+      "file": "ختمة التهجد الأولى/065 سورة الطلاق.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s066",
+     "order": 59,
+     "kind": "surah",
+     "title": "سورة التحريم",
+     "durationMs": 201580,
+     "surah": 66,
+     "ia": {
+      "file": "ختمة التهجد الأولى/066 سورة التحريم.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s067",
+     "order": 60,
+     "kind": "surah",
+     "title": "سورة الملك",
+     "durationMs": 265340,
+     "surah": 67,
+     "ia": {
+      "file": "ختمة التهجد الأولى/067 سورة الملك.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s068",
+     "order": 61,
+     "kind": "surah",
+     "title": "سورة القلم",
+     "durationMs": 270170,
+     "surah": 68,
+     "ia": {
+      "file": "ختمة التهجد الأولى/068 سورة القلم.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s069",
+     "order": 62,
+     "kind": "surah",
+     "title": "سورة الحاقة",
+     "durationMs": 246620,
+     "surah": 69,
+     "ia": {
+      "file": "ختمة التهجد الأولى/069 سورة الحاقة.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s070",
+     "order": 63,
+     "kind": "surah",
+     "title": "سورة المعارج",
+     "durationMs": 198770,
+     "surah": 70,
+     "ia": {
+      "file": "ختمة التهجد الأولى/070 سورة المعارج.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s071",
+     "order": 64,
+     "kind": "surah",
+     "title": "سورة نوح",
+     "durationMs": 182830,
+     "surah": 71,
+     "ia": {
+      "file": "ختمة التهجد الأولى/071 سورة نوح.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s072",
+     "order": 65,
+     "kind": "surah",
+     "title": "سورة الجن",
+     "durationMs": 215710,
+     "surah": 72,
+     "ia": {
+      "file": "ختمة التهجد الأولى/072 سورة الجن.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s073",
+     "order": 66,
+     "kind": "surah",
+     "title": "سورة المزمل",
+     "durationMs": 165960,
+     "surah": 73,
+     "ia": {
+      "file": "ختمة التهجد الأولى/073 سورة المزمل.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s074",
+     "order": 67,
+     "kind": "surah",
+     "title": "سورة المدثر",
+     "durationMs": 211370,
+     "surah": 74,
+     "ia": {
+      "file": "ختمة التهجد الأولى/074 سورة المدثر.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s075",
+     "order": 68,
+     "kind": "surah",
+     "title": "سورة القيامة",
+     "durationMs": 139030,
+     "surah": 75,
+     "ia": {
+      "file": "ختمة التهجد الأولى/075 سورة القيامة.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s076",
+     "order": 69,
+     "kind": "surah",
+     "title": "سورة الإنسان",
+     "durationMs": 221710,
+     "surah": 76,
+     "ia": {
+      "file": "ختمة التهجد الأولى/076 سورة الإنسان.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s077",
+     "order": 70,
+     "kind": "surah",
+     "title": "سورة المرسلات",
+     "durationMs": 184820,
+     "surah": 77,
+     "ia": {
+      "file": "ختمة التهجد الأولى/077 سورة المرسلات.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s078",
+     "order": 71,
+     "kind": "surah",
+     "title": "سورة النبأ",
+     "durationMs": 164260,
+     "surah": 78,
+     "ia": {
+      "file": "ختمة التهجد الأولى/078 سورة النبأ القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s079",
+     "order": 72,
+     "kind": "surah",
+     "title": "سورة النازعات",
+     "durationMs": 164980,
+     "surah": 79,
+     "ia": {
+      "file": "ختمة التهجد الأولى/079 سورة النازعات القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s080",
+     "order": 73,
+     "kind": "surah",
+     "title": "سورة عبس",
+     "durationMs": 141910,
+     "surah": 80,
+     "ia": {
+      "file": "ختمة التهجد الأولى/080 سورة عبس القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s081",
+     "order": 74,
+     "kind": "surah",
+     "title": "سورة التكوير",
+     "durationMs": 93530,
+     "surah": 81,
+     "ia": {
+      "file": "ختمة التهجد الأولى/081 سورة التكوير القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s082",
+     "order": 75,
+     "kind": "surah",
+     "title": "سورة الانفطار",
+     "durationMs": 69170,
+     "surah": 82,
+     "ia": {
+      "file": "ختمة التهجد الأولى/082 سورة الانفطار القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s083",
+     "order": 76,
+     "kind": "surah",
+     "title": "سورة المطففين",
+     "durationMs": 155860,
+     "surah": 83,
+     "ia": {
+      "file": "ختمة التهجد الأولى/083 سورة المطففين القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s084",
+     "order": 77,
+     "kind": "surah",
+     "title": "سورة الانشقاق",
+     "durationMs": 96170,
+     "surah": 84,
+     "ia": {
+      "file": "ختمة التهجد الأولى/084 سورة الانشقاق القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s085",
+     "order": 78,
+     "kind": "surah",
+     "title": "سورة البروج",
+     "durationMs": 95450,
+     "surah": 85,
+     "ia": {
+      "file": "ختمة التهجد الأولى/085 سورة البروج القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s086",
+     "order": 79,
+     "kind": "surah",
+     "title": "سورة الطارق",
+     "durationMs": 60460,
+     "surah": 86,
+     "ia": {
+      "file": "ختمة التهجد الأولى/086 سورة الطارق القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s087",
+     "order": 80,
+     "kind": "surah",
+     "title": "سورة الأعلى",
+     "durationMs": 60650,
+     "surah": 87,
+     "ia": {
+      "file": "ختمة التهجد الأولى/087 سورة الأعلى القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s088",
+     "order": 81,
+     "kind": "surah",
+     "title": "سورة الغاشية",
+     "durationMs": 80930,
+     "surah": 88,
+     "ia": {
+      "file": "ختمة التهجد الأولى/088 سورة الغاشية القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s089",
+     "order": 82,
+     "kind": "surah",
+     "title": "سورة الفجر",
+     "durationMs": 116980,
+     "surah": 89,
+     "ia": {
+      "file": "ختمة التهجد الأولى/089 سورة الفجر القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s090",
+     "order": 83,
+     "kind": "surah",
+     "title": "سورة البلد",
+     "durationMs": 68400,
+     "surah": 90,
+     "ia": {
+      "file": "ختمة التهجد الأولى/090 سورة البلد القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s091",
+     "order": 84,
+     "kind": "surah",
+     "title": "سورة الشمس",
+     "durationMs": 56090,
+     "surah": 91,
+     "ia": {
+      "file": "ختمة التهجد الأولى/091 سورة الشمس القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s092",
+     "order": 85,
+     "kind": "surah",
+     "title": "سورة الليل",
+     "durationMs": 64580,
+     "surah": 92,
+     "ia": {
+      "file": "ختمة التهجد الأولى/092 سورة الليل القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s093",
+     "order": 86,
+     "kind": "surah",
+     "title": "سورة الضحى",
+     "durationMs": 39410,
+     "surah": 93,
+     "ia": {
+      "file": "ختمة التهجد الأولى/093 سورة الضحى القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s094",
+     "order": 87,
+     "kind": "surah",
+     "title": "سورة الشرح",
+     "durationMs": 22730,
+     "surah": 94,
+     "ia": {
+      "file": "ختمة التهجد الأولى/094 سورة الشرح القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s095",
+     "order": 88,
+     "kind": "surah",
+     "title": "سورة التين",
+     "durationMs": 31130,
+     "surah": 95,
+     "ia": {
+      "file": "ختمة التهجد الأولى/095 سورة التين القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s096",
+     "order": 89,
+     "kind": "surah",
+     "title": "سورة العلق",
+     "durationMs": 63580,
+     "surah": 96,
+     "ia": {
+      "file": "ختمة التهجد الأولى/096 سورة العلق القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s097",
+     "order": 90,
+     "kind": "surah",
+     "title": "سورة القدر",
+     "durationMs": 24960,
+     "surah": 97,
+     "ia": {
+      "file": "ختمة التهجد الأولى/097 سورة القدر القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s098",
+     "order": 91,
+     "kind": "surah",
+     "title": "سورة البينة",
+     "durationMs": 74830,
+     "surah": 98,
+     "ia": {
+      "file": "ختمة التهجد الأولى/098 سورة البينة القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s099",
+     "order": 92,
+     "kind": "surah",
+     "title": "سورة الزلزلة",
+     "durationMs": 34750,
+     "surah": 99,
+     "ia": {
+      "file": "ختمة التهجد الأولى/099 سورة الزلزلة القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s100",
+     "order": 93,
+     "kind": "surah",
+     "title": "سورة العاديات",
+     "durationMs": 37850,
+     "surah": 100,
+     "ia": {
+      "file": "ختمة التهجد الأولى/100 سورة العاديات القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s101",
+     "order": 94,
+     "kind": "surah",
+     "title": "سورة القارعة",
+     "durationMs": 36650,
+     "surah": 101,
+     "ia": {
+      "file": "ختمة التهجد الأولى/101 سورة القارعة القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s102",
+     "order": 95,
+     "kind": "surah",
+     "title": "سورة التكاثر",
+     "durationMs": 30260,
+     "surah": 102,
+     "ia": {
+      "file": "ختمة التهجد الأولى/102 سورة التكاثر القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s103",
+     "order": 96,
+     "kind": "surah",
+     "title": "سورة العصر",
+     "durationMs": 14020,
+     "surah": 103,
+     "ia": {
+      "file": "ختمة التهجد الأولى/103 سورة العصر القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s104",
+     "order": 97,
+     "kind": "surah",
+     "title": "سورة الهمزة",
+     "durationMs": 30380,
+     "surah": 104,
+     "ia": {
+      "file": "ختمة التهجد الأولى/104 سورة الهمزة القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s105",
+     "order": 98,
+     "kind": "surah",
+     "title": "سورة الفيل",
+     "durationMs": 22700,
+     "surah": 105,
+     "ia": {
+      "file": "ختمة التهجد الأولى/105 سورة الفيل القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s106",
+     "order": 99,
+     "kind": "surah",
+     "title": "سورة قريش",
+     "durationMs": 19820,
+     "surah": 106,
+     "ia": {
+      "file": "ختمة التهجد الأولى/106 سورة قريش القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s107",
+     "order": 100,
+     "kind": "surah",
+     "title": "سورة الماعون",
+     "durationMs": 24460,
+     "surah": 107,
+     "ia": {
+      "file": "ختمة التهجد الأولى/107 سورة الماعون القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s108",
+     "order": 101,
+     "kind": "surah",
+     "title": "سورة الكوثر",
+     "durationMs": 11710,
+     "surah": 108,
+     "ia": {
+      "file": "ختمة التهجد الأولى/108 سورة الكوثر القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s109",
+     "order": 102,
+     "kind": "surah",
+     "title": "سورة الكافرون",
+     "durationMs": 21260,
+     "surah": 109,
+     "ia": {
+      "file": "ختمة التهجد الأولى/109 سورة الكافرون القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s110",
+     "order": 103,
+     "kind": "surah",
+     "title": "سورة النصر",
+     "durationMs": 19320,
+     "surah": 110,
+     "ia": {
+      "file": "ختمة التهجد الأولى/110 سورة النصر القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s111",
+     "order": 104,
+     "kind": "surah",
+     "title": "سورة المسد",
+     "durationMs": 20640,
+     "surah": 111,
+     "ia": {
+      "file": "ختمة التهجد الأولى/111 سورة المسد القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s112",
+     "order": 105,
+     "kind": "surah",
+     "title": "سورة الإخلاص",
+     "durationMs": 10780,
+     "surah": 112,
+     "ia": {
+      "file": "ختمة التهجد الأولى/112 سورة الاخلاص القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s113",
+     "order": 106,
+     "kind": "surah",
+     "title": "سورة الفلق",
+     "durationMs": 17690,
+     "surah": 113,
+     "ia": {
+      "file": "ختمة التهجد الأولى/113 سورة الفلق القارئ عبدالرحمن المنسي.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q1-s114",
+     "order": 107,
+     "kind": "surah",
+     "title": "سورة الناس",
+     "durationMs": 22680,
+     "surah": 114,
+     "ia": {
+      "file": "ختمة التهجد الأولى/114 سورة الناس القارئ عبدالرحمن المنسي.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "id": "khatma1445q2",
+   "title": "تهجد الختمة الثانية",
+   "kind": "khatma",
+   "folder": "ختمة التهجد الثانية",
+   "fileCount": 78,
+   "totalMs": 65948630,
+   "tracks": [
+    {
+     "id": "khatma1445q2-s001",
+     "order": 1,
+     "kind": "surah",
+     "title": "سورة الفاتحة",
+     "durationMs": 24840,
+     "surah": 1,
+     "ia": {
+      "file": "ختمة التهجد الثانية/001 سورة الفاتحة.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s002",
+     "order": 2,
+     "kind": "surah",
+     "title": "سورة البقرة",
+     "durationMs": 5055720,
+     "surah": 2,
+     "ia": {
+      "file": "ختمة التهجد الثانية/002 سورة البقرة.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s003",
+     "order": 3,
+     "kind": "surah",
+     "title": "سورة آل عمران",
+     "durationMs": 2949100,
+     "surah": 3,
+     "ia": {
+      "file": "ختمة التهجد الثانية/003 سورة آل عمران.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s004",
+     "order": 4,
+     "kind": "surah",
+     "title": "سورة النساء",
+     "durationMs": 3149470,
+     "surah": 4,
+     "ia": {
+      "file": "ختمة التهجد الثانية/004 سورة النساء.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s005",
+     "order": 5,
+     "kind": "surah",
+     "title": "سورة المائدة",
+     "durationMs": 2293870,
+     "surah": 5,
+     "ia": {
+      "file": "ختمة التهجد الثانية/005 سورة المائدة.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s006",
+     "order": 6,
+     "kind": "surah",
+     "title": "سورة الأنعام",
+     "durationMs": 2448430,
+     "surah": 6,
+     "ia": {
+      "file": "ختمة التهجد الثانية/006 سورة الأنعام.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s007",
+     "order": 7,
+     "kind": "surah",
+     "title": "سورة الأعراف",
+     "durationMs": 2744160,
+     "surah": 7,
+     "ia": {
+      "file": "ختمة التهجد الثانية/007 سورة الأعراف.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s008",
+     "order": 8,
+     "kind": "surah",
+     "title": "سورة الأنفال",
+     "durationMs": 1033900,
+     "surah": 8,
+     "ia": {
+      "file": "ختمة التهجد الثانية/008 سورة الأنفال.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s009",
+     "order": 9,
+     "kind": "surah",
+     "title": "سورة التوبة",
+     "durationMs": 2186570,
+     "surah": 9,
+     "ia": {
+      "file": "ختمة التهجد الثانية/009 سورة التوبة.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s010",
+     "order": 10,
+     "kind": "surah",
+     "title": "سورة يونس",
+     "durationMs": 1592640,
+     "surah": 10,
+     "ia": {
+      "file": "ختمة التهجد الثانية/010 سورة يونس.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s011",
+     "order": 11,
+     "kind": "surah",
+     "title": "سورة هود",
+     "durationMs": 1588560,
+     "surah": 11,
+     "ia": {
+      "file": "ختمة التهجد الثانية/011 سورة هود.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s012",
+     "order": 12,
+     "kind": "surah",
+     "title": "سورة يوسف",
+     "durationMs": 1490400,
+     "surah": 12,
+     "ia": {
+      "file": "ختمة التهجد الثانية/012 سورة يوسف.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s013",
+     "order": 13,
+     "kind": "surah",
+     "title": "سورة الرعد",
+     "durationMs": 714770,
+     "surah": 13,
+     "ia": {
+      "file": "ختمة التهجد الثانية/013 سورة الرعد.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s014",
+     "order": 14,
+     "kind": "surah",
+     "title": "سورة إبراهيم",
+     "durationMs": 709320,
+     "surah": 14,
+     "ia": {
+      "file": "ختمة التهجد الثانية/014 سورة إبراهيم.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s015",
+     "order": 15,
+     "kind": "surah",
+     "title": "سورة الحجر",
+     "durationMs": 557830,
+     "surah": 15,
+     "ia": {
+      "file": "ختمة التهجد الثانية/015 سورة الحجر.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s016",
+     "order": 16,
+     "kind": "surah",
+     "title": "سورة النحل",
+     "durationMs": 1507320,
+     "surah": 16,
+     "ia": {
+      "file": "ختمة التهجد الثانية/016 سورة النحل.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s017",
+     "order": 17,
+     "kind": "surah",
+     "title": "سورة الإسراء",
+     "durationMs": 1324900,
+     "surah": 17,
+     "ia": {
+      "file": "ختمة التهجد الثانية/017 سورة الإسراء.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s018",
+     "order": 18,
+     "kind": "surah",
+     "title": "سورة الكهف",
+     "durationMs": 1256930,
+     "surah": 18,
+     "ia": {
+      "file": "ختمة التهجد الثانية/018 سورة الكهف.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s019",
+     "order": 19,
+     "kind": "surah",
+     "title": "سورة مريم",
+     "durationMs": 846740,
+     "surah": 19,
+     "ia": {
+      "file": "ختمة التهجد الثانية/019 سورة مريم.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s020",
+     "order": 20,
+     "kind": "surah",
+     "title": "سورة طه",
+     "durationMs": 1125190,
+     "surah": 20,
+     "ia": {
+      "file": "ختمة التهجد الثانية/020 سورة طه.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s021",
+     "order": 21,
+     "kind": "surah",
+     "title": "سورة الأنبياء",
+     "durationMs": 963940,
+     "surah": 21,
+     "ia": {
+      "file": "ختمة التهجد الثانية/021 سورة الأنبياء .mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s022",
+     "order": 22,
+     "kind": "surah",
+     "title": "سورة الحج",
+     "durationMs": 1034930,
+     "surah": 22,
+     "ia": {
+      "file": "ختمة التهجد الثانية/022 سورة الحج.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s023",
+     "order": 23,
+     "kind": "surah",
+     "title": "سورة المؤمنون",
+     "durationMs": 895630,
+     "surah": 23,
+     "ia": {
+      "file": "ختمة التهجد الثانية/023 سورة المؤمنون.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s024",
+     "order": 24,
+     "kind": "surah",
+     "title": "سورة النور",
+     "durationMs": 1140980,
+     "surah": 24,
+     "ia": {
+      "file": "ختمة التهجد الثانية/024 سورة النور.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s025",
+     "order": 25,
+     "kind": "surah",
+     "title": "سورة الفرقان",
+     "durationMs": 747500,
+     "surah": 25,
+     "ia": {
+      "file": "ختمة التهجد الثانية/025 سورة الفرقان.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s026",
+     "order": 26,
+     "kind": "surah",
+     "title": "سورة الشعراء",
+     "durationMs": 1084970,
+     "surah": 26,
+     "ia": {
+      "file": "ختمة التهجد الثانية/026 سورة الشعراء.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s027",
+     "order": 27,
+     "kind": "surah",
+     "title": "سورة النمل",
+     "durationMs": 982580,
+     "surah": 27,
+     "ia": {
+      "file": "ختمة التهجد الثانية/027 سورة النمل.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s028",
+     "order": 28,
+     "kind": "surah",
+     "title": "سورة القصص",
+     "durationMs": 1158700,
+     "surah": 28,
+     "ia": {
+      "file": "ختمة التهجد الثانية/028 سورة القصص.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s029",
+     "order": 29,
+     "kind": "surah",
+     "title": "سورة العنكبوت",
+     "durationMs": 848330,
+     "surah": 29,
+     "ia": {
+      "file": "ختمة التهجد الثانية/029 سورة العنكبوت.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s030",
+     "order": 30,
+     "kind": "surah",
+     "title": "سورة الروم",
+     "durationMs": 692930,
+     "surah": 30,
+     "ia": {
+      "file": "ختمة التهجد الثانية/030 سورة الروم.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s031",
+     "order": 31,
+     "kind": "surah",
+     "title": "سورة لقمان",
+     "durationMs": 438050,
+     "surah": 31,
+     "ia": {
+      "file": "ختمة التهجد الثانية/031 سورة لقمان.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s032",
+     "order": 32,
+     "kind": "surah",
+     "title": "سورة السجدة",
+     "durationMs": 323930,
+     "surah": 32,
+     "ia": {
+      "file": "ختمة التهجد الثانية/032 سورة السجدة  .mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s033",
+     "order": 33,
+     "kind": "surah",
+     "title": "سورة الأحزاب",
+     "durationMs": 1135060,
+     "surah": 33,
+     "ia": {
+      "file": "ختمة التهجد الثانية/033 سورة الأحزاب  .mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s034",
+     "order": 34,
+     "kind": "surah",
+     "title": "سورة سبإ",
+     "durationMs": 716980,
+     "surah": 34,
+     "ia": {
+      "file": "ختمة التهجد الثانية/034 سورة سبإ  .mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s035",
+     "order": 35,
+     "kind": "surah",
+     "title": "سورة فاطر",
+     "durationMs": 654310,
+     "surah": 35,
+     "ia": {
+      "file": "ختمة التهجد الثانية/035 سورة فاطر  .mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s036",
+     "order": 36,
+     "kind": "surah",
+     "title": "سورة يس",
+     "durationMs": 622300,
+     "surah": 36,
+     "ia": {
+      "file": "ختمة التهجد الثانية/036 سورة يس  .mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s037",
+     "order": 37,
+     "kind": "surah",
+     "title": "سورة الصافات",
+     "durationMs": 777050,
+     "surah": 37,
+     "ia": {
+      "file": "ختمة التهجد الثانية/037 سورة الصافات  .mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s038",
+     "order": 38,
+     "kind": "surah",
+     "title": "سورة ص",
+     "durationMs": 615740,
+     "surah": 38,
+     "ia": {
+      "file": "ختمة التهجد الثانية/038 سورة ص  .mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s039",
+     "order": 39,
+     "kind": "surah",
+     "title": "سورة الزمر",
+     "durationMs": 979200,
+     "surah": 39,
+     "ia": {
+      "file": "ختمة التهجد الثانية/039 سورة الزمر  .mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s040",
+     "order": 40,
+     "kind": "surah",
+     "title": "سورة غافر",
+     "durationMs": 1008340,
+     "surah": 40,
+     "ia": {
+      "file": "ختمة التهجد الثانية/040 سورة غافر  .mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s041",
+     "order": 41,
+     "kind": "surah",
+     "title": "سورة فصلت",
+     "durationMs": 700060,
+     "surah": 41,
+     "ia": {
+      "file": "ختمة التهجد الثانية/041 سورة فصلت  .mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s042",
+     "order": 42,
+     "kind": "surah",
+     "title": "سورة الشورى",
+     "durationMs": 717100,
+     "surah": 42,
+     "ia": {
+      "file": "ختمة التهجد الثانية/042 سورة الشورى  .mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s043",
+     "order": 43,
+     "kind": "surah",
+     "title": "سورة الزخرف",
+     "durationMs": 737450,
+     "surah": 43,
+     "ia": {
+      "file": "ختمة التهجد الثانية/043 سورة الزخرف  .mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s044",
+     "order": 44,
+     "kind": "surah",
+     "title": "سورة الدخان",
+     "durationMs": 321430,
+     "surah": 44,
+     "ia": {
+      "file": "ختمة التهجد الثانية/044 سورة الدخان  .mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s045",
+     "order": 45,
+     "kind": "surah",
+     "title": "سورة الجاثية",
+     "durationMs": 426770,
+     "surah": 45,
+     "ia": {
+      "file": "ختمة التهجد الثانية/045 سورة الجاثية  .mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s046",
+     "order": 46,
+     "kind": "surah",
+     "title": "سورة الأحقاف",
+     "durationMs": 534170,
+     "surah": 46,
+     "ia": {
+      "file": "ختمة التهجد الثانية/046 سورة الأحقاف.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s047",
+     "order": 47,
+     "kind": "surah",
+     "title": "سورة محمد",
+     "durationMs": 489500,
+     "surah": 47,
+     "ia": {
+      "file": "ختمة التهجد الثانية/047 سورة محمد.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s048",
+     "order": 48,
+     "kind": "surah",
+     "title": "سورة الفتح",
+     "durationMs": 510890,
+     "surah": 48,
+     "ia": {
+      "file": "ختمة التهجد الثانية/048 سورة الفتح.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s049",
+     "order": 49,
+     "kind": "surah",
+     "title": "سورة الحجرات",
+     "durationMs": 305450,
+     "surah": 49,
+     "ia": {
+      "file": "ختمة التهجد الثانية/049 سورة الحجرات.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s050",
+     "order": 50,
+     "kind": "surah",
+     "title": "سورة ق",
+     "durationMs": 345050,
+     "surah": 50,
+     "ia": {
+      "file": "ختمة التهجد الثانية/050 سورة ق.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s051",
+     "order": 51,
+     "kind": "surah",
+     "title": "سورة الذاريات",
+     "durationMs": 298320,
+     "surah": 51,
+     "ia": {
+      "file": "ختمة التهجد الثانية/051 سورة الذاريات.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s052",
+     "order": 52,
+     "kind": "surah",
+     "title": "سورة الطور",
+     "durationMs": 270050,
+     "surah": 52,
+     "ia": {
+      "file": "ختمة التهجد الثانية/052 سورة الطور.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s053",
+     "order": 53,
+     "kind": "surah",
+     "title": "سورة النجم",
+     "durationMs": 302640,
+     "surah": 53,
+     "ia": {
+      "file": "ختمة التهجد الثانية/053 سورة النجم.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s054",
+     "order": 54,
+     "kind": "surah",
+     "title": "سورة القمر",
+     "durationMs": 297360,
+     "surah": 54,
+     "ia": {
+      "file": "ختمة التهجد الثانية/054 سورة القمر.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s055",
+     "order": 55,
+     "kind": "surah",
+     "title": "سورة الرحمن",
+     "durationMs": 395780,
+     "surah": 55,
+     "ia": {
+      "file": "ختمة التهجد الثانية/055 سورة الرحمن.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s056",
+     "order": 56,
+     "kind": "surah",
+     "title": "سورة الواقعة",
+     "durationMs": 389450,
+     "surah": 56,
+     "ia": {
+      "file": "ختمة التهجد الثانية/056 سورة الواقعة.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s057",
+     "order": 57,
+     "kind": "surah",
+     "title": "سورة الحديد",
+     "durationMs": 497280,
+     "surah": 57,
+     "ia": {
+      "file": "ختمة التهجد الثانية/057 سورة الحديد.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s059",
+     "order": 58,
+     "kind": "surah",
+     "title": "سورة الحشر",
+     "durationMs": 391630,
+     "surah": 59,
+     "ia": {
+      "file": "ختمة التهجد الثانية/059 سورة الحشر.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s058",
+     "order": 59,
+     "kind": "surah",
+     "title": "سورة المجادلة",
+     "durationMs": 413300,
+     "surah": 58,
+     "ia": {
+      "file": "ختمة التهجد الثانية/058 سورة المجادلة.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s060",
+     "order": 60,
+     "kind": "surah",
+     "title": "سورة الممتحنة",
+     "durationMs": 324740,
+     "surah": 60,
+     "ia": {
+      "file": "ختمة التهجد الثانية/060 سورة الممتحنة.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s061",
+     "order": 61,
+     "kind": "surah",
+     "title": "سورة الصف",
+     "durationMs": 179520,
+     "surah": 61,
+     "ia": {
+      "file": "ختمة التهجد الثانية/061 سورة الصف.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s062",
+     "order": 62,
+     "kind": "surah",
+     "title": "سورة الجمعة",
+     "durationMs": 147580,
+     "surah": 62,
+     "ia": {
+      "file": "ختمة التهجد الثانية/062 سورة الجمعة.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s063",
+     "order": 63,
+     "kind": "surah",
+     "title": "سورة المنافقون",
+     "durationMs": 165770,
+     "surah": 63,
+     "ia": {
+      "file": "ختمة التهجد الثانية/063 سورة المنافقون.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s064",
+     "order": 64,
+     "kind": "surah",
+     "title": "سورة التغابن",
+     "durationMs": 202180,
+     "surah": 64,
+     "ia": {
+      "file": "ختمة التهجد الثانية/064 سورة التغابن.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s065",
+     "order": 65,
+     "kind": "surah",
+     "title": "سورة الطلاق",
+     "durationMs": 262610,
+     "surah": 65,
+     "ia": {
+      "file": "ختمة التهجد الثانية/065 سورة الطلاق.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s066",
+     "order": 66,
+     "kind": "surah",
+     "title": "سورة التحريم",
+     "durationMs": 236230,
+     "surah": 66,
+     "ia": {
+      "file": "ختمة التهجد الثانية/066 سورة التحريم.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s067",
+     "order": 67,
+     "kind": "surah",
+     "title": "سورة الملك",
+     "durationMs": 265920,
+     "surah": 67,
+     "ia": {
+      "file": "ختمة التهجد الثانية/067 سورة الملك.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s068",
+     "order": 68,
+     "kind": "surah",
+     "title": "سورة القلم",
+     "durationMs": 269640,
+     "surah": 68,
+     "ia": {
+      "file": "ختمة التهجد الثانية/068 سورة القلم.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s069",
+     "order": 69,
+     "kind": "surah",
+     "title": "سورة الحاقة",
+     "durationMs": 247850,
+     "surah": 69,
+     "ia": {
+      "file": "ختمة التهجد الثانية/069 سورة الحاقة.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s070",
+     "order": 70,
+     "kind": "surah",
+     "title": "سورة المعارج",
+     "durationMs": 211780,
+     "surah": 70,
+     "ia": {
+      "file": "ختمة التهجد الثانية/070 سورة المعارج.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s071",
+     "order": 71,
+     "kind": "surah",
+     "title": "سورة نوح",
+     "durationMs": 190700,
+     "surah": 71,
+     "ia": {
+      "file": "ختمة التهجد الثانية/071 سورة نوح.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s072",
+     "order": 72,
+     "kind": "surah",
+     "title": "سورة الجن",
+     "durationMs": 224830,
+     "surah": 72,
+     "ia": {
+      "file": "ختمة التهجد الثانية/072 سورة الجن.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s073",
+     "order": 73,
+     "kind": "surah",
+     "title": "سورة المزمل",
+     "durationMs": 173350,
+     "surah": 73,
+     "ia": {
+      "file": "ختمة التهجد الثانية/073 سورة المزمل.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s074",
+     "order": 74,
+     "kind": "surah",
+     "title": "سورة المدثر",
+     "durationMs": 224330,
+     "surah": 74,
+     "ia": {
+      "file": "ختمة التهجد الثانية/074 سورة المدثر.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s075",
+     "order": 75,
+     "kind": "surah",
+     "title": "سورة القيامة",
+     "durationMs": 154270,
+     "surah": 75,
+     "ia": {
+      "file": "ختمة التهجد الثانية/075 سورة القيامة.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s076",
+     "order": 76,
+     "kind": "surah",
+     "title": "سورة الإنسان",
+     "durationMs": 242470,
+     "surah": 76,
+     "ia": {
+      "file": "ختمة التهجد الثانية/076 سورة الإنسان.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-s077",
+     "order": 77,
+     "kind": "surah",
+     "title": "سورة المرسلات",
+     "durationMs": 195050,
+     "surah": 77,
+     "ia": {
+      "file": "ختمة التهجد الثانية/077 سورة المرسلات.mp3"
+     }
+    },
+    {
+     "id": "khatma1445q2-juz-amma",
+     "order": 78,
+     "kind": "juz",
+     "title": "جزء عم",
+     "durationMs": 2264020,
+     "ia": {
+      "file": "ختمة التهجد الثانية/جزء عم .mp3"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hl1445",
+   "title": "مميزات قيام رمضان 1445",
+   "kind": "highlights",
+   "folder": "قيام 1445/مميزات",
+   "fileCount": 54,
+   "totalMs": 2884470,
+   "tracks": [
+    {
+     "id": "hl1445-01",
+     "order": 1,
+     "kind": "highlight",
+     "title": "أَلَمْ تَرَ إِلَى الْمَلَإِ مِن بَنِي إِسْرَائِيلَ",
+     "durationMs": 40940,
+     "ia": {
+      "file": "قيام 1445/مميزات/002 سورة البقرة/ألم تر الي الملأ من بني اسرائيل.mp3"
+     }
+    },
+    {
+     "id": "hl1445-02",
+     "order": 2,
+     "kind": "highlight",
+     "title": "أَوَاخِرُ سُورَةِ الْبَقَرَةِ",
+     "durationMs": 65180,
+     "ia": {
+      "file": "قيام 1445/مميزات/002 سورة البقرة/أواخر سورة البقرة.mp3"
+     }
+    },
+    {
+     "id": "hl1445-03",
+     "order": 3,
+     "kind": "highlight",
+     "title": "أَوَكُلَّمَا عَاهَدُوا عَهْدًا",
+     "durationMs": 34510,
+     "ia": {
+      "file": "قيام 1445/مميزات/002 سورة البقرة/اوكلما عاهدوا عهداً.mp3"
+     }
+    },
+    {
+     "id": "hl1445-04",
+     "order": 4,
+     "kind": "highlight",
+     "title": "آيَةُ الْكُرْسِيِّ",
+     "durationMs": 57890,
+     "ia": {
+      "file": "قيام 1445/مميزات/002 سورة البقرة/آية الكرسي.mp3"
+     }
+    },
+    {
+     "id": "hl1445-05",
+     "order": 5,
+     "kind": "highlight",
+     "title": "مَا نَنسَخْ مِنْ آيَةٍ",
+     "durationMs": 41110,
+     "ia": {
+      "file": "قيام 1445/مميزات/002 سورة البقرة/ما ننسخ من آية.mp3"
+     }
+    },
+    {
+     "id": "hl1445-06",
+     "order": 6,
+     "kind": "highlight",
+     "title": "وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ",
+     "durationMs": 15670,
+     "ia": {
+      "file": "قيام 1445/مميزات/002 سورة البقرة/واذا سألك عبادي عني فاني قريب.mp3"
+     }
+    },
+    {
+     "id": "hl1445-07",
+     "order": 7,
+     "kind": "highlight",
+     "title": "وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ",
+     "durationMs": 46540,
+     "ia": {
+      "file": "قيام 1445/مميزات/002 سورة البقرة/وأقيموا الصلاة وآتوا لزكاة.mp3"
+     }
+    },
+    {
+     "id": "hl1445-08",
+     "order": 8,
+     "kind": "highlight",
+     "title": "وَدَّ كَثِيرٌ مِّنْ أَهْلِ الْكِتَابِ لَوْ يَرُدُّونَكُم",
+     "durationMs": 30000,
+     "ia": {
+      "file": "قيام 1445/مميزات/002 سورة البقرة/ود كثير من أهل الكتاب لو يردونكم .mp3"
+     }
+    },
+    {
+     "id": "hl1445-09",
+     "order": 9,
+     "kind": "highlight",
+     "title": "وَقَالَ لَهُمْ نَبِيُّهُمْ إِنَّ اللَّهَ قَدْ بَعَثَ لَكُمْ طَالُوتَ مَلِكًا",
+     "durationMs": 62640,
+     "ia": {
+      "file": "قيام 1445/مميزات/002 سورة البقرة/وقال لهم نبيهم ان الله قد بعث لكم طالوت ملكاً.mp3"
+     }
+    },
+    {
+     "id": "hl1445-10",
+     "order": 10,
+     "kind": "highlight",
+     "title": "يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ",
+     "durationMs": 59950,
+     "ia": {
+      "file": "قيام 1445/مميزات/002 سورة البقرة/يا أيها الذين آمنوا استعينوا بالصبر والصلاة.mp3"
+     }
+    },
+    {
+     "id": "hl1445-11",
+     "order": 11,
+     "kind": "highlight",
+     "title": "إِن يَمْسَسْكُمْ قَرْحٌ",
+     "durationMs": 52270,
+     "ia": {
+      "file": "قيام 1445/مميزات/003 سورة آل عمران/ان يمسسكم قرح.mp3"
+     }
+    },
+    {
+     "id": "hl1445-12",
+     "order": 12,
+     "kind": "highlight",
+     "title": "إِن يَنصُرْكُمُ اللَّهُ فَلَا غَالِبَ لَكُمْ",
+     "durationMs": 32900,
+     "ia": {
+      "file": "قيام 1445/مميزات/003 سورة آل عمران/ان ينصركم الله فلا غالب لكم.mp3"
+     }
+    },
+    {
+     "id": "hl1445-13",
+     "order": 13,
+     "kind": "highlight",
+     "title": "كُنتُمْ خَيْرَ أُمَّةٍ أُخْرِجَتْ لِلنَّاسِ",
+     "durationMs": 63120,
+     "ia": {
+      "file": "قيام 1445/مميزات/003 سورة آل عمران/كنتم خير امة اخرجت للناس.mp3"
+     }
+    },
+    {
+     "id": "hl1445-14",
+     "order": 14,
+     "kind": "highlight",
+     "title": "وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ",
+     "durationMs": 23400,
+     "ia": {
+      "file": "قيام 1445/مميزات/003 سورة آل عمران/وما محمد الا رسول.mp3"
+     }
+    },
+    {
+     "id": "hl1445-15",
+     "order": 15,
+     "kind": "highlight",
+     "title": "أَفَلَا يَتَدَبَّرُونَ الْقُرْآنَ",
+     "durationMs": 34460,
+     "ia": {
+      "file": "قيام 1445/مميزات/004 سورة النساء/افلا يتدبرون القران.mp3"
+     }
+    },
+    {
+     "id": "hl1445-16",
+     "order": 16,
+     "kind": "highlight",
+     "title": "إِنَّا أَوْحَيْنَا إِلَيْكَ",
+     "durationMs": 93020,
+     "ia": {
+      "file": "قيام 1445/مميزات/004 سورة النساء/انا اوحينا اليك.mp3"
+     }
+    },
+    {
+     "id": "hl1445-17",
+     "order": 17,
+     "kind": "highlight",
+     "title": "إِنَّمَا التَّوْبَةُ عَلَى اللَّهِ",
+     "durationMs": 20210,
+     "ia": {
+      "file": "قيام 1445/مميزات/004 سورة النساء/انما التوبة علي الله.mp3"
+     }
+    },
+    {
+     "id": "hl1445-18",
+     "order": 18,
+     "kind": "highlight",
+     "title": "فَقَاتِلْ فِي سَبِيلِ اللَّهِ",
+     "durationMs": 18050,
+     "ia": {
+      "file": "قيام 1445/مميزات/004 سورة النساء/فقاتل في سبيل الله.mp3"
+     }
+    },
+    {
+     "id": "hl1445-19",
+     "order": 19,
+     "kind": "highlight",
+     "title": "وَلَا تَهِنُوا فِي ابْتِغَاءِ الْقَوْمِ",
+     "durationMs": 22900,
+     "ia": {
+      "file": "قيام 1445/مميزات/004 سورة النساء/ولا تهنوا في ابتغاء القوم.mp3"
+     }
+    },
+    {
+     "id": "hl1445-20",
+     "order": 20,
+     "kind": "highlight",
+     "title": "إِن تُعَذِّبْهُمْ فَإِنَّهُمْ عِبَادُكَ",
+     "durationMs": 47980,
+     "ia": {
+      "file": "قيام 1445/مميزات/005 سورة المائدة/ان تعذبهم فانهم عبادك.mp3"
+     }
+    },
+    {
+     "id": "hl1445-21",
+     "order": 21,
+     "kind": "highlight",
+     "title": "أَوَاخِرُ سُورَةِ الْأَنْعَامِ",
+     "durationMs": 62180,
+     "ia": {
+      "file": "قيام 1445/مميزات/006 سورة الأنعام/أواخر سورة الأنعام.mp3"
+     }
+    },
+    {
+     "id": "hl1445-22",
+     "order": 22,
+     "kind": "highlight",
+     "title": "قَدْ نَعْلَمُ إِنَّهُ لَيَحْزُنُكَ الَّذِي يَقُولُونَ",
+     "durationMs": 56470,
+     "ia": {
+      "file": "قيام 1445/مميزات/006 سورة الأنعام/قد نعلم انه ليحزنك الذي يقولون.mp3"
+     }
+    },
+    {
+     "id": "hl1445-23",
+     "order": 23,
+     "kind": "highlight",
+     "title": "قُلْ أَغَيْرَ اللَّهِ أَتَّخِذُ وَلِيًّا",
+     "durationMs": 30940,
+     "ia": {
+      "file": "قيام 1445/مميزات/006 سورة الأنعام/قل أغير الله أتخذ ولياً.mp3"
+     }
+    },
+    {
+     "id": "hl1445-24",
+     "order": 24,
+     "kind": "highlight",
+     "title": "قُلْ مَن يُنَجِّيكُم مِّن ظُلُمَاتِ الْبَرِّ وَالْبَحْرِ",
+     "durationMs": 44620,
+     "ia": {
+      "file": "قيام 1445/مميزات/006 سورة الأنعام/قل من ينجيكم من ظلمات البر والبحر.mp3"
+     }
+    },
+    {
+     "id": "hl1445-25",
+     "order": 25,
+     "kind": "highlight",
+     "title": "مَن جَاءَ بِالْحَسَنَةِ",
+     "durationMs": 31510,
+     "ia": {
+      "file": "قيام 1445/مميزات/006 سورة الأنعام/من جاء بالحسنة .mp3"
+     }
+    },
+    {
+     "id": "hl1445-26",
+     "order": 26,
+     "kind": "highlight",
+     "title": "وَإِن يَمْسَسْكَ اللَّهُ بِضُرٍّ",
+     "durationMs": 53830,
+     "ia": {
+      "file": "قيام 1445/مميزات/006 سورة الأنعام/وان يمسسك الله بضر.mp3"
+     }
+    },
+    {
+     "id": "hl1445-27",
+     "order": 27,
+     "kind": "highlight",
+     "title": "وَكَذَٰلِكَ نُرِي إِبْرَاهِيمَ مَلَكُوتَ السَّمَاوَاتِ وَالْأَرْضِ",
+     "durationMs": 62060,
+     "ia": {
+      "file": "قيام 1445/مميزات/006 سورة الأنعام/وكذلك نري ابراهيم ملكوت السماوات والارض.mp3"
+     }
+    },
+    {
+     "id": "hl1445-28",
+     "order": 28,
+     "kind": "highlight",
+     "title": "أَوَلَمْ يَنظُرُوا فِي مَلَكُوتِ السَّمَاوَاتِ وَالْأَرْضِ",
+     "durationMs": 26690,
+     "ia": {
+      "file": "قيام 1445/مميزات/007 سورة الأعراف/اولم ينظروا في ملكوت السماوات والارض.mp3"
+     }
+    },
+    {
+     "id": "hl1445-29",
+     "order": 29,
+     "kind": "highlight",
+     "title": "قُل لَّا أَمْلِكُ لِنَفْسِي نَفْعًا وَلَا ضَرًّا",
+     "durationMs": 25920,
+     "ia": {
+      "file": "قيام 1445/مميزات/007 سورة الأعراف/قل لا املك لنفسي نفعا ولا ضرا.mp3"
+     }
+    },
+    {
+     "id": "hl1445-30",
+     "order": 30,
+     "kind": "highlight",
+     "title": "وَاتْلُ عَلَيْهِمْ نَبَأَ الَّذِي آتَيْنَاهُ آيَاتِنَا",
+     "durationMs": 45790,
+     "ia": {
+      "file": "قيام 1445/مميزات/007 سورة الأعراف/واتل عليهم نبا الذي اتيناه اياتنا.mp3"
+     }
+    },
+    {
+     "id": "hl1445-31",
+     "order": 31,
+     "kind": "highlight",
+     "title": "وَاخْتَارَ مُوسَىٰ قَوْمَهُ سَبْعِينَ",
+     "durationMs": 50860,
+     "ia": {
+      "file": "قيام 1445/مميزات/007 سورة الأعراف/واختار موسي قومه سبعين.mp3"
+     }
+    },
+    {
+     "id": "hl1445-32",
+     "order": 32,
+     "kind": "highlight",
+     "title": "وَجَاوَزْنَا بِبَنِي إِسْرَائِيلَ الْبَحْرَ",
+     "durationMs": 38060,
+     "ia": {
+      "file": "قيام 1445/مميزات/007 سورة الأعراف/وجاوزنا ببني اسرائيل البحر.mp3"
+     }
+    },
+    {
+     "id": "hl1445-33",
+     "order": 33,
+     "kind": "highlight",
+     "title": "وَلَمَّا رَجَعَ مُوسَىٰ إِلَىٰ قَوْمِهِ",
+     "durationMs": 39650,
+     "ia": {
+      "file": "قيام 1445/مميزات/007 سورة الأعراف/ولما رجع موسي الي قومه.mp3"
+     }
+    },
+    {
+     "id": "hl1445-34",
+     "order": 34,
+     "kind": "highlight",
+     "title": "يَا بَنِي آدَمَ خُذُوا زِينَتَكُمْ",
+     "durationMs": 52580,
+     "ia": {
+      "file": "قيام 1445/مميزات/007 سورة الأعراف/يا بني آدم خذوا زينتكم.mp3"
+     }
+    },
+    {
+     "id": "hl1445-35",
+     "order": 35,
+     "kind": "highlight",
+     "title": "إِذْ أَنتُم بِالْعُدْوَةِ الدُّنْيَا وَهُم بِالْعُدْوَةِ الْقُصْوَىٰ",
+     "durationMs": 61560,
+     "ia": {
+      "file": "قيام 1445/مميزات/008 سورة الأنفال/اذ انتم بالعدوة الدنيا وهم بالعدوة القصوي.mp3"
+     }
+    },
+    {
+     "id": "hl1445-36",
+     "order": 36,
+     "kind": "highlight",
+     "title": "إِذْ تَسْتَغِيثُونَ رَبَّكُمْ",
+     "durationMs": 64370,
+     "ia": {
+      "file": "قيام 1445/مميزات/008 سورة الأنفال/اذن تستغيثون ربكم.mp3"
+     }
+    },
+    {
+     "id": "hl1445-37",
+     "order": 37,
+     "kind": "highlight",
+     "title": "يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَجِيبُوا لِلَّهِ",
+     "durationMs": 52420,
+     "ia": {
+      "file": "قيام 1445/مميزات/008 سورة الأنفال/يا ايها لذين امنوا استجيبوا لله.mp3"
+     }
+    },
+    {
+     "id": "hl1445-38",
+     "order": 38,
+     "kind": "highlight",
+     "title": "إِنَّ اللَّهَ اشْتَرَىٰ مِنَ الْمُؤْمِنِينَ",
+     "durationMs": 53780,
+     "ia": {
+      "file": "قيام 1445/مميزات/009 سورة التوبة/ان الله اشتري من المؤمنين .mp3"
+     }
+    },
+    {
+     "id": "hl1445-39",
+     "order": 39,
+     "kind": "highlight",
+     "title": "قُل لَّن يُصِيبَنَا إِلَّا مَا كَتَبَ اللَّهُ لَنَا",
+     "durationMs": 32740,
+     "ia": {
+      "file": "قيام 1445/مميزات/009 سورة التوبة/قل لن يصيبنا الا ما كتب الله لنا.mp3"
+     }
+    },
+    {
+     "id": "hl1445-40",
+     "order": 40,
+     "kind": "highlight",
+     "title": "لَّقَد تَّابَ اللَّهُ",
+     "durationMs": 48410,
+     "ia": {
+      "file": "قيام 1445/مميزات/009 سورة التوبة/لقد تاب الله.mp3"
+     }
+    },
+    {
+     "id": "hl1445-41",
+     "order": 41,
+     "kind": "highlight",
+     "title": "وَمِنْهُم مَّنْ عَاهَدَ اللَّهَ",
+     "durationMs": 58010,
+     "ia": {
+      "file": "قيام 1445/مميزات/009 سورة التوبة/ومنهم من عاهد الله.mp3"
+     }
+    },
+    {
+     "id": "hl1445-42",
+     "order": 42,
+     "kind": "highlight",
+     "title": "يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَكُونُوا مَعَ الصَّادِقِينَ",
+     "durationMs": 62620,
+     "ia": {
+      "file": "قيام 1445/مميزات/009 سورة التوبة/يا ايها الذين آمنوا اتقوا الله وكونوا مع الصادقين.mp3"
+     }
+    },
+    {
+     "id": "hl1445-43",
+     "order": 43,
+     "kind": "highlight",
+     "title": "أَلَا إِنَّ لِلَّهِ مَا فِي السَّمَاوَاتِ وَالْأَرْضِ",
+     "durationMs": 75300,
+     "ia": {
+      "file": "قيام 1445/مميزات/010 سورة يونس/الا ان لله ما في السماوات والارض.mp3"
+     }
+    },
+    {
+     "id": "hl1445-44",
+     "order": 44,
+     "kind": "highlight",
+     "title": "قُل لَّا أَمْلِكُ لِنَفْسِي ضَرًّا وَلَا نَفْعًا",
+     "durationMs": 79160,
+     "ia": {
+      "file": "قيام 1445/مميزات/010 سورة يونس/قل لا املك لنفسي نفعا ولا ضرا.mp3"
+     }
+    },
+    {
+     "id": "hl1445-45",
+     "order": 45,
+     "kind": "highlight",
+     "title": "وَمِنْهُم مَّن يُؤْمِنُ بِهِ",
+     "durationMs": 70970,
+     "ia": {
+      "file": "قيام 1445/مميزات/010 سورة يونس/ومنهم من يؤمن به .mp3"
+     }
+    },
+    {
+     "id": "hl1445-46",
+     "order": 46,
+     "kind": "highlight",
+     "title": "وَلَوْ أَنَّ قُرْآنًا سُيِّرَتْ بِهِ الْجِبَالُ",
+     "durationMs": 38600,
+     "ia": {
+      "file": "قيام 1445/مميزات/013 سورة الرعد/ولو ان قرانا سيرت به الجبال.mp3"
+     }
+    },
+    {
+     "id": "hl1445-47",
+     "order": 47,
+     "kind": "highlight",
+     "title": "أَلَمْ تَرَ إِلَى الَّذِينَ بَدَّلُوا نِعْمَتَ اللَّهِ",
+     "durationMs": 97220,
+     "ia": {
+      "file": "قيام 1445/مميزات/014 سورة إبراهيم/الم تر الي الذين بدلوا نعمة الله.mp3"
+     }
+    },
+    {
+     "id": "hl1445-48",
+     "order": 48,
+     "kind": "highlight",
+     "title": "أَلَمْ تَرَ كَيْفَ ضَرَبَ اللَّهُ مَثَلًا",
+     "durationMs": 56350,
+     "ia": {
+      "file": "قيام 1445/مميزات/014 سورة إبراهيم/الم تر كيف ضرب الله مثلا.mp3"
+     }
+    },
+    {
+     "id": "hl1445-49",
+     "order": 49,
+     "kind": "highlight",
+     "title": "قَالَتْ لَهُمْ رُسُلُهُمْ",
+     "durationMs": 74460,
+     "ia": {
+      "file": "قيام 1445/مميزات/014 سورة إبراهيم/قالت لهم رسلهم.mp3"
+     }
+    },
+    {
+     "id": "hl1445-50",
+     "order": 50,
+     "kind": "highlight",
+     "title": "أَفَمَن يَخْلُقُ كَمَن لَّا يَخْلُقُ",
+     "durationMs": 81900,
+     "ia": {
+      "file": "قيام 1445/مميزات/016 سورة النحل/افمن يخلق كملا يخلق.mp3"
+     }
+    },
+    {
+     "id": "hl1445-51",
+     "order": 51,
+     "kind": "highlight",
+     "title": "أَوَلَمْ يَرَوْا إِلَىٰ مَا خَلَقَ اللَّهُ مِن شَيْءٍ",
+     "durationMs": 131830,
+     "ia": {
+      "file": "قيام 1445/مميزات/016 سورة النحل/الوم بروا الي ما خلق الله من شئ.mp3"
+     }
+    },
+    {
+     "id": "hl1445-52",
+     "order": 52,
+     "kind": "highlight",
+     "title": "قَدْ مَكَرَ الَّذِينَ مِن قَبْلِهِمْ",
+     "durationMs": 63530,
+     "ia": {
+      "file": "قيام 1445/مميزات/016 سورة النحل/قد مكر الذين من قبلهم.mp3"
+     }
+    },
+    {
+     "id": "hl1445-53",
+     "order": 53,
+     "kind": "highlight",
+     "title": "وَاللَّهُ خَلَقَكُمْ ثُمَّ يَتَوَفَّاكُمْ",
+     "durationMs": 79080,
+     "ia": {
+      "file": "قيام 1445/مميزات/016 سورة النحل/والله خلقكم ثم يتوفاكم.mp3"
+     }
+    },
+    {
+     "id": "hl1445-54",
+     "order": 54,
+     "kind": "highlight",
+     "title": "إِنَّ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ",
+     "durationMs": 118260,
+     "ia": {
+      "file": "قيام 1445/مميزات/018 سورة الكهف/ان الذين آمنوا وعملوا الصالحات.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "id": "hl1447",
+   "title": "مميزات قيام رمضان 1447",
+   "kind": "highlights",
+   "folder": "رمضان 1447/تراويح 1447/مميزات",
+   "fileCount": 42,
+   "totalMs": 2099540,
+   "tracks": [
+    {
+     "id": "hl1447-01",
+     "order": 1,
+     "kind": "highlight",
+     "title": "وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ",
+     "durationMs": 16200,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/002 سورة البقرة/واذا سالك عبادي عني فاني قريب.mp3"
+     }
+    },
+    {
+     "id": "hl1447-02",
+     "order": 2,
+     "kind": "highlight",
+     "title": "وَلَتَجِدَنَّهُمْ أَحْرَصَ النَّاسِ عَلَىٰ حَيَاةٍ",
+     "durationMs": 44180,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/002 سورة البقرة/ولتجدنهم احرص الناس علي حياة.mp3"
+     }
+    },
+    {
+     "id": "hl1447-03",
+     "order": 3,
+     "kind": "highlight",
+     "title": "قُلِ اللَّهُمَّ مَالِكَ الْمُلْكِ تُؤْتِي الْمُلْكَ مَن تَشَاءُ",
+     "durationMs": 44160,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/003 سورة آل عمران/قل اللهم مالك الملك تؤتي الملك من تشاء.mp3"
+     }
+    },
+    {
+     "id": "hl1447-04",
+     "order": 4,
+     "kind": "highlight",
+     "title": "هُنَالِكَ دَعَا زَكَرِيَّا رَبَّهُ",
+     "durationMs": 152520,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/003 سورة آل عمران/هنالك دعا زكريا ربه.mp3"
+     }
+    },
+    {
+     "id": "hl1447-05",
+     "order": 5,
+     "kind": "highlight",
+     "title": "وَبَدَا لَهُم مِّنَ اللَّهِ مَا لَمْ يَكُونُوا يَحْتَسِبُونَ",
+     "durationMs": 47450,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/003 سورة آل عمران/وبدا لهم من الله مالم يكونوا يحتسبون.mp3"
+     }
+    },
+    {
+     "id": "hl1447-06",
+     "order": 6,
+     "kind": "highlight",
+     "title": "وَلَقَدْ نَصَرَكُمُ اللَّهُ بِبَدْرٍ",
+     "durationMs": 69430,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/003 سورة آل عمران/ولقد نصركم الله ببدر.mp3"
+     }
+    },
+    {
+     "id": "hl1447-07",
+     "order": 7,
+     "kind": "highlight",
+     "title": "أَلَمْ تَرَ إِلَى الَّذِينَ قِيلَ لَهُمْ كُفُّوا أَيْدِيَكُمْ",
+     "durationMs": 70440,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/004 سورة النساء/الم تر الي الذين قيل لهم كفوا ايديكم.mp3"
+     }
+    },
+    {
+     "id": "hl1447-08",
+     "order": 8,
+     "kind": "highlight",
+     "title": "لَّا خَيْرَ فِي كَثِيرٍ مِّن نَّجْوَاهُمْ",
+     "durationMs": 39530,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/004 سورة النساء/لا خير في كثير من نجواهم.mp3"
+     }
+    },
+    {
+     "id": "hl1447-09",
+     "order": 9,
+     "kind": "highlight",
+     "title": "وَمَا أَرْسَلْنَا مِن رَّسُولٍ إِلَّا لِيُطَاعَ بِإِذْنِ اللَّهِ",
+     "durationMs": 68690,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/004 سورة النساء/وما ارسلنا من رسول الا ليطاع باذن الله.mp3"
+     }
+    },
+    {
+     "id": "hl1447-10",
+     "order": 10,
+     "kind": "highlight",
+     "title": "وَمَن يُطِعِ اللَّهَ",
+     "durationMs": 28510,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/004 سورة النساء/ومن يطع الله .mp3"
+     }
+    },
+    {
+     "id": "hl1447-11",
+     "order": 11,
+     "kind": "highlight",
+     "title": "يَسْتَخْفُونَ مِنَ النَّاسِ وَلَا يَسْتَخْفُونَ مِنَ اللَّهِ",
+     "durationMs": 69580,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/004 سورة النساء/يستخفون من الناس ولا يستخفون من الله.mp3"
+     }
+    },
+    {
+     "id": "hl1447-12",
+     "order": 12,
+     "kind": "highlight",
+     "title": "لَقَدْ كَفَرَ الَّذِينَ قَالُوا إِنَّ اللَّهَ هُوَ الْمَسِيحُ ابْنُ مَرْيَمَ",
+     "durationMs": 32350,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/005 سورة المائدة/لقد كفرالذين قالوا ان الل ه هو المسيح ابن مريم.mp3"
+     }
+    },
+    {
+     "id": "hl1447-13",
+     "order": 13,
+     "kind": "highlight",
+     "title": "مَا تَيَسَّرَ مِنْ سُورَةِ الْمَائِدَةِ",
+     "durationMs": 111430,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/005 سورة المائدة/ما تيسر من سورة المائدة.mp3"
+     }
+    },
+    {
+     "id": "hl1447-14",
+     "order": 14,
+     "kind": "highlight",
+     "title": "يَا أَهْلَ الْكِتَابِ قَدْ جَاءَكُمْ رَسُولُنَا",
+     "durationMs": 36170,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/005 سورة المائدة/يا اهل الكتاب قد جائكم رسولنا.mp3"
+     }
+    },
+    {
+     "id": "hl1447-15",
+     "order": 15,
+     "kind": "highlight",
+     "title": "قُلْ أَغَيْرَ اللَّهِ",
+     "durationMs": 34630,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/006 سورة الأنعام/قل اغير الله.mp3"
+     }
+    },
+    {
+     "id": "hl1447-16",
+     "order": 16,
+     "kind": "highlight",
+     "title": "وَإِن يَمْسَسْكَ اللَّهُ بِضُرٍّ",
+     "durationMs": 21430,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/006 سورة الأنعام/وان يمسسك الله بضر.mp3"
+     }
+    },
+    {
+     "id": "hl1447-17",
+     "order": 17,
+     "kind": "highlight",
+     "title": "قُل لِّلَّذِينَ كَفَرُوا إِن يَنتَهُوا",
+     "durationMs": 41860,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/008 سورة الأنفال/قل للذين كفروا ان ينتهوا.mp3"
+     }
+    },
+    {
+     "id": "hl1447-18",
+     "order": 18,
+     "kind": "highlight",
+     "title": "لَّقَد تَّابَ اللَّهُ عَلَى النَّبِيِّ",
+     "durationMs": 50690,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/009 سورة التوبة/لقد تاب الله علي النبي.mp3"
+     }
+    },
+    {
+     "id": "hl1447-19",
+     "order": 19,
+     "kind": "highlight",
+     "title": "لَقَدْ جَاءَكُمْ رَسُولٌ مِّنْ أَنفُسِكُمْ",
+     "durationMs": 31100,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/009 سورة التوبة/لقد جائكم رسول من انفسكم.mp3"
+     }
+    },
+    {
+     "id": "hl1447-20",
+     "order": 20,
+     "kind": "highlight",
+     "title": "أَلَا إِنَّ أَوْلِيَاءَ اللَّهِ لَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+     "durationMs": 56060,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/010 سورة يونس/الا ان اولياء الله لا خوف عليه ولا هم يحزنزن.mp3"
+     }
+    },
+    {
+     "id": "hl1447-21",
+     "order": 21,
+     "kind": "highlight",
+     "title": "أَوَاخِرُ سُورَةِ يُونُسَ",
+     "durationMs": 59300,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/010 سورة يونس/أواخر سورة يونس.mp3"
+     }
+    },
+    {
+     "id": "hl1447-22",
+     "order": 22,
+     "kind": "highlight",
+     "title": "فَلَوْلَا كَانَتْ قَرْيَةٌ آمَنَتْ",
+     "durationMs": 43250,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/010 سورة يونس/فلولا كان قرية آمن.mp3"
+     }
+    },
+    {
+     "id": "hl1447-23",
+     "order": 23,
+     "kind": "highlight",
+     "title": "قُلْ مَن يَرْزُقُكُم مِّنَ السَّمَاءِ وَالْأَرْضِ",
+     "durationMs": 44320,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/010 سورة يونس/قل من يرزقكم من السماء والارض.mp3"
+     }
+    },
+    {
+     "id": "hl1447-24",
+     "order": 24,
+     "kind": "highlight",
+     "title": "هُوَ الَّذِي جَعَلَ لَكُمُ اللَّيْلَ",
+     "durationMs": 55960,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/010 سورة يونس/هو الذي جعل لكم الليل.mp3"
+     }
+    },
+    {
+     "id": "hl1447-25",
+     "order": 25,
+     "kind": "highlight",
+     "title": "هُوَ الَّذِي يُسَيِّرُكُمْ فِي الْبَرِّ وَالْبَحْرِ",
+     "durationMs": 71590,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/010 سورة يونس/هو الذي يسيركم في البر والبحر.mp3"
+     }
+    },
+    {
+     "id": "hl1447-26",
+     "order": 26,
+     "kind": "highlight",
+     "title": "وَإِذَا أَذَقْنَا النَّاسَ رَحْمَةً",
+     "durationMs": 20330,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/010 سورة يونس/واذا اذقنا الناس رحمة.mp3"
+     }
+    },
+    {
+     "id": "hl1447-27",
+     "order": 27,
+     "kind": "highlight",
+     "title": "وَاللَّهُ يَدْعُو إِلَىٰ دَارِ السَّلَامِ",
+     "durationMs": 28190,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/010 سورة يونس/والله يدعوا الي دار السلام.mp3"
+     }
+    },
+    {
+     "id": "hl1447-28",
+     "order": 28,
+     "kind": "highlight",
+     "title": "وَجَاوَزْنَا بِبَنِي إِسْرَائِيلَ الْبَحْرَ",
+     "durationMs": 47970,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/010 سورة يونس/وجاوزنا ببني اسرائيل البحر.mp3"
+     }
+    },
+    {
+     "id": "hl1447-29",
+     "order": 29,
+     "kind": "highlight",
+     "title": "وَقَالَ فِرْعَوْنُ ائْتُونِي بِكُلِّ سَاحِرٍ عَلِيمٍ",
+     "durationMs": 55570,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/010 سورة يونس/وقال فرعون أتنوني بكل ساحر عليم.mp3"
+     }
+    },
+    {
+     "id": "hl1447-30",
+     "order": 30,
+     "kind": "highlight",
+     "title": "وَقَالَ مُوسَىٰ رَبَّنَا إِنَّكَ آتَيْتَ فِرْعَوْنَ",
+     "durationMs": 39750,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/010 سورة يونس/وقال موسي انك اتيت فرعون.mp3"
+     }
+    },
+    {
+     "id": "hl1447-31",
+     "order": 31,
+     "kind": "highlight",
+     "title": "وَمَا كَانَ النَّاسُ إِلَّا أُمَّةً",
+     "durationMs": 31760,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/010 سورة يونس/وما كان الناس الا امة.mp3"
+     }
+    },
+    {
+     "id": "hl1447-32",
+     "order": 32,
+     "kind": "highlight",
+     "title": "أَمْ يَقُولُونَ افْتَرَاهُ",
+     "durationMs": 28760,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/011 سورة هود/ام يقولون افتراه.mp3"
+     }
+    },
+    {
+     "id": "hl1447-33",
+     "order": 33,
+     "kind": "highlight",
+     "title": "إِنَّ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَأَخْبَتُوا",
+     "durationMs": 23390,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/011 سورة هود/ان الذين امنوا عملوا الصالحات واخبتوا.mp3"
+     }
+    },
+    {
+     "id": "hl1447-34",
+     "order": 34,
+     "kind": "highlight",
+     "title": "مَن كَانَ يُرِيدُ الْحَيَاةَ الدُّنْيَا وَزِينَتَهَا",
+     "durationMs": 53900,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/011 سورة هود/من كان يريد الحياة الدنيا وزينتها.mp3"
+     }
+    },
+    {
+     "id": "hl1447-35",
+     "order": 35,
+     "kind": "highlight",
+     "title": "وَأُوحِيَ إِلَىٰ نُوحٍ أَنَّهُ لَن يُؤْمِنَ مِن قَوْمِكَ",
+     "durationMs": 67310,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/011 سورة هود/واوحي الي نوح انه لن يؤمن من قومك .mp3"
+     }
+    },
+    {
+     "id": "hl1447-36",
+     "order": 36,
+     "kind": "highlight",
+     "title": "وَقَالَ ارْكَبُوا فِيهَا بِسْمِ اللَّهِ مَجْر۪ىٰهَا",
+     "durationMs": 59930,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/011 سورة هود/وقال اركبوا فيها بسم الله مجريها.mp3"
+     }
+    },
+    {
+     "id": "hl1447-37",
+     "order": 37,
+     "kind": "highlight",
+     "title": "وَلَئِنْ أَذَقْنَا الْإِنسَانَ مِنَّا رَحْمَةً",
+     "durationMs": 59800,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/011 سورة هود/ولان اذقنا الانسان منا رحمة .mp3"
+     }
+    },
+    {
+     "id": "hl1447-38",
+     "order": 38,
+     "kind": "highlight",
+     "title": "وَمَنْ أَظْلَمُ مِمَّنِ افْتَرَىٰ عَلَى اللَّهِ كَذِبًا",
+     "durationMs": 62330,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/011 سورة هود/ومن اظلم ممن افتري علي الله كذبا.mp3"
+     }
+    },
+    {
+     "id": "hl1447-39",
+     "order": 39,
+     "kind": "highlight",
+     "title": "وَجَاءُوا عَلَىٰ قَمِيصِهِ بِدَمٍ كَذِبٍ",
+     "durationMs": 35570,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/012 سورة يوسف/وجاءوا علي قميصه بدم كذب.mp3"
+     }
+    },
+    {
+     "id": "hl1447-40",
+     "order": 40,
+     "kind": "highlight",
+     "title": "وَرَاوَدَتْهُ الَّتِي هُوَ فِي بَيْتِهَا",
+     "durationMs": 34840,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/012 سورة يوسف/وراودته التي هو في بيتها.mp3"
+     }
+    },
+    {
+     "id": "hl1447-41",
+     "order": 41,
+     "kind": "highlight",
+     "title": "وَرَفَعَ أَبَوَيْهِ عَلَى الْعَرْشِ",
+     "durationMs": 62170,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/012 سورة يوسف/ورفع ابوية علي العرش.mp3"
+     }
+    },
+    {
+     "id": "hl1447-42",
+     "order": 42,
+     "kind": "highlight",
+     "title": "وَشَرَوْهُ بِثَمَنٍ بَخْسٍ",
+     "durationMs": 47140,
+     "ia": {
+      "file": "رمضان 1447/تراويح 1447/مميزات/012 سورة يوسف/وشروه بثمن بخس.mp3"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mihrab",
+   "title": "تلاوات محرابية مختارة",
+   "kind": "highlights",
+   "folder": "قيام 1445/مميزات",
+   "fileCount": 10,
+   "totalMs": 454430,
+   "tracks": [
+    {
+     "id": "mihrab-01",
+     "order": 1,
+     "kind": "highlight",
+     "title": "أَلَمْ تَرَ إِلَى الْمَلَإِ مِن بَنِي إِسْرَائِيلَ",
+     "durationMs": 40940,
+     "ia": {
+      "file": "قيام 1445/مميزات/002 سورة البقرة/ألم تر الي الملأ من بني اسرائيل.mp3"
+     }
+    },
+    {
+     "id": "mihrab-02",
+     "order": 2,
+     "kind": "highlight",
+     "title": "أَوَاخِرُ سُورَةِ الْبَقَرَةِ",
+     "durationMs": 65180,
+     "ia": {
+      "file": "قيام 1445/مميزات/002 سورة البقرة/أواخر سورة البقرة.mp3"
+     }
+    },
+    {
+     "id": "mihrab-03",
+     "order": 3,
+     "kind": "highlight",
+     "title": "أَوَكُلَّمَا عَاهَدُوا عَهْدًا",
+     "durationMs": 34510,
+     "ia": {
+      "file": "قيام 1445/مميزات/002 سورة البقرة/اوكلما عاهدوا عهداً.mp3"
+     }
+    },
+    {
+     "id": "mihrab-04",
+     "order": 4,
+     "kind": "highlight",
+     "title": "آيَةُ الْكُرْسِيِّ",
+     "durationMs": 57890,
+     "ia": {
+      "file": "قيام 1445/مميزات/002 سورة البقرة/آية الكرسي.mp3"
+     }
+    },
+    {
+     "id": "mihrab-05",
+     "order": 5,
+     "kind": "highlight",
+     "title": "مَا نَنسَخْ مِنْ آيَةٍ",
+     "durationMs": 41110,
+     "ia": {
+      "file": "قيام 1445/مميزات/002 سورة البقرة/ما ننسخ من آية.mp3"
+     }
+    },
+    {
+     "id": "mihrab-06",
+     "order": 6,
+     "kind": "highlight",
+     "title": "وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ",
+     "durationMs": 15670,
+     "ia": {
+      "file": "قيام 1445/مميزات/002 سورة البقرة/واذا سألك عبادي عني فاني قريب.mp3"
+     }
+    },
+    {
+     "id": "mihrab-07",
+     "order": 7,
+     "kind": "highlight",
+     "title": "وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ",
+     "durationMs": 46540,
+     "ia": {
+      "file": "قيام 1445/مميزات/002 سورة البقرة/وأقيموا الصلاة وآتوا لزكاة.mp3"
+     }
+    },
+    {
+     "id": "mihrab-08",
+     "order": 8,
+     "kind": "highlight",
+     "title": "وَدَّ كَثِيرٌ مِّنْ أَهْلِ الْكِتَابِ لَوْ يَرُدُّونَكُم",
+     "durationMs": 30000,
+     "ia": {
+      "file": "قيام 1445/مميزات/002 سورة البقرة/ود كثير من أهل الكتاب لو يردونكم .mp3"
+     }
+    },
+    {
+     "id": "mihrab-09",
+     "order": 9,
+     "kind": "highlight",
+     "title": "وَقَالَ لَهُمْ نَبِيُّهُمْ إِنَّ اللَّهَ قَدْ بَعَثَ لَكُمْ طَالُوتَ مَلِكًا",
+     "durationMs": 62640,
+     "ia": {
+      "file": "قيام 1445/مميزات/002 سورة البقرة/وقال لهم نبيهم ان الله قد بعث لكم طالوت ملكاً.mp3"
+     }
+    },
+    {
+     "id": "mihrab-10",
+     "order": 10,
+     "kind": "highlight",
+     "title": "يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ",
+     "durationMs": 59950,
+     "ia": {
+      "file": "قيام 1445/مميزات/002 سورة البقرة/يا أيها الذين آمنوا استعينوا بالصبر والصلاة.mp3"
+     }
+    }
+   ]
+  }
+ ]
+}

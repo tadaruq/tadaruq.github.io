@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta name="robots" content="noindex">
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/apps/abdelaziz/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="أرشيف تلاوات الشيخ محمد عبد العزيز">
+  <meta name="theme-color" content="#ECECE9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0E0D12" media="(prefers-color-scheme: dark)">
+  <style>body{background:#ECECE9}@media(prefers-color-scheme:dark){body{background:#0E0D12}}</style>
+
+  <!--
+    Uncomment the tag below to lay the app out underneath the parts of the
+    screen that the device obstructs, such as a display cutout, the rounded
+    corners of the screen, or a home indicator.
+
+    Without it, the browser keeps the app clear of them, and `SafeArea` and
+    `MediaQuery.paddingOf` report no padding. With it, the app covers the whole
+    screen, and it is up to the app to keep its own content out of the way,
+    which is what `SafeArea` is for.
+  -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="تلاوات الشيخ محمد عبد العزيز">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>تلاوات الشيخ محمد عبد العزيز</title>
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <script>
+  /* بيانات المستخدم الجاية من اللينك القديم: تتكتب مرة واحدة، ومن غير ما تمسح حاجة موجودة */
+  (function(){
+    if(location.hash.indexOf('#m=')!==0)return;
+    var K={"flutter.abdelaziz_searches":"L","flutter.abdelaziz_heard":"L","flutter.abdelaziz_maxpos":"S","flutter.abdelaziz_last":"S","flutter.abdelaziz_last_pos":"N","flutter.abdelaziz_favs":"L","flutter.abdelaziz_pos":"S","flutter.abdelaziz_avail_only":"B","flutter.abdelaziz_theme":"S","flutter.aa_heard":"L","flutter.aa_last":"S","flutter.aa_last_pos":"N"};
+    function ok(t,r){if(typeof r!=='string'||r.length>300000)return false;var v=JSON.parse(r);
+      return t==='J'||(t==='L'?Array.isArray(v)&&v.every(function(x){return typeof x==='string'}):t==='N'?typeof v==='number':t==='B'?typeof v==='boolean':typeof v==='string')}
+    try{
+      var d=JSON.parse(decodeURIComponent(location.hash.slice(3)));
+      Object.keys(K).forEach(function(k){
+        try{if(Object.prototype.hasOwnProperty.call(d,k)&&ok(K[k],d[k])&&localStorage.getItem(k)===null)localStorage.setItem(k,d[k])}catch(e){}
+      });
+    }catch(e){}
+    history.replaceState(null,'',location.pathname+location.search);
+  })();
+  </script>
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+
+<style>
+#splash{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;background:#111;color:#eee;font-family:system-ui,sans-serif;text-align:center;z-index:2147483647}
+#splash img{width:112px;height:112px;border-radius:24px;object-fit:cover}#splash b{font-size:19px}#splash span{font-size:14px;max-width:30ch;color:#ddd}
+#boot-retry{min-height:44px;padding-inline:16px;font:inherit;color:#111;background:#eee;border:0;border-radius:8px;cursor:pointer}
+</style>
+<div id="splash" dir="rtl"><img src="icons/Icon-192.png" alt=""><b>تلاوات الشيخ محمد عبد العزيز</b><span id="boot-status" role="status">جاري فتح التطبيق…</span><button id="boot-retry" hidden type="button">إعادة التحميل</button></div>
+<script>
+(function () {
+  var splash = document.getElementById('splash');
+  var message = document.getElementById('boot-status');
+  var retry = document.getElementById('boot-retry');
+  var failed = false;
+  retry.onclick = function () { location.reload(); };
+  var slowTimer = setTimeout(function () {
+    if (splash && !failed) message.textContent = 'التطبيق لسه بيفتح.';
+  }, 15000);
+  var stalledTimer = setTimeout(function () {
+    if (!splash || failed) return;
+    message.textContent = 'التحميل طول. ممكن تستنى أو تعيد التحميل.';
+    retry.hidden = false;
+  }, 60000);
+  function stopTimers() { clearTimeout(slowTimer); clearTimeout(stalledTimer); }
+  function failure() {
+    if (!splash || failed) return;
+    failed = true;
+    stopTimers();
+    message.textContent = 'تعذّر فتح التطبيق. جرّب إعادة التحميل.';
+    retry.hidden = false;
+  }
+  window.addEventListener('flutter-startup-failed', failure, {once: true});
+  window.addEventListener('flutter-first-frame', function () {
+    stopTimers();
+    if (splash) { splash.remove(); splash = null; }
+  }, {once: true});
+  var script = document.createElement('script');
+  script.src = 'flutter_bootstrap.js';
+  script.onerror = failure;
+  document.body.appendChild(script);
+})();
+</script>
+<script>
+  // Saving a recitation on the web build.
+  //
+  // The library has single files up to ~84,000 seconds, which is several
+  // hundred megabytes. Buffering one of those into a Blob kills an iOS tab,
+  // so nothing is ever buffered on iOS, and nothing above MAX_BUFFER is
+  // buffered anywhere. When we do not buffer we hand the URL straight to the
+  // browser with a download anchor: no fetch, no object URL, no memory spike.
+  //
+  // Returns one of 'saved' (the file is downloading), 'direct' (the browser
+  // took the URL itself) or 'failed' (nothing happened). The app shows the
+  // user a line for anything other than 'saved', so a save never silently
+  // turns into playback.
+  var ABDELAZIZ_MAX_BUFFER = 64 * 1024 * 1024;
+
+  window.abdelazizSave = async function (url, name, bytes) {
+    var ua = navigator.userAgent || '';
+    var isIOS = /iPad|iPhone|iPod/.test(ua) ||
+        (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    var known = typeof bytes === 'number' && isFinite(bytes) && bytes > 0;
+    var tooBig = !known || bytes > ABDELAZIZ_MAX_BUFFER;
+
+    function handOff() {
+      try {
+        var a = document.createElement('a');
+        a.href = url;
+        a.download = name;
+        a.rel = 'noopener';
+        document.body.appendChild(a);
+        a.click();
+        setTimeout(function () { a.remove(); }, 4000);
+        return 'direct';
+      } catch (e) {
+        return 'failed';
+      }
+    }
+
+    // iOS: never fetch a recitation, however small the file claims to be.
+    if (isIOS) return handOff() === 'failed' ? 'failed' : 'ios';
+    if (tooBig) return handOff();
+
+    try {
+      var r = await fetch(url, { mode: 'cors' });
+      if (!r.ok) throw new Error('http ' + r.status);
+      var b = await r.blob();
+      var o = document.createElement('a');
+      o.href = URL.createObjectURL(b);
+      o.download = name;
+      document.body.appendChild(o);
+      o.click();
+      setTimeout(function () { URL.revokeObjectURL(o.href); o.remove(); }, 4000);
+      return 'saved';
+    } catch (e) {
+      // The fetch path is refused or fails: hand the URL over rather than
+      // opening the media file in a tab, and report it so the app can say so.
+      return handOff();
+    }
+  };
+</script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta name="robots" content="noindex">
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/apps/samir/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="تطبيق غير رسمي للاستماع إلى دروس الشيخ سمير مصطفى">
+
+  <!--
+    Uncomment the tag below to lay the app out underneath the parts of the
+    screen that the device obstructs, such as a display cutout, the rounded
+    corners of the screen, or a home indicator.
+
+    Without it, the browser keeps the app clear of them, and `SafeArea` and
+    `MediaQuery.paddingOf` report no padding. With it, the app covers the whole
+    screen, and it is up to the app to keep its own content out of the way,
+    which is what `SafeArea` is for.
+  -->
+  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> -->
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="دروس الشيخ سمير">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>دروس الشيخ سمير مصطفى</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    html,body{margin:0;background:#0B1426}
+    #boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;color:#F2E8D5;font-family:sans-serif;font-size:17px;text-align:center;padding:24px;z-index:1}
+    #boot button{display:none;min-height:48px;padding:0 24px;border-radius:24px;border:0;background:#C9965B;color:#0B1426;font-size:17px;font-weight:700}
+  </style>
+</head>
+<body>
+  <script>
+  /* بيانات المستخدم الجاية من اللينك القديم: تتكتب مرة واحدة، ومن غير ما تمسح حاجة موجودة */
+  (function(){
+    if(location.hash.indexOf('#m=')!==0)return;
+    var K={"samir.pos":"S","samir.played":"L","samir.favs":"L","samir.hist":"L","samir.speed":"N","samir.theme":"S","samir.last":"N"};
+    function ok(t,r){if(typeof r!=='string'||r.length>300000)return false;var v=JSON.parse(r);
+      return t==='J'||(t==='L'?Array.isArray(v)&&v.every(function(x){return typeof x==='string'}):t==='N'?typeof v==='number':t==='B'?typeof v==='boolean':typeof v==='string')}
+    try{
+      var d=JSON.parse(decodeURIComponent(location.hash.slice(3)));
+      Object.keys(K).forEach(function(k){
+        try{if(Object.prototype.hasOwnProperty.call(d,k)&&ok(K[k],d[k])&&localStorage.getItem(k)===null)localStorage.setItem(k,d[k])}catch(e){}
+      });
+    }catch(e){}
+    history.replaceState(null,'',location.pathname+location.search);
+  })();
+  </script>
+<style>#splash{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#111;color:#eee;font-family:system-ui,sans-serif;z-index:9;transition:opacity .4s}#splash img{width:112px;height:112px;border-radius:24px;object-fit:cover}#splash b{font-size:19px}#splash span{font-size:14px;opacity:.7}</style>
+<div id="splash" dir="rtl"><img src="icons/Icon-192.png" alt=""><b>دروس الشيخ سمير مصطفى</b><span>جاري التحميل…</span></div><script>window.addEventListener('flutter-first-frame',function(){var s=document.getElementById('splash');if(s){s.style.opacity=0;setTimeout(function(){s.remove()},450)}});</script>
+
+  <div id="boot" role="status"><div id="bootmsg">جارٍ التحميل…</div><button id="bootbtn" onclick="location.reload()">إعادة المحاولة</button></div>
+  <script>
+    (function () {
+      var boot = document.getElementById('boot');
+      function done() { if (boot) { boot.remove(); boot = null; } }
+      window.addEventListener('flutter-first-frame', done, true); document.addEventListener('flutter-first-frame', done, true);
+      setTimeout(function () {
+        if (!boot) return;
+        document.getElementById('bootmsg').textContent = 'التحميل يستغرق وقتًا أطول من المعتاد. تأكد من الاتصال بالإنترنت أو أعد المحاولة. لم يُفقد شيء من محفوظاتك.';
+        document.getElementById('bootbtn').style.display = 'block';
+      }, 20000);
+    })();
+  </script>
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

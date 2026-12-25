@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta name="robots" content="noindex">
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/apps/osama/">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="دروس الشيخ أسامة عبد العظيم - تطبيق غير رسمي">
+
+  <!--
+    Uncomment the tag below to lay the app out underneath the parts of the
+    screen that the device obstructs, such as a display cutout, the rounded
+    corners of the screen, or a home indicator.
+
+    Without it, the browser keeps the app clear of them, and `SafeArea` and
+    `MediaQuery.paddingOf` report no padding. With it, the app covers the whole
+    screen, and it is up to the app to keep its own content out of the way,
+    which is what `SafeArea` is for.
+  -->
+  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> -->
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="دروس الشيخ أسامة عبد العظيم">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <meta name="theme-color" content="#55613A">
+  <style>
+    html,body{margin:0;height:100%;background:#ECE8E0}
+    @media (prefers-color-scheme: dark){html,body{background:#171A12}#boot{color:#E8E4D8}}
+    #boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;font-family:"Noto Naskh Arabic",serif;font-size:18px;color:#3B4226;text-align:center;padding:24px;z-index:5}
+    #boot button{font:inherit;padding:10px 28px;border:1.5px solid currentColor;background:transparent;color:inherit;border-radius:8px;cursor:pointer;min-height:48px}
+    #boot .msg{display:none}
+    #boot.failed .msg{display:block}
+    #boot.failed .wait{display:none}
+  </style>
+  <title>دروس الشيخ أسامة عبد العظيم</title>
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <script>
+  /* بيانات المستخدم الجاية من اللينك القديم: تتكتب مرة واحدة، ومن غير ما تمسح حاجة موجودة */
+  (function(){
+    if(location.hash.indexOf('#m=')!==0)return;
+    var K={"osama.fav":"L","osama.hist":"L","osama.done":"L","osama.prog":"S","osama.theme":"S","osama.speed":"N","osama.last":"N","osama.autoSave":"B","osama.autoWifi":"B"};
+    function ok(t,r){if(typeof r!=='string'||r.length>300000)return false;var v=JSON.parse(r);
+      return t==='J'||(t==='L'?Array.isArray(v)&&v.every(function(x){return typeof x==='string'}):t==='N'?typeof v==='number':t==='B'?typeof v==='boolean':typeof v==='string')}
+    try{
+      var d=JSON.parse(decodeURIComponent(location.hash.slice(3)));
+      Object.keys(K).forEach(function(k){
+        try{if(Object.prototype.hasOwnProperty.call(d,k)&&ok(K[k],d[k])&&localStorage.getItem(k)===null)localStorage.setItem(k,d[k])}catch(e){}
+      });
+    }catch(e){}
+    history.replaceState(null,'',location.pathname+location.search);
+  })();
+  </script>
+  <div id="boot" role="status" aria-live="polite">
+    <div class="wait">جارٍ التحميل…</div>
+    <div class="msg">تعذّر تحميل التطبيق. تحقق من الاتصال بالإنترنت ثم أعد المحاولة. محفوظاتك على جهازك لن تُمسح.</div>
+    <button class="msg" type="button" onclick="location.reload()">إعادة المحاولة</button>
+  </div>
+  <script>
+    (function(){
+      var boot=document.getElementById('boot');
+      function done(){ if(boot&&boot.parentNode){boot.parentNode.removeChild(boot);} boot=null; clearTimeout(t); }
+      function fail(){ if(boot){boot.className='failed';} }
+      var t=setTimeout(fail,20000);
+      window.addEventListener('flutter-first-frame',done);
+      window.addEventListener('error',function(e){ if(boot && e.target && e.target.tagName==='SCRIPT'){fail();} },true);
+    })();
+  </script>
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
