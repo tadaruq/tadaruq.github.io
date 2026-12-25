@@ -1,0 +1,248 @@
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; script-src-attr 'none'; worker-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' https://cdn.jsdelivr.net https://raw.githubusercontent.com https://api.alquran.cloud https://alquran.cloud https://dorar.net; frame-src https://www.youtube.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"><meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المصادر — تدارُك</title>
+<style>
+:root{--bg:#F8F3E7;--card:#FFFDF9;--ink:#173B39;--soft:#63756E;--deep:#173B39;--line:#D5E1D8;--gold:#806A45}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);direction:rtl;
+ font-family:system-ui,"Segoe UI",sans-serif;line-height:2;padding:24px 16px 60px}
+.w{max-width:720px;margin:0 auto}
+h1{font-size:26px;color:var(--deep);margin:0 0 18px}
+h2{font-size:17px;color:var(--gold);margin:24px 0 6px}
+p,li{font-size:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-top:12px}
+a{color:var(--deep)}
+.note{background:#EAEFE7;border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:15px;margin-top:18px}
+footer{margin-top:30px;font-size:13px;color:var(--soft)}
+</style>
+<div class="w">
+<h1>مصادر مواد التطبيق</h1>
+
+<h2>القرآن الكريم</h2>
+<div class="box">
+<p><strong>مرجع المصحف:</strong> مصحف المدينة النبوية برواية حفص عن عاصم الصادر عن <strong>مجمع الملك فهد لطباعة المصحف الشريف</strong>. في قارئ تدارُك لا يُعاد تدفق الآيات كنص HTML؛ تُعرض الصفحة كوحدة ثابتة حتى تبقى بدايات الأسطر ونهاياتها وحدود الصفحات مطابقة لتخطيط المصحف المطبوع ذي ٦٠٤ صفحات.</p>
+<p><a href="https://dm.qurancomplex.gov.sa/" target="_blank" rel="noopener">النسخة الرقمية الرسمية لمصحف المدينة — مجمع الملك فهد</a></p>
+<p><strong>طبقة العرض التفاعلي:</strong> يستخدم تدارُك ملفات SVG لطبعة حفص/KFQC من مشروع <a href="https://github.com/quranpedia/quran-svg" target="_blank" rel="noopener">Quranpedia quran-svg</a>، وهي صفحات متجهية ثابتة مع طبقة مضلعات شفافة لتحديد الآية عند الضغط. هذه الطبقة تقنية فقط؛ المرجع القرآني هو مصحف المدينة الصادر عن المجمع. تدارُك يثبت إصدارًا محددًا من الملفات بدل تتبع فرع متغير، ولا يعدّل نص الصفحة أو ترتيب أسطرها.</p>
+<p><strong>التفسير الميسر:</strong> إعداد مجموعة من العلماء، وإصدار <a href="https://qurancomplex.gov.sa/en/techquran/dev/" target="_blank" rel="noopener">مجمع الملك فهد لطباعة المصحف الشريف</a>. تنص منصة المطورين التابعة للمجمع على أن النسخة الرقمية من «التفسير الميسر» خدمة للمطورين والباحثين ودور النشر لاستخدامها في التطبيقات، وأن المحتوى موثوق ومعتمد من المجمع. في R45 يعرض تدارُك نص التفسير الميسر كاملًا للآية المختارة داخل قارئ المصحف. المرجع العلمي والرقمي هو إصدار مجمع الملك فهد، بينما يستخدم النقل التشغيلي المحدد للآية نسخة <code>ar.muyassar</code> عبر <a href="https://alquran.cloud/api" target="_blank" rel="noopener">واجهة AlQuran.cloud العامة</a>؛ ولا ينسب تدارُك AlQuran.cloud كمؤلف أو ناشر للتفسير.</p>
+<p><strong>قصص الأنبياء وقصص القرآن:</strong> المصدر الأول في المادة الجديدة هو نص القرآن الكريم، وتُراجع الدلالة العامة للآيات على «التفسير الميسر» الصادر عن مجمع الملك فهد. الصياغة داخل تدارُك تعليمية أصلية وغير حرفية، وتُستبعد التفاصيل القصصية التي لا يثبتها القرآن أو مصدر صحيح معتبر. أضيف مساران مستقلان: «قصص الأنبياء» و«قصص القرآن»، وكل قصة تعرض مواضعها القرآنية وتنبيهًا صريحًا على ما لا يجوز الجزم به.</p>
+
+</div>
+
+<h2>الحديث الشريف</h2>
+<div class="box">
+<p><em>ملاحظة عن التشكيل:</em> نصوص رياض الصالحين في المصدر غير مشكّلة، ولم نُشكّلها آليًّا تحرّزًا من الخطأ في ضبط الحديث.</p>
+<p><strong>رياض الصالحين</strong> للإمام أبي زكريا يحيى بن شرف النووي (ت ٦٧٦هـ). مرجع نص الكتاب الظاهر في تدارُك: <a href="https://old.shamela.ws/index.php/book/12014" target="_blank" rel="noopener">طبعة مؤسسة الرسالة بتحقيق شعيب الأرنؤوط — المكتبة الشاملة</a>. ويُستخدم رابط الحديث المفرد عند الحاجة للوصول السريع إلى موضعه، بينما يبقى مرجع الكتاب نفسه ظاهرًا في مقدمة القسم وصفحة الحديث.</p>
+<p><strong>مرجع شرح رياض الصالحين داخل التطبيق:</strong> <a href="https://foundation.binothaimeen.net/ar/books/show/76e12fcc-d35a-417d-a68b-954c0bf06bc6" target="_blank" rel="noopener">شرح رياض الصالحين — الشيخ محمد بن صالح العثيمين رحمه الله — مؤسسة الشيخ الرسمية</a>. الشرح المبسط الظاهر في تدارُك صياغة تعليمية موجزة وليس نقلًا حرفيًا؛ والمرجع الرسمي ظاهر قبل الشرح في صفحة الحديث.</p>
+<p><strong>الأربعون النووية:</strong> متن الإمام النووي في ٤٢ حديثًا، مع رابط تحقق لكل حديث على <a href="https://sunnah.com/nawawi40" target="_blank" rel="noopener">Sunnah.com</a>. <strong>مرجع الشرح:</strong> <a href="https://foundation.binothaimeen.net/ar/books/show/7c9cb3e2-3b02-4ad9-97dc-5db895d9a98c" target="_blank" rel="noopener">شرح الأربعين النووية — الشيخ محمد بن صالح العثيمين رحمه الله — مؤسسة الشيخ الرسمية</a>. الملخصات التعليمية ليست اقتباسات حرفية.</p>
+<p><strong>السيرة النبوية:</strong> المرجع الأساسي للمختصر العام هو <a href="https://risala.prh.gov.sa/ar/contents/321" target="_blank" rel="noopener">«رسول الإسلام محمد ﷺ» — اللجنة العلمية برئاسة الشؤون الدينية بالمسجد الحرام والمسجد النبوي</a>. ولتفاصيل المحطات الكبرى مثل الهجرة وبدر وأحد والخندق والحديبية وخيبر وفتح مكة وتبوك نُحيل إلى الموضع المباشر في <a href="https://shamela.ws/book/22669" target="_blank" rel="noopener">«سير أعلام النبلاء» للإمام الذهبي — قسم السيرة النبوية</a>. بطاقة تدارُك تعرض خلاصة سريعة ثم تفصيلًا متوسطًا بصياغة تعليمية، وليست نقلًا حرفيًا من أي كتاب. وللتوسع بكتاب متوسط أضفنا <a href="https://foundation.binothaimeen.net/ar/books/show/912876fb-29ac-4750-b214-fee87b56a2f7?categ_id=c206a512-4395-4445-9c32-ef649e81f7d2&categ_title=%D8%A7%D9%84%D8%B3%D9%8A%D8%B1%D8%A9+%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9" target="_blank" rel="noopener">«التعليق على نور اليقين في سيرة سيد المرسلين» للشيخ محمد بن صالح العثيمين رحمه الله — مؤسسة الشيخ الرسمية</a>.</p>
+<p><strong>الصحابة رضي الله عنهم:</strong> الدفعة الأولى داخل التطبيق تضم ٢٤ من أشهر الصحابة والصحابيات. المصدر المباشر تحت كل شخصية هو ترجمتها في <a href="https://shamela.ws/book/22669" target="_blank" rel="noopener">«سير أعلام النبلاء» للإمام الذهبي</a>، مع اعتماد <a href="https://shamela.ws/book/9767" target="_blank" rel="noopener">«الإصابة في تمييز الصحابة» للحافظ ابن حجر</a> مرجعًا عامًا للتحقق من التراجم. نقتصر في الملخص على الحقائق المشهورة المستقرة ونترك الحكايات أو التفاصيل المختلف في أسانيدها ما لم تُتحقق مستقلًا.</p>
+<p>النسخة الحالية من ملف البيانات تعرض الأحاديث تحت الكتب العشرين ولا تحمل بيانات الأبواب الداخلية كاملة؛ لذلك لا ننسب تقسيمًا تفصيليًا غير موجود في المصدر المحلي. وللنص المشكول تُراجع النسخ المضبوطة في المصادر الحديثية، بدل إضافة تشكيل آلي يحتمل الخطأ.</p>
+<p>ونُصوص الأحاديث المذكورة في أبواب الأذكار والأدعية من كتب السنة المشهورة، وقد ذُكر مصدر كل دعاء بجانبه.</p>
+</div>
+
+<h2>الأذكار والأدعية</h2>
+<div class="box">
+<p>من القرآن الكريم والسنة النبوية والآثار الثابتة، ولم يُدرج فيها شيء بلا أصل موثّق. وتحت كل دعاء يظهر مصدره ورابط التحقق عند توفره.</p>
+<p><strong>المرجع الجامع للأذكار:</strong> <a href="https://risala.prh.gov.sa/ar/content/51" target="_blank" rel="noopener">حصن المسلم من أذكار الكتاب والسنة — الشيخ سعيد بن علي بن وهف القحطاني — النسخة المنشورة في رسالة الحرمين التابعة لرئاسة الشؤون الدينية بالمسجد الحرام والمسجد النبوي</a>. يظهر هذا المرجع فوق كل قسم من أقسام الأذكار، مع إبقاء مرجع كل ذكر تحته.</p>
+<p><strong>الفهرسة الرقمية الكاملة لحصن المسلم داخل تدارُك:</strong> تُحمّل عند فتح القسم من مشروع <a href="https://github.com/asellam/HisnElMuslim" target="_blank" rel="noopener">HisnElMuslim</a> المفتوح بترخيص MIT. يذكر صاحب المشروع أنه نقل النص من الكتاب المطبوع وقارنه بنسخة رقمية لتصحيح الأخطاء. هذه البيانات الرقمية وسيلة عرض وليست مرجعًا شرعيًا مستقلًا؛ عند التعارض يُقدَّم الكتاب الرسمي المنشور في «رسالة الحرمين».</p>
+<p><strong>أدعية الصحابة:</strong> يضم هذا الباب أدعية ثبتت عن بعض الصحابة رضي الله عنهم، أو أدعية علّمها النبي ﷺ لصحابي بعينه. توضَّح هذه الصفة تحت كل دعاء حتى لا يُنسب الدعاء إلى الصحابي على أنه من إنشائه إذا كان في الأصل تعليمًا نبويًا.</p>
+<ul>
+<li><a href="https://dorar.net/hadith/sharh/13108" target="_blank" rel="noopener">دعاء أبي بكر الصديق رضي الله عنه — صحيح البخاري (834)</a></li>
+<li><a href="https://dorar.net/hadith/sharh/152373" target="_blank" rel="noopener">دعاء علي بن أبي طالب رضي الله عنه — صحيح مسلم (2725)</a></li>
+<li><a href="https://dorar.net/h/LH2zEKy3" target="_blank" rel="noopener">وصية معاذ بن جبل رضي الله عنه — أبو داود والنسائي، إسناده قوي</a></li>
+<li><a href="https://dorar.net/hadith/sharh/110411" target="_blank" rel="noopener">دعاء عائشة رضي الله عنها في ليلة القدر — الترمذي: حسن صحيح</a></li>
+<li><a href="https://dorar.net/h/Kjp437Nb" target="_blank" rel="noopener">دعاء أبي الدرداء رضي الله عنه — أثر صحيح الإسناد</a></li>
+</ul>
+</div>
+
+<h2>مواقيت الصلاة والقبلة</h2>
+<div class="box">
+<p>تُحسب داخل جهازك بالمعادلات الفلكية المعتمدة، مع اختيار طريقة الحساب: الهيئة المصرية العامة للمساحة، أم القرى، رابطة العالم الإسلامي، جامعة العلوم الإسلامية بكراتشي، أو ISNA. واتجاه القبلة يُحسب بالدائرة الكبرى إلى إحداثيات الكعبة.</p>
+<p>ويُنصح بمقارنة المواقيت أول مرة بتوقيت مسجدك، فالفرق اليسير يعود لاختلاف طريقة الحساب.</p>
+</div>
+
+<h2>مواد أعمال القلوب وأمراضها والعقبات</h2>
+<div class="box">
+<p>مادة هذا القسم مجموعة ومصاغة من كتب أهل العلم في التزكية وأعمال القلوب — ومنها <em>إغاثة اللهفان</em> و<em>روضة المحبين</em> لابن القيم — ومن فتاوى ومقالات المواقع العلمية، ومنها:</p>
+<ul>
+<li><a href="https://dorar.net/aqeeda" target="_blank" rel="noopener">الدرر السنية — الموسوعة العقدية</a></li>
+<li><a href="https://dorar.net/alakhlaq" target="_blank" rel="noopener">الدرر السنية — موسوعة الأخلاق والسلوك</a></li>
+<li><a href="https://www.islamweb.net/ar/fatwa/253699/" target="_blank" rel="noopener">إسلام ويب — أمراض القلوب: أنواعها وأحكامها ودواؤها</a></li>
+<li><a href="https://www.islamweb.net/ar/fatwa/17323/" target="_blank" rel="noopener">إسلام ويب — أربع أدوية لعلاج أمراض القلوب</a></li>
+<li><a href="https://www.islamweb.net/ar/fatwa/117096/" target="_blank" rel="noopener">إسلام ويب — جماع أمراض القلب ودواؤها</a></li>
+</ul>
+<p>ويوجد تحت كل باب في التطبيق رابطُ مصدره للرجوع والتوسّع.</p>
+</div>
+
+
+<h2>ما لا يسع المسلم جهله</h2>
+<div class="box">
+<p><strong>المرجع العام المعتمد للقسم:</strong> كتاب <em>ما لا يسع المسلم جهله</em>، تأليف اللجنة العلمية برئاسة الشؤون الدينية بالمسجد الحرام والمسجد النبوي. تصف الجهة الناشرة الكتاب بأنه يجمع أصول العقيدة وشرائع الإسلام ومحاسن الآداب، وتذكر مقدمته أنه رسالة موجزة في أهم ما يحتاجه المسلم في عقيدته وعباداته ومعاملاته.</p>
+<p><a href="https://risala.prh.gov.sa/ar/contents/251" target="_blank" rel="noopener">المصدر الرسمي — رئاسة الشؤون الدينية بالمسجد الحرام والمسجد النبوي ↗</a></p>
+<p>المعروض في تدارُك خريطة تعليمية مختصرة بصياغة أصلية، ويظهر تحت كل بطاقة دليلها أو مرجعها الخاص أيضًا. لا يُقصد بالقسم الاستغناء عن سؤال أهل العلم في النوازل والتفاصيل الشخصية.</p>
+</div>
+
+<h2>الفقه الميسر</h2>
+<div class="box">
+<p>المادة المعروضة في التطبيق <strong>تلخيص تعليمي غير حرفي</strong> مستفاد من كتاب <em>الفقه الميسر في ضوء الكتاب والسنة</em>، إعداد مجموعة من العلماء، وزارة الشؤون الإسلامية والدعوة والإرشاد، وطبع مجمع الملك فهد لطباعة المصحف الشريف (1424هـ)، مع إحالات قرآنية وحديثية عند الحاجة.</p>
+<p><a href="https://islamhouse.com/ar/books/203277" target="_blank" rel="noopener">الفقه الميسر في ضوء الكتاب والسنة — نسخة المكتبة الوقفية</a></p>
+<p>في مسائل الخلاف أو الوقائع الخاصة، لا يعرض التطبيق نفسه بوصفه جهة إفتاء، ويُنصح بسؤال أهل العلم الموثوقين.</p>
+</div>
+
+<h2>أسماء الله الحسنى</h2>
+<p>اعتمد القسم على قائمة موثقة بالأدلة من القرآن والسنة، مع تبسيط المعنى وصياغة «أثر الإيمان بالاسم» بأسلوب تربوي. في صفحة كل اسم نُبقي رقم الورود المذكور في المرجع التعليمي منفصلًا، ونستخرج كذلك مواضع اللفظ مباشرةً من نص المصحف المحلي داخل التطبيق بعد إزالة التشكيل. هذه المطابقة اللفظية أداة بحث وليست وحدها حكمًا بأن كل موضع هو إطلاقٌ للاسم على الله؛ وثبوت الاسم يُرجع فيه إلى الدليل العقدي.</p>
+<p>أما السنة، فيعرض التطبيق شواهد ثابتة لبعض الأسماء، ثم يستخدم عند توفر الإنترنت <strong>واجهة الموسوعة الحديثية الرسمية (API) للدرر السنية</strong> لعرض نتائج البحث داخل صفحة الاسم. لا ندّعي أن نتيجة API المحلية حصرٌ لجميع طرق الحديث ورواياته؛ لذلك يوجد أيضًا رابط للبحث الكامل في الموسوعة، وتبقى درجة كل رواية وحكم المحدث كما في المصدر.</p>
+<ul>
+<li><a href="https://islamcontent.com/ar/content/5028" target="_blank" rel="noopener">موسوعة المحتوى الإسلامي — «ولله الأسماء الحسنى فادعوه بها»</a> — القائمة، أدلة الثبوت، جدول عدد الورود القرآني، ومادة المعاني.</li>
+<li><a href="https://dorar.net/" target="_blank" rel="noopener">الدرر السنية — الموسوعة الحديثية والعقدية</a> — مراجعة تخريج الأحاديث وثبوت الأسماء من السنة.</li>
+<li><a href="https://dorar.net/article/389/" target="_blank" rel="noopener">الدرر السنية — خدمة واجهة الموسوعة الحديثية API</a> — جلب نتائج البحث الحديثي المباشرة داخل صفحة الاسم.</li>
+<li><a href="https://binbaz.org.sa/fatwas/19899/" target="_blank" rel="noopener">موقع الشيخ عبد العزيز بن باز — «أسماء الله وفضل من أحصاها»</a> — في معنى الإحصاء: الحفظ مع التدبر والعمل بالمقتضى.</li>
+<li>القرآن الكريم — أصل الأدلة القرآنية المذكورة في المرجع.</li>
+<li>صحيح البخاري وصحيح مسلم — أصل حديث «إن لله تسعة وتسعين اسمًا…» كما أحال إليه موقع ابن باز.</li>
+</ul>
+<p class="note"><strong>تنبيه:</strong> «الفائدة» في التطبيق تعني أثر معرفة الاسم والإيمان به والعمل بمقتضاه، ولا تعني تحديد وردٍ بعدد معين أو وعدٍ دنيوي خاص بلا دليل.</p>
+
+<h2>إشكاليات — المسار المتقدم</h2>
+<div class="box">
+<p>هذا القسم اختياري وموجّه لمن يريد نقاشًا أعمق لإشكالات الالتزام والتدين والعمل للدين. المادة داخل تدارُك <strong>تلخيص تعليمي غير حرفي</strong> لمحاضرات د. أحمد عبد المنعم، وليست فتوى شخصية ولا اقتباسًا حرفيًا عنه. يظهر رابط الفيديو الأصلي والتوقيت تحت كل فكرة داخل التطبيق حتى يمكن الرجوع إلى السياق الكامل.</p>
+<p><strong>المواد الأصلية المستخدمة:</strong></p><ul><li><a href="https://www.youtube.com/watch?v=O0P4zEgaLvs" target="_blank" rel="noopener">إشكاليات البناء المعرفي — د. أحمد عبد المنعم ↗</a></li>
+<li><a href="https://www.youtube.com/watch?v=hQS528QM8z0" target="_blank" rel="noopener">إشكاليات اختيار الثغر — د. أحمد عبد المنعم ↗</a></li>
+<li><a href="https://www.youtube.com/watch?v=XxQuHzfZgow" target="_blank" rel="noopener">الحور بعد الكور — د. أحمد عبد المنعم ↗</a></li>
+<li><a href="https://www.youtube.com/watch?v=qaL_DRSzC6Y" target="_blank" rel="noopener">الثبات في وقت الفتن — د. أحمد عبد المنعم ↗</a></li>
+<li><a href="https://www.youtube.com/watch?v=5_X4LkoS8TE" target="_blank" rel="noopener">أنماط التدين المعاصر (1) — د. أحمد عبد المنعم ↗</a></li>
+<li><a href="https://www.youtube.com/watch?v=GVfT1FD0IRw" target="_blank" rel="noopener">أنماط التدين المعاصر (2) — د. أحمد عبد المنعم ↗</a></li>
+<li><a href="https://www.youtube.com/watch?v=E22X3uxunNE" target="_blank" rel="noopener">القرار الثاني — د. أحمد عبد المنعم ↗</a></li>
+<li><a href="https://www.youtube.com/watch?v=4OdO5hhEUZ0" target="_blank" rel="noopener">إشكالية التفكير الهندسي — د. أحمد عبد المنعم ↗</a></li>
+<li><a href="https://www.youtube.com/watch?v=xW95gdjHo1M" target="_blank" rel="noopener">إعادة ضبط — د. أحمد عبد المنعم ↗</a></li>
+<li><a href="https://www.youtube.com/watch?v=PXDF7HJ4WW0" target="_blank" rel="noopener">إعادة ضبط (2): مفاهيم الاستضعاف — د. أحمد عبد المنعم ↗</a></li>
+<li><a href="https://www.youtube.com/watch?v=c577DhHsm4U" target="_blank" rel="noopener">إشكالية اختلاف النخب — د. أحمد عبد المنعم ↗</a></li>
+<li><a href="https://www.youtube.com/watch?v=IIbrgo6ivY8" target="_blank" rel="noopener">إشكالية اليأس والإحباط وترك العمل — د. أحمد عبد المنعم ↗</a></li>
+<li><a href="https://www.youtube.com/watch?v=WLaENY1FJaE" target="_blank" rel="noopener">جوابات إشكاليات الإشكاليات — د. أحمد عبد المنعم ↗</a></li></ul>
+<p><a href="https://www.youtube.com/playlist?list=PLnpYU8_AiEPeOynF9Q35m_3QgRq-yFtaC" target="_blank" rel="noopener">قائمة تشغيل السلسلة على YouTube ↗</a></p>
+</div>
+
+<h2>قسم فقه النفس</h2>
+<div class="box"><p>الإطار التربوي مستفاد من مشروع <strong>«فقه النفس | مكاني»</strong> بإشراف د. عبد الرحمن ذاكر الهاشمي. الموقع الرسمي يعرّف فقه النفس بأنه فهم النفس من خلال خالقها ووحيه، ويذكر اعتماده على «العقل والوحي والنظر» مع كون الوحي المرجع المعتمد، ويعرض مسارات لقراءة النفس والتعامل مع الآخرين في الحياة اليومية.</p>
+<ul>
+<li><a href="https://makany.co/" target="_blank" rel="noopener">فقه النفس | مكاني — الموقع الرسمي والمنهج والمشرف ↗</a></li>
+<li><a href="https://www.youtube.com/@MakanyWorld" target="_blank" rel="noopener">مكاني — القناة الرسمية ↗</a></li>
+<li><a href="https://mcourses.makany.co/courses/wanafs" target="_blank" rel="noopener">مكاني — «ونفس» ↗</a></li>
+</ul>
+<p>عبارات تدارُك ليست اقتباسات حرفية من د. عبد الرحمن ذاكر إلا إذا نُص على ذلك. هي صياغة تعليمية مستفادة من المنهج، بينما كل حكم أو توجيه شرعي يُسند كذلك إلى دليل شرعي ظاهر داخل البطاقة.</p>
+<p><strong>الحد الطبي:</strong> تدارُك لا يشخّص الاكتئاب أو القلق أو غيرهما. عند أعراض مستمرة أو معطلة للدراسة/العمل/العلاقات، أو وجود أفكار إيذاء للنفس، يلزم طلب تقييم ومساعدة مهنية مناسبة.</p>
+<ul><li><a href="https://www.who.int/news-room/fact-sheets/detail/depression" target="_blank" rel="noopener">منظمة الصحة العالمية — الاكتئاب ↗</a></li><li><a href="https://www.nhs.uk/mental-health/conditions/depression-in-adults/diagnosis/" target="_blank" rel="noopener">NHS — تشخيص الاكتئاب ومتى تطلب المساعدة ↗</a></li></ul></div>
+<h2>الخطوط</h2>
+<div class="box">
+<p>خط المصحف: KFGQPC Hafs من مجمع الملك فهد. وخطا الواجهة: <em>Amiri</em> و<em>IBM Plex Sans Arabic</em>، وكلاهما مفتوح المصدر ومضمَّن داخل التطبيق ليعمل بدون إنترنت.</p>
+</div>
+
+<div class="note">
+<strong>تنبيه علمي:</strong> ما كان من القرآن أو الحديث فمنسوب لمصدره، وما كان من الصياغة والترتيب والتوجيه العملي فهو جهد بشري يقبل الخطأ والتصحيح. فإن وجدتَ خطأً في نصٍّ أو نسبةٍ أو حكمٍ، فأبلغنا لنصلحه — وجزاك الله خيرًا.
+</div>
+
+
+<section>
+<h2>فقه البوصلة: المقاصد والأولويات والواقع</h2>
+<p>المسار صياغة تعليمية من تدارُك لتعليم طريقة ترتيب السؤال والفهم، لا لإصدار فتوى شخصية. يظهر المصدر داخل كل مستوى وحالة تطبيقية.</p>
+<ul>
+<li><a href="https://iifa-aifi.org/ar/2268.html" target="_blank" rel="noopener">مجمع الفقه الإسلامي الدولي — قرار 167 (18/5): المقاصد الشرعية ودورها في استنباط الأحكام</a></li>
+<li><a href="https://www.dar-alifta.org/ar/articles/details/5212/%D9%85%D9%82%D8%A7%D8%B5%D8%AF-%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D8%B9%D8%A9" target="_blank" rel="noopener">دار الإفتاء المصرية — مقاصد الشريعة</a></li>
+<li><a href="https://aliftaa.jo/Research/79/" target="_blank" rel="noopener">دائرة الإفتاء العام الأردنية — تأصيل الأولويات وكيفية تحديدها</a></li>
+<li><a href="https://www.dar-alifta.org/ar/fatwaconcepts/fatwa-approach" target="_blank" rel="noopener">دار الإفتاء المصرية — منهج الفتوى ومراعاة الزمان والمكان والأحوال والأشخاص</a></li>
+</ul>
+</section>
+<section>
+<h2>مجاهدة النفس: المصادر الشرعية والعلمية</h2>
+<p>المحتوى يفصل بين الحكم الشرعي والمعلومة الصحية/السلوكية، ويعرض الخلاف الفقهي المعتبر في الموسيقى كخلاف، ولا يجعل تقدير حجم العقبة حكمًا على الشخص.</p>
+<ul>
+<li><a href="https://www.dar-alifta.org/ar/Fatwa/Details/11799/%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%AA%D8%AF%D8%AE%D9%8A%D9%86" target="_blank" rel="noopener">دار الإفتاء المصرية — حكم التدخين، فتوى 718</a></li>
+<li><a href="https://www.who.int/news-room/fact-sheets/detail/tobacco" target="_blank" rel="noopener">منظمة الصحة العالمية — Tobacco and nicotine</a></li>
+<li><a href="https://www.who.int/publications/i/item/9789240096431" target="_blank" rel="noopener">منظمة الصحة العالمية — Clinical treatment guideline for tobacco cessation in adults</a></li>
+<li><a href="https://aliftaa.jo/fatwa/3463/" target="_blank" rel="noopener">دائرة الإفتاء الأردنية — حكم سماع الموسيقى</a></li>
+<li><a href="https://www.dar-alifta.org/ar/Fatwa/Details/16350/%D8%AD%D9%83%D9%85-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%A7%D9%84%D8%BA%D9%86%D8%A7%D8%A1-%D9%88%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%89-%D9%81%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA" target="_blank" rel="noopener">دار الإفتاء المصرية — الغناء والموسيقى وضوابطها</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9298910/" target="_blank" rel="noopener">Branje et al. — مراجعة علمية في تطور الهوية بالمراهقة وبدايات الرشد</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/29189034/" target="_blank" rel="noopener">Epton et al. — Meta-analysis: goal setting and behavior change</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/26479070/" target="_blank" rel="noopener">Harkin et al. — Meta-analysis: monitoring goal progress</a></li>
+</ul>
+</section>
+<section>
+<h2>العمل والنفع — اختيار باب مناسب</h2>
+<p>الترشيح خوارزمية ملاءمة عملية مبنية على ما يختاره المستخدم عن وقته ومسؤولياته ومهاراته، وليس ترتيبًا لفضل الناس أو حكمًا بأن بابًا بعينه واجب عليه. الأصل الفقهي العام هو المسؤولية وفروض الكفايات والتعاون على البر.</p>
+<ul>
+<li><a href="https://dar-alifta.org/ar/ourreligion/details/6661/%D8%AA%D8%AD%D9%85%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D8%A6%D9%88%D9%84%D9%8A%D8%A9" target="_blank" rel="noopener">دار الإفتاء المصرية — تحمل المسئولية وفروض الكفايات وحاجات المجتمع</a></li>
+<li><a href="https://quran.com/5/2" target="_blank" rel="noopener">القرآن الكريم — المائدة 5:2</a></li>
+<li><a href="https://quran.com/66/6" target="_blank" rel="noopener">القرآن الكريم — التحريم 66:6</a></li>
+<li><a href="https://sunnah.com/bukhari:5027" target="_blank" rel="noopener">صحيح البخاري 5027 — تعلم القرآن وتعليمه</a></li>
+</ul>
+</section>
+<section id="tazkiyah-r33-sources">
+<h2>منهج التزكية والعقبات — مراجع R33</h2>
+<p>من R33 لم تعد مستويات أعمال القلوب وأمراض القلوب والعقبات تكرارًا لنفس البطاقة. صار لكل موضوع مسار من خمس طبقات: تعريف وحدود، جذور وبناء، نصوص وشرح أهل العلم، علاج/تدريب متدرج، ثم وقاية ومراجعة. كل نقطة داخل المستوى تعرض مصدرها، ويظهر أعلى المسار كذلك صندوق «مراجع هذا الباب» بأسماء الكتب والمراجع الأساسية.</p>
+<ul>
+<li><a href="https://islamhouse.com/ar/books/192850/" target="_blank" rel="noopener">مختصر منهاج القاصدين — ابن قدامة المقدسي: الأعمال القلبية، رياضة النفس، وآفاتها وعلاجها</a></li>
+<li><a href="https://www.ibnalqayem.net/book/216" target="_blank" rel="noopener">مدارج السالكين — ابن القيم: أعمال القلوب ومنازل السلوك والتفريق بين حقائقها وآفاتها</a></li>
+<li><a href="https://islamhouse.com/ar/books/2827743/" target="_blank" rel="noopener">إغاثة اللهفان في مصايد الشيطان — ابن القيم: أمراض القلوب ومداخل الشيطان وطرائق العلاج</a></li>
+<li><a href="https://islamhouse.com/ar/books/2841132/" target="_blank" rel="noopener">الداء والدواء — ابن القيم: أسباب أدواء القلوب والذنوب ووسائل الدواء والوقاية</a></li>
+<li><a href="https://dorar.net/alakhlaq" target="_blank" rel="noopener">موسوعة الأخلاق والسلوك — مؤسسة الدرر السنية: تعريفات وآثار وأسباب ووسائل علاج موثقة</a></li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/26361052/" target="_blank" rel="noopener">Wood &amp; Rünger (2016) — Psychology of Habit: مرجع علمي لفهم المحفزات والعادات وتغيير البيئة</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6125391/" target="_blank" rel="noopener">Rozental et al. (2018) — مراجعة منهجية وتحليل تلوي لعلاج التسويف؛ تستخدم بصياغة حذرة ولا تُعمم نتائجها</a></li>
+<li><a href="https://www.nhs.uk/mental-health/conditions/obsessive-compulsive-disorder-ocd/treatment/" target="_blank" rel="noopener">NHS — علاج الوسواس القهري: CBT/ERP وحدود الحاجة للرعاية المتخصصة</a></li>
+<li><a href="https://www.who.int/publications/i/item/9789240096431" target="_blank" rel="noopener">WHO 2024 — Clinical treatment guideline for tobacco cessation in adults</a></li>
+</ul>
+<p><strong>سياسة التحرير:</strong> الآيات والأحاديث والأحكام تنسب إلى مصادرها مباشرة. شرح كتب التزكية داخل تدارُك هو تلخيص/صياغة تعليمية لا اقتباس حرفي ما لم يذكر ذلك صراحة. الأدوات السلوكية الحديثة لا تُقدَّم على أنها عبادة أو حكم شرعي. وما كان طبيًا أو نفسيًا سريريًا لا يُستبدل به التشخيص أو العلاج المهني.</p>
+</section>
+
+<h2>منهج العلم الموسّع — R49</h2>
+<div class="box" id="curriculum-r49">
+<p><strong>قاعدة العرض:</strong> يظهر المصدر والمنهج في أول كل قسم جديد قبل المحتوى. تدارُك يقدم خرائط تعليمية بصياغة أصلية، ولا يحوّل البطاقات إلى فتوى شخصية.</p>
+<p><strong>العقيدة والإيمان:</strong> المرجع التعليمي الأول للعامة هو <a href="https://islamhouse.com/ar/books/2774057/" target="_blank" rel="noopener">العقيدة الميسرة من الكتاب العزيز والسنة المطهرة — د. أحمد بن عبد الرحمن القاضي</a>، ومعه <a href="https://dorar.net/aqeeda?l=1" target="_blank" rel="noopener">الموسوعة العقدية — الدرر السنية</a> للتوسع والتحقق. صياغة تدارُك تعليمية غير حرفية، ولا يُستخدم القسم للحكم على أشخاص بأعيانهم.</p>
+<p><strong>الفقه:</strong> يبقى <a href="https://islamhouse.com/ar/books/203277" target="_blank" rel="noopener">الفقه الميسر في ضوء الكتاب والسنة</a> هو المدخل الأول للعامة. ويضيف «فقه حياتي» ١٤٥ موضوعًا للوصول بحسب الحالة. عند الحاجة للمقارنة بين الأقوال يرجع إلى <a href="https://dorar.net/feqhia" target="_blank" rel="noopener">الموسوعة الفقهية — الدرر السنية</a>، وفي النوازل المعاصرة إلى <a href="https://iifa-aifi.org/ar/%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA" target="_blank" rel="noopener">قرارات مجمع الفقه الإسلامي الدولي</a>. لا تُكتب عبارة «قول الجمهور» إلا إذا صرح بها مصدر فقهي مقارن موثوق، ويُظهر التطبيق «خلاف معتبر» أو «يحتاج فتوى خاصة» عند الحاجة.</p>
+<p><strong>التجويد:</strong> <a href="https://epub.qurancomplex.gov.sa/issues/books/TajweedMuyassar/" target="_blank" rel="noopener">التجويد الميسر — مجمع الملك فهد لطباعة المصحف الشريف</a>. البطاقات مدخل نظري، وتصحيح النطق يحتاج التلقي والمشافهة.</p>
+<p><strong>علوم الحديث:</strong> <a href="https://dorar.net/hadith" target="_blank" rel="noopener">الموسوعة الحديثية — الدرر السنية</a>. تدارُك لا يستقل بتصحيح الحديث أو تضعيفه؛ بل ينقل حكم المحدث من مصدر ظاهر عندما يعرض درجة.</p>
+<p><strong>الأخلاق والسلوك:</strong> <a href="https://dorar.net/alakhlaq" target="_blank" rel="noopener">موسوعة الأخلاق والسلوك — الدرر السنية</a>. تمت مراجعة الفهرس الحالي في R49 وتغطية ١٤١ بابًا على مستوى الخُلُق: ٧١ محمودًا و٧٠ مذمومًا. لا يُنسخ متن الموسوعة؛ كل بطاقة مدخل تعليمي ويرجع المستخدم للمصدر للتفصيل والأدلة.</p>
+<p><strong>الآداب الشرعية:</strong> <a href="https://dorar.net/aadab" target="_blank" rel="noopener">موسوعة الآداب الشرعية — الدرر السنية</a>. خريطة تدارُك تغطي ٦٤ بابًا رئيسيًا موزعة على: الأدب مع الله ورسوله ومع الآخرين، آداب العبادات، آداب التعامل، والآداب الشخصية.</p>
+<p><strong>الحياة الرقمية:</strong> ١٩ موضوعًا تطبق أصولًا قرآنية وأخلاقية ثابتة على التثبت، اللسان الرقمي، الخصوصية، غض البصر، الأمانة العلمية والذكاء الاصطناعي، البيع الإلكتروني، الوقت، والتشهير. الوقائع المالية أو الحقوقية المركبة ترجع إلى الفقه أو جهة اختصاص موثوقة.</p>
+<p><strong>القواعد الفقهية:</strong> مدخل متقدم إلى القواعد الكبرى وفروعها الموثقة من <a href="https://dorar.net/qfiqhia" target="_blank" rel="noopener">موسوعة القواعد الفقهية — الدرر السنية</a>؛ وليست القاعدة زرًا لاستخراج فتوى من الواقعة.</p>
+</div>
+
+
+<section id="r52-quran-taz-sources">
+<h2>ختمات المصحف ومنازل السائرين وسوية المؤمن — R52</h2>
+<p><strong>ختمات/علامات المصحف:</strong> أسماء الختمات ومسارات القراءة التي ينشئها المستخدم تنظيمية ومحلية فقط. لا يقرر تدارُك حكمًا شرعيًا من اسم المسار أو نية صاحبه، ولا يحوّل الاسم إلى وعد بثواب أو فتوى.</p>
+<p><strong>منازل السائرين:</strong> يبقى المرجع التربوي العام <a href="https://www.ibnalqayem.net/book/216" target="_blank" rel="noopener">مدارج السالكين — ابن القيم</a>. أضيفت قائمتا المشاهدة اللتان زود بهما مالك التطبيق: <a href="https://www.youtube.com/playlist?list=PLIi5nfiD0RbPpNON_IjQfyHzlB8UBbZUi" target="_blank" rel="noopener">القائمة الأولى ↗</a> و<a href="https://www.youtube.com/playlist?list=PLAifDLZ2NoqRmRXJbKgjaGRBN1UzRtjnD" target="_blank" rel="noopener">القائمة الثانية ↗</a>. لا ينسب تدارُك فيديوًا بعينه إلى إحدى القائمتين دون تحقق من عضويته؛ الفيديو أسفل المنزلة مادة مرئية مطابقة لموضوعها أمكن التحقق من عنوانها علنًا.</p>
+<p><strong>سوية المؤمن:</strong> الباب مستفاد من سلسلة <a href="https://www.youtube.com/playlist?list=PLZmiPrHYOIsS5j5KXnB8xMbSjy_7KYbCq" target="_blank" rel="noopener">«سوية المؤمن» — الشيخ أحمد بن يوسف السيد ↗</a>، مع <a href="https://ar.islamway.net/collection/19276/%D8%B3%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%A4%D9%85%D9%86" target="_blank" rel="noopener">فهرس السلسلة ↗</a>. ملخصات تدارُك صياغة تعليمية غير حرفية، ويظهر الفيديو الأصلي أسفل كل محطة للسياق الكامل. الباب تربوي ولا يقدم تشخيصًا نفسيًا أو علاجًا طبيًا.</p>
+</section>
+
+<section id="science-r37-legacy" class="box">
+<h2>بناء قسم العلم — R37</h2>
+<p><strong>التفسير الميسر:</strong> المصدر والناشر: مجمع الملك فهد لطباعة المصحف الشريف. يستخدم تدارُك خدمة التضمين الرسمية للقراءة الكاملة، ويستخدم رابط الآية في Quran.com كعارض فقط مع بقاء نسبة التفسير للمجمع.</p>
+<p><strong>أصول التفسير:</strong> «أصول في التفسير» للشيخ محمد بن صالح العثيمين، من <a href="https://foundation.binothaimeen.net/ar/books/show/94fb3673-5701-4ec7-af13-5cf188eb99da?categ_id=2af23e25-28e1-4fbe-8020-dcada718f54c&amp;categ_title=%D8%A7%D9%84%D8%AA%D9%81%D8%B3%D9%8A%D8%B1+%D9%88%D8%B9%D9%84%D9%88%D9%85+%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86+" target="_blank" rel="noopener">مؤسسة الشيخ ابن عثيمين الرسمية</a>. البطاقات صياغة تعليمية لا نقل حرفي.</p>
+<p><strong>أصول الفقه:</strong> «الأصول من علم الأصول» للشيخ محمد بن صالح العثيمين، من <a href="https://foundation.binothaimeen.net/ar/books/show/b9e2147e-bb9c-45be-a716-fe9073cd4264?categ_id=d414ff50-7c7e-4253-b6f4-3fd4783e1ef4&amp;categ_title=%D8%A7%D9%84%D9%81%D9%82%D9%87+%D9%88%D8%A3%D8%B5%D9%88%D9%84%D9%87+%D9%88%D9%82%D9%88%D8%A7%D8%B9%D8%AF%D9%87" target="_blank" rel="noopener">مؤسسة الشيخ ابن عثيمين الرسمية</a>.</p>
+<p><strong>تراجم الفقهاء:</strong> الخريطة التعريفية تستند إلى «سير أعلام النبلاء» للإمام الذهبي؛ البطاقات لا تختزل مذهب الإمام ولا تنسب إليه قولًا فقهيًا معينًا.</p>
+<p><strong>مختصر التاريخ الإسلامي:</strong> المصدر الأساسي هو <a href="https://dorar.net/history" target="_blank" rel="noopener">الموسوعة التاريخية — الدرر السنية</a>، وهي نفسها تصف مادتها بأنها سرد تاريخي مختصر مجرد من التعليق والتحليل. تدارُك يعرض خطًا زمنيًا تأسيسيًا لا قراءة حزبية للتاريخ.</p>
+<p><strong>مصاحف الروايات:</strong> مجمع الملك فهد ينشر مصاحف رسمية بروايات حفص وورش وقالون وشعبة والدوري والسوسي. قارئ تدارُك الداخلي يظل حفصًا؛ الروابط الأخرى تفتح المصدر الرسمي دون خلط بيانات الروايات.</p>
+</section>
+
+<section id="source-review-r57">
+<h2>مراجعة المصادر والتوسعة — R57</h2>
+<div class="box">
+<p><strong>شرط هذه المراجعة:</strong> لا تُضاف معلومة تقريرية جديدة لمجرد أنها شائعة. كل توسعة إما أن تكون مستفادة مباشرة من مرجع ظاهر داخل القسم، أو من نص قرآني/حديثي موثق، أو من جهة علمية/فقهية متخصصة معروفة. وإذا كانت المسألة شخصية أو خلافية أو طبية فتبقى حدود التطبيق ظاهرة ولا تتحول البطاقة إلى فتوى أو تشخيص.</p>
+<p><strong>ترتيب الاعتماد:</strong> نعطي الأولوية للمصادر الرسمية الأصلية مثل مجمع الملك فهد ورئاسة الشؤون الدينية بالحرمين ومؤسسات العلماء الرسمية ومجمع الفقه الإسلامي الدولي، ثم الموسوعات العلمية المحررة مثل الدرر السنية. مواقع القراءة الرقمية مثل الشاملة وSunnah.com تُستخدم للوصول إلى موضع النص أو الترقيم، ولا تُجعل بذاتها مؤلفًا أو مرجعًا علميًا مستقلًا إذا كان الأصل معروفًا.</p>
+<p><strong>ما توسع في R57:</strong> «ما لا يسع المسلم جهله» صار ١٥ بابًا تأسيسيًا، و«الفقه الميسر» ٢١ بابًا مختصرًا، والعقيدة ٢١ موضوعًا، والتجويد ٢٠، وعلوم الحديث ١٩، وأصول التفسير ١٤، وأصول الفقه ١٦، والقواعد الفقهية ١٤، والحياة الرقمية ١٩. كما حُسّنت طريقة القراءة داخل ١٤١ بابًا من الأخلاق و٦٤ بابًا من الآداب و١٤٥ موضوعًا في «فقه حياتي» دون اختراع أحكام جديدة، ووُسّعت تراجم ١٢ فقيهًا ومحطات التاريخ الإسلامي الـ١٢، وزيدت التفاصيل العملية في بطاقات الأساسيات والفقه المختصر.</p>
+<ul>
+<li><a href="https://risala.prh.gov.sa/ar/contents/251" target="_blank" rel="noopener">رئاسة الشؤون الدينية بالحرمين — ما لا يسع المسلم جهله</a></li>
+<li><a href="https://islamhouse.com/ar/books/203277" target="_blank" rel="noopener">الفقه الميسر في ضوء الكتاب والسنة — إعداد مجموعة من العلماء، طبع مجمع الملك فهد</a></li>
+<li><a href="https://qurancomplex.gov.sa/kfgqpc-books-tafseer-muyassar/" target="_blank" rel="noopener">مجمع الملك فهد — كتب علوم القرآن: التفسير الميسر والتجويد الميسر</a></li>
+<li><a href="https://foundation.binothaimeen.net/ar/books/show/94fb3673-5701-4ec7-af13-5cf188eb99da" target="_blank" rel="noopener">مؤسسة الشيخ ابن عثيمين — أصول في التفسير</a></li>
+<li><a href="https://foundation.binothaimeen.net/ar/books/show/b9e2147e-bb9c-45be-a716-fe9073cd4264" target="_blank" rel="noopener">مؤسسة الشيخ ابن عثيمين — الأصول من علم الأصول</a></li>
+<li><a href="https://dorar.net/qfiqhia" target="_blank" rel="noopener">الدرر السنية — موسوعة القواعد الفقهية</a></li>
+<li><a href="https://dorar.net/alakhlaq" target="_blank" rel="noopener">الدرر السنية — موسوعة الأخلاق والسلوك</a></li>
+<li><a href="https://dorar.net/aadab" target="_blank" rel="noopener">الدرر السنية — موسوعة الآداب الشرعية</a></li>
+<li><a href="https://iifa-aifi.org/ar/1757.html" target="_blank" rel="noopener">مجمع الفقه الإسلامي الدولي — قرار الحقوق المعنوية</a></li>
+</ul>
+<p><strong>قاعدة التحرير:</strong> النقل الحرفي لا يُستعمل إلا بقدر قصير واضح النسبة. الأصل في بطاقات تدارُك هو التلخيص وإعادة الصياغة، مع إبقاء المصدر حتى يستطيع القارئ الرجوع إلى السياق الكامل.</p>
+</div>
+</section>
+
+<footer><a href="./index.html">← رجوع إلى التطبيق</a> · <a href="./privacy.html">سياسة الخصوصية</a></footer>
+</div>
