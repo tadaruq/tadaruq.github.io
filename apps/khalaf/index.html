@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/apps/khalaf/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="تلاوات الشيخ محمد خلف - تطبيق غير رسمي">
+  <meta name="robots" content="noindex">
+
+  <!--
+    Uncomment the tag below to lay the app out underneath the parts of the
+    screen that the device obstructs, such as a display cutout, the rounded
+    corners of the screen, or a home indicator.
+
+    Without it, the browser keeps the app clear of them, and `SafeArea` and
+    `MediaQuery.paddingOf` report no padding. With it, the app covers the whole
+    screen, and it is up to the app to keep its own content out of the way,
+    which is what `SafeArea` is for.
+  -->
+  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> -->
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="تلاوات الشيخ محمد خلف">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>تلاوات الشيخ محمد خلف</title>
+  <link rel="manifest" href="manifest.json">
+
+  <style>
+    /* شاشة تحميل تظهر حتى أول إطار من فلاتر */
+    #splash {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      background: #1B2A41;
+      color: #EDF0F4;
+      font-family: "Almarai", "Segoe UI", Tahoma, sans-serif;
+      font-size: 15px;
+      direction: rtl;
+      transition: opacity 0.25s ease-out;
+    }
+    #splash .ring {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 3px solid rgba(200, 161, 101, 0.25);
+      border-top-color: #C8A165;
+      animation: splash-spin 0.9s linear infinite;
+    }
+    @keyframes splash-spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) {
+      #splash .ring { animation: none; }
+    }
+  </style>
+</head>
+<body>
+  <script>
+  /* بيانات المستخدم الجاية من اللينك القديم: تتكتب مرة واحدة، ومن غير ما تمسح حاجة موجودة */
+  (function(){
+    if(location.hash.indexOf('#m=')!==0)return;
+    var V={fav:L,hist:L,prog:M,theme:function(v){return /^(system|light|dark)$/.test(v)},dir:function(v){return /^[ab]$/.test(v)},repeat:function(v){return /^(off|one|all)$/.test(v)},last:function(v){return Number.isInteger(v)}};
+    function L(v){return Array.isArray(v)&&v.every(function(x){return /^\d+$/.test(x)})}
+    function M(v){if(typeof v!=='string')return false;var o=JSON.parse(v);return !!o&&typeof o==='object'&&!Array.isArray(o)&&Object.keys(o).every(function(k){return /^\d+$/.test(k)&&Number.isInteger(o[k])})}
+    try{
+      var d=JSON.parse(decodeURIComponent(location.hash.slice(3)));
+      Object.keys(V).forEach(function(k){
+        try{if(k in d&&V[k](d[k])&&localStorage.getItem('flutter.'+k)===null)localStorage.setItem('flutter.'+k,JSON.stringify(d[k]))}catch(e){}
+      });
+    }catch(e){}
+    history.replaceState(null,'',location.pathname+location.search);
+  })();
+  </script>
+  <div id="splash" role="status" aria-live="polite">
+    <div class="ring"></div>
+    <div>جاري التحميل…</div>
+  </div>
+
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <script src="flutter_bootstrap.js" async></script>
+  <script>
+    // تخفي شاشة التحميل عند أول إطار ترسمه فلاتر.
+    window.addEventListener('flutter-first-frame', function () {
+      var s = document.getElementById('splash');
+      if (!s) return;
+      s.style.opacity = '0';
+      setTimeout(function () { s.remove(); }, 260);
+    });
+  </script>
+</body>
+</html>
