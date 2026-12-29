@@ -1,5 +1,5 @@
 {
- "version": 7,
+ "version": 8,
  "sections": [
   {
    "id": "1445a6",
@@ -1565,14 +1565,14 @@
     {
      "id": 9100000227,
      "order": 52,
-     "source_title": "جزء عم | قيام رمضان 1447 هجرياً - مسجد النصر | الشيخ محمد خلف حفظه الله",
-     "short_title": "جزء عم",
+     "source_title": "سور جزء عم | قيام رمضان 1447 هجرياً - مسجد النصر | الشيخ محمد خلف حفظه الله",
+     "short_title": "سور جزء عم",
      "surah_no": null,
      "scope": "partial",
-     "scope_note": "جزء عم",
-     "duration_ms": 2473131,
+     "scope_note": null,
+     "duration_ms": null,
      "type": "quran",
-     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/078%20%D8%AC%D8%B2%D8%A1%20%D8%B9%D9%85%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447%20%D9%87%D9%80%20-%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1.mp3"
+     "audio_url": null
     }
    ]
   },
