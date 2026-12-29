@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "sections": [
   {
    "id": "1445a6",
@@ -1297,6 +1297,270 @@
      "duration_ms": 1010240,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/040%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%BA%D8%A7%D9%81%D8%B1%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 9100000201,
+     "order": 30,
+     "source_title": "003 سورة آل عمران | قيام رمضان 1447 هجرياً - مسجد النصر | الشيخ محمد خلف حفظه الله",
+     "short_title": "003 سورة آل عمران",
+     "surah_no": 3,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 3824080,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/003%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A2%D9%84%20%D8%B9%D9%85%D8%B1%D8%A7%D9%86%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447%20%D9%87%D9%80%20-%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1.mp3"
+    },
+    {
+     "id": 9100000202,
+     "order": 31,
+     "source_title": "004 سورة النساء (ما تيسر 1) | قيام رمضان 1447 هجرياً - مسجد النصر | الشيخ محمد خلف حفظه الله",
+     "short_title": "004 سورة النساء (ما تيسر 1)",
+     "surah_no": 4,
+     "scope": "partial",
+     "scope_note": "ما تيسر",
+     "duration_ms": 459676,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/004%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D8%B3%D8%A7%D8%A1%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%201%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447%20%D9%87%D9%80%20-%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1.mp3"
+    },
+    {
+     "id": 9100000203,
+     "order": 32,
+     "source_title": "004 سورة النساء (ما تيسر 2) | قيام رمضان 1447 هجرياً - مسجد النصر | الشيخ محمد خلف حفظه الله",
+     "short_title": "004 سورة النساء (ما تيسر 2)",
+     "surah_no": 4,
+     "scope": "partial",
+     "scope_note": "ما تيسر",
+     "duration_ms": 270400,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/004%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D8%B3%D8%A7%D8%A1%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%202%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447%20%D9%87%D9%80%20-%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1.mp3"
+    },
+    {
+     "id": 9100000204,
+     "order": 33,
+     "source_title": "005 سورة المائدة 1 (الآيات 4-11) | قيام رمضان 1447 هجرياً - مسجد النصر | الشيخ محمد خلف حفظه الله",
+     "short_title": "005 سورة المائدة 1 (الآيات 4-11)",
+     "surah_no": 5,
+     "scope": "partial",
+     "scope_note": null,
+     "duration_ms": 251686,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/005%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D8%AF%D8%A9%201%20%28%D8%A7%D9%84%D8%A2%D9%8A%D8%A7%D8%AA%204-11%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447%20%D9%87%D9%80%20-%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1.mp3"
+    },
+    {
+     "id": 9100000205,
+     "order": 34,
+     "source_title": "005 سورة المائدة 2 (الآيات 12-14) | قيام رمضان 1447 هجرياً - مسجد النصر | الشيخ محمد خلف حفظه الله",
+     "short_title": "005 سورة المائدة 2 (الآيات 12-14)",
+     "surah_no": 5,
+     "scope": "partial",
+     "scope_note": null,
+     "duration_ms": 129694,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/005%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D8%AF%D8%A9%202%20%28%D8%A7%D9%84%D8%A2%D9%8A%D8%A7%D8%AA%2012-14%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447%20%D9%87%D9%80%20-%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1.mp3"
+    },
+    {
+     "id": 9100000206,
+     "order": 35,
+     "source_title": "005 سورة المائدة 3 (الآيات 17-26) | قيام رمضان 1447 هجرياً - مسجد النصر | الشيخ محمد خلف حفظه الله",
+     "short_title": "005 سورة المائدة 3 (الآيات 17-26)",
+     "surah_no": 5,
+     "scope": "partial",
+     "scope_note": null,
+     "duration_ms": 225612,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/005%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D8%AF%D8%A9%203%20%28%D8%A7%D9%84%D8%A2%D9%8A%D8%A7%D8%AA%2017-26%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447%20%D9%87%D9%80%20-%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1.mp3"
+    },
+    {
+     "id": 9100000207,
+     "order": 36,
+     "source_title": "006 سورة الأنعام (ما تيسر) | قيام رمضان 1447 هجرياً - مسجد النصر | الشيخ محمد خلف حفظه الله",
+     "short_title": "006 سورة الأنعام (ما تيسر)",
+     "surah_no": 6,
+     "scope": "partial",
+     "scope_note": "ما تيسر",
+     "duration_ms": 1323592,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/006%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D9%86%D8%B9%D8%A7%D9%85%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447%20%D9%87%D9%80%20-%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1.mp3"
+    },
+    {
+     "id": 9100000208,
+     "order": 37,
+     "source_title": "015 سورة الحجر 2 | قيام رمضان 1447 هجرياً - مسجد النصر | الشيخ محمد خلف حفظه الله",
+     "short_title": "015 سورة الحجر 2",
+     "surah_no": 15,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 787930,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/015%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AD%D8%AC%D8%B1%202%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447%20%D9%87%D9%80%20-%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1.mp3"
+    },
+    {
+     "id": 9100000209,
+     "order": 38,
+     "source_title": "017 سورة الإسراء (ما تيسر) | قيام رمضان 1447 هجرياً - مسجد النصر | الشيخ محمد خلف حفظه الله",
+     "short_title": "017 سورة الإسراء (ما تيسر)",
+     "surah_no": 17,
+     "scope": "partial",
+     "scope_note": "ما تيسر",
+     "duration_ms": 213747,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/017%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A1%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447%20%D9%87%D9%80%20-%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1.mp3"
+    },
+    {
+     "id": 9100000214,
+     "order": 39,
+     "source_title": "024 سورة النور (ما تيسر - الآيات 1-20) | قيام رمضان 1447 هجرياً - مسجد النصر | الشيخ محمد خلف حفظه الله",
+     "short_title": "024 سورة النور (ما تيسر - الآيات 1-20)",
+     "surah_no": 24,
+     "scope": "partial",
+     "scope_note": null,
+     "duration_ms": 323280,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/024%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D9%88%D8%B1%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20-%20%D8%A7%D9%84%D8%A2%D9%8A%D8%A7%D8%AA%201-20%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447%20%D9%87%D9%80%20-%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1.mp3"
+    },
+    {
+     "id": 9100000215,
+     "order": 40,
+     "source_title": "055 سورة الرحمن | قيام رمضان 1447 هجرياً - مسجد النصر | الشيخ محمد خلف حفظه الله",
+     "short_title": "055 سورة الرحمن",
+     "surah_no": 55,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 497802,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/055%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447%20%D9%87%D9%80%20-%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1.mp3"
+    },
+    {
+     "id": 9100000216,
+     "order": 41,
+     "source_title": "056 سورة الواقعة | قيام رمضان 1447 هجرياً - مسجد النصر | الشيخ محمد خلف حفظه الله",
+     "short_title": "056 سورة الواقعة",
+     "surah_no": 56,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 534035,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/056%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%88%D8%A7%D9%82%D8%B9%D8%A9%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447%20%D9%87%D9%80%20-%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1.mp3"
+    },
+    {
+     "id": 9100000217,
+     "order": 42,
+     "source_title": "057 سورة الحديد | قيام رمضان 1447 هجرياً - مسجد النصر | الشيخ محمد خلف حفظه الله",
+     "short_title": "057 سورة الحديد",
+     "surah_no": 57,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 732865,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/057%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447%20%D9%87%D9%80%20-%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1.mp3"
+    },
+    {
+     "id": 9100000218,
+     "order": 43,
+     "source_title": "058 سورة المجادلة | قيام رمضان 1447 هجرياً - مسجد النصر | الشيخ محمد خلف حفظه الله",
+     "short_title": "058 سورة المجادلة",
+     "surah_no": 58,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 519289,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/058%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D8%AF%D9%84%D8%A9%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447%20%D9%87%D9%80%20-%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1.mp3"
+    },
+    {
+     "id": 9100000219,
+     "order": 44,
+     "source_title": "059 سورة الحشر | قيام رمضان 1447 هجرياً - مسجد النصر | الشيخ محمد خلف حفظه الله",
+     "short_title": "059 سورة الحشر",
+     "surah_no": 59,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 484320,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/059%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AD%D8%B4%D8%B1%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447%20%D9%87%D9%80%20-%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1.mp3"
+    },
+    {
+     "id": 9100000220,
+     "order": 45,
+     "source_title": "060 سورة الممتحنة | قيام رمضان 1447 هجرياً - مسجد النصر | الشيخ محمد خلف حفظه الله",
+     "short_title": "060 سورة الممتحنة",
+     "surah_no": 60,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 402000,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/060%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D9%85%D8%AA%D8%AD%D9%86%D8%A9%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447%20%D9%87%D9%80%20-%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1.mp3"
+    },
+    {
+     "id": 9100000221,
+     "order": 46,
+     "source_title": "061 سورة الصف | قيام رمضان 1447 هجرياً - مسجد النصر | الشيخ محمد خلف حفظه الله",
+     "short_title": "061 سورة الصف",
+     "surah_no": 61,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 228960,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/061%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B5%D9%81%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447%20%D9%87%D9%80%20-%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1.mp3"
+    },
+    {
+     "id": 9100000222,
+     "order": 47,
+     "source_title": "062 سورة الجمعة | قيام رمضان 1447 هجرياً - مسجد النصر | الشيخ محمد خلف حفظه الله",
+     "short_title": "062 سورة الجمعة",
+     "surah_no": 62,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 189120,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/062%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447%20%D9%87%D9%80%20-%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1.mp3"
+    },
+    {
+     "id": 9100000223,
+     "order": 48,
+     "source_title": "063 سورة المنافقون | قيام رمضان 1447 هجرياً - مسجد النصر | الشيخ محمد خلف حفظه الله",
+     "short_title": "063 سورة المنافقون",
+     "surah_no": 63,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 210400,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/063%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%81%D9%82%D9%88%D9%86%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447%20%D9%87%D9%80%20-%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1.mp3"
+    },
+    {
+     "id": 9100000224,
+     "order": 49,
+     "source_title": "064 سورة التغابن | قيام رمضان 1447 هجرياً - مسجد النصر | الشيخ محمد خلف حفظه الله",
+     "short_title": "064 سورة التغابن",
+     "surah_no": 64,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 270960,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/064%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AA%D8%BA%D8%A7%D8%A8%D9%86%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447%20%D9%87%D9%80%20-%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1.mp3"
+    },
+    {
+     "id": 9100000225,
+     "order": 50,
+     "source_title": "065 سورة الطلاق | قيام رمضان 1447 هجرياً - مسجد النصر | الشيخ محمد خلف حفظه الله",
+     "short_title": "065 سورة الطلاق",
+     "surah_no": 65,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 328720,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/065%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D9%82%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447%20%D9%87%D9%80%20-%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1.mp3"
+    },
+    {
+     "id": 9100000226,
+     "order": 51,
+     "source_title": "066 سورة التحريم | قيام رمضان 1447 هجرياً - مسجد النصر | الشيخ محمد خلف حفظه الله",
+     "short_title": "066 سورة التحريم",
+     "surah_no": 66,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 314720,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/066%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D9%85%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447%20%D9%87%D9%80%20-%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1.mp3"
     }
    ]
   },
@@ -2164,6 +2428,63 @@
      "duration_ms": 933672,
      "type": "dua",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/%D8%AF%D8%B9%D8%A7%D8%A1%20%D8%AE%D8%AA%D9%85%20%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    }
+   ]
+  },
+  {
+   "id": "1447a3",
+   "title": "تهجد رمضان 1447 هـ - مسجد النصر",
+   "kind": "تهجد رمضان",
+   "hijri_year": "1447",
+   "mosque": "مسجد النصر",
+   "tracks": [
+    {
+     "id": 9100000210,
+     "order": 1,
+     "source_title": "018 سورة الكهف | تهجد رمضان 1447 هجرياً - مسجد النصر | الشيخ محمد خلف حفظه الله",
+     "short_title": "018 سورة الكهف",
+     "surah_no": 18,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 1560548,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/018%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%83%D9%87%D9%81%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447%20%D9%87%D9%80%20-%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1.mp3"
+    },
+    {
+     "id": 9100000211,
+     "order": 2,
+     "source_title": "019 سورة مريم | تهجد رمضان 1447 هجرياً - مسجد النصر | الشيخ محمد خلف حفظه الله",
+     "short_title": "019 سورة مريم",
+     "surah_no": 19,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 965884,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/019%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%85%D8%B1%D9%8A%D9%85%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447%20%D9%87%D9%80%20-%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1.mp3"
+    },
+    {
+     "id": 9100000212,
+     "order": 3,
+     "source_title": "022 سورة الحج | تهجد رمضان 1447 هجرياً - مسجد النصر | الشيخ محمد خلف حفظه الله",
+     "short_title": "022 سورة الحج",
+     "surah_no": 22,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 1337066,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/022%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AD%D8%AC%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447%20%D9%87%D9%80%20-%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1.mp3"
+    },
+    {
+     "id": 9100000213,
+     "order": 4,
+     "source_title": "023 سورة المؤمنون | تهجد رمضان 1447 هجرياً - مسجد النصر | الشيخ محمد خلف حفظه الله",
+     "short_title": "023 سورة المؤمنون",
+     "surah_no": 23,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 1179571,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/023%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%A4%D9%85%D9%86%D9%88%D9%86%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447%20%D9%87%D9%80%20-%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1.mp3"
     }
    ]
   }
