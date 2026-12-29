@@ -1,5 +1,5 @@
 {
- "version": 6,
+ "version": 7,
  "sections": [
   {
    "id": "1445a6",
@@ -1762,6 +1762,30 @@
      "duration_ms": 222030,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/%D9%85%D9%85%D9%8A%D8%B2%D8%A7%D8%AA/%D9%88%D9%82%D8%A7%D9%84%20%D8%A7%D9%84%D8%B0%D9%8A%D9%86%20%D9%83%D9%81%D8%B1%D9%88%D8%A7%20%D9%84%D9%86%20%D9%86%D8%A4%D9%85%D9%86%20%D8%A8%D9%87%D8%B0%D8%A7%20%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D9%86.mp3"
+    },
+    {
+     "id": 9100000301,
+     "order": 16,
+     "source_title": "ربنا لا تزغ قلوبنا | مميزات رمضان 1447 هجرياً - مسجد النصر | الشيخ محمد خلف حفظه الله",
+     "short_title": "ربنا لا تزغ قلوبنا",
+     "surah_no": 3,
+     "scope": "partial",
+     "scope_note": null,
+     "duration_ms": 51581,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/%D9%85%D9%85%D9%8A%D8%B2%D8%A7%D8%AA/%D8%B1%D8%A8%D9%86%D8%A7%20%D9%84%D8%A7%20%D8%AA%D8%B2%D8%BA%20%D9%82%D9%84%D9%88%D8%A8%D9%86%D8%A7%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447%20%D9%87%D9%80%20-%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1.mp3"
+    },
+    {
+     "id": 9100000302,
+     "order": 17,
+     "source_title": "وأنذرهم يوم الحسرة (من التهجد) | مميزات رمضان 1447 هجرياً - مسجد النصر | الشيخ محمد خلف حفظه الله",
+     "short_title": "وأنذرهم يوم الحسرة (من التهجد)",
+     "surah_no": 19,
+     "scope": "partial",
+     "scope_note": null,
+     "duration_ms": 152741,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/%D9%85%D9%85%D9%8A%D8%B2%D8%A7%D8%AA/%D9%88%D8%A3%D9%86%D8%B0%D8%B1%D9%87%D9%85%20%D9%8A%D9%88%D9%85%20%D8%A7%D9%84%D8%AD%D8%B3%D8%B1%D8%A9%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447%20%D9%87%D9%80%20-%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1.mp3"
     }
    ]
   },
@@ -2497,6 +2521,75 @@
      "duration_ms": 1179571,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/023%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%A4%D9%85%D9%86%D9%88%D9%86%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447%20%D9%87%D9%80%20-%20%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1.mp3"
+    }
+   ]
+  },
+  {
+   "id": "1446a2",
+   "title": "مميزات رمضان 1446 هـ - مسجد جنة الفردوس",
+   "kind": "مميزات رمضان",
+   "hijri_year": "1446",
+   "mosque": "مسجد جنة الفردوس",
+   "tracks": [
+    {
+     "id": 9100000303,
+     "order": 1,
+     "source_title": "وسارعوا إلى مغفرة من ربكم | مميزات رمضان 1446 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "وسارعوا إلى مغفرة من ربكم",
+     "surah_no": 3,
+     "scope": "partial",
+     "scope_note": null,
+     "duration_ms": 271109,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%AE%D9%84%D9%81/%D9%88%D8%B3%D8%A7%D8%B1%D8%B9%D9%88%D8%A7.mp3"
+    },
+    {
+     "id": 9100000304,
+     "order": 2,
+     "source_title": "ولقد صدقكم الله وعده | مميزات رمضان 1446 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "ولقد صدقكم الله وعده",
+     "surah_no": 3,
+     "scope": "partial",
+     "scope_note": null,
+     "duration_ms": 79589,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%AE%D9%84%D9%81/%D9%88%D9%84%D9%82%D8%AF%20%D8%B5%D8%AF%D9%82%D9%83%D9%85%20%D8%A7%D9%84%D9%84%D9%87%20%D9%88%D8%B9%D8%AF%D9%87.mp3"
+    },
+    {
+     "id": 9100000305,
+     "order": 3,
+     "source_title": "لتبلون في أموالكم وأنفسكم | مميزات رمضان 1446 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "لتبلون في أموالكم وأنفسكم",
+     "surah_no": 3,
+     "scope": "partial",
+     "scope_note": null,
+     "duration_ms": 197213,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%AE%D9%84%D9%81/%D9%84%D8%AA%D8%A8%D9%84%D9%88%D9%86%20%D9%81%D9%8A%20%D8%A7%D9%85%D9%88%D8%A7%D9%84%D9%83%D9%85%20%D9%88%D8%A7%D9%86%D9%81%D8%B3%D9%83%D9%85%20.mp3"
+    },
+    {
+     "id": 9100000306,
+     "order": 4,
+     "source_title": "وأنزلنا إليك الكتاب | مميزات رمضان 1446 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "وأنزلنا إليك الكتاب",
+     "surah_no": 5,
+     "scope": "partial",
+     "scope_note": null,
+     "duration_ms": 106742,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%AE%D9%84%D9%81/%D9%88%D8%A7%D9%86%D8%B2%D9%84%D9%86%D8%A7%20%D8%A7%D9%84%D9%8A%D9%83%20%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8%20.mp3"
+    },
+    {
+     "id": 9100000307,
+     "order": 5,
+     "source_title": "ونادى أصحاب الجنة | مميزات رمضان 1446 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "ونادى أصحاب الجنة",
+     "surah_no": 7,
+     "scope": "partial",
+     "scope_note": null,
+     "duration_ms": 122857,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%AE%D9%84%D9%81/%D9%85%D8%A7%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B9%D8%B1%D8%A7%D9%81.mp3"
     }
    ]
   }
