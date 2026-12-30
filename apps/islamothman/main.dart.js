@@ -98424,7 +98424,7 @@ case 9:s=!n.Hs(i)?11:12
 break
 case 11:j.E(0,"tracks_json_cache")
 s=13
-return A.e($.aLW().E(0,"flutter.tracks_json_cache"),$async$fE)
+return A.e($.aLW().E(0,"islamot.tracks_json_cache"),$async$fE)
 case 13:case 12:case 10:n.c=m||n.b.length!==0
 n.qU()
 case 1:return A.k(q,r)
@@ -104246,7 +104246,7 @@ A.zC(c,"value")
 s=this.a
 if(t.yp.b(c)){r=A.b(c.slice(0),A.X(c))
 s.m(0,b,r)}else s.m(0,b,c)
-return $.aLW().pq(a,"flutter."+b,c)}}
+return $.aLW().pq(a,"islamot."+b,c)}}
 A.amP.prototype={
 E(a,b){return this.aES(0,b)},
 aES(a,b){var s=0,r=A.m(t.y),q,p
@@ -104290,7 +104290,7 @@ A.ahd.prototype={}
 A.aui.prototype={
 pd(){var s=0,r=A.m(t.nf),q,p=this
 var $async$pd=A.i(function(a,b){if(a===1)return A.j(b,r)
-for(;;)switch(s){case 0:q=p.Gb(new A.ahd(new A.apL("flutter.",null)))
+for(;;)switch(s){case 0:q=p.Gb(new A.ahd(new A.apL("islamot.",null)))
 s=1
 break
 case 1:return A.k(q,r)}})
