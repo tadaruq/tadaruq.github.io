@@ -1,0 +1,2845 @@
+{
+ "version": 1,
+ "sections": [
+  {
+   "id": "mushaf",
+   "title": "المصحف المرتل",
+   "meta": "١١٤ سورة",
+   "planned": 114,
+   "soon": false,
+   "image": "assets/images/murattal.jpg"
+  },
+  {
+   "id": "r1447",
+   "title": "رمضان ١٤٤٧",
+   "meta": "٦٥ تلاوة · قيام وتهجد",
+   "planned": 65,
+   "soon": false,
+   "image": "assets/images/logo1447.png"
+  },
+  {
+   "id": "r1446",
+   "title": "رمضان ١٤٤٦",
+   "meta": "١٠١ تلاوة · قيام وتهجد",
+   "planned": 101,
+   "soon": false,
+   "image": "assets/images/ramadan1446-circle.png"
+  },
+  {
+   "id": "r1445",
+   "title": "رمضان ١٤٤٥",
+   "meta": "",
+   "planned": 0,
+   "soon": true
+  },
+  {
+   "id": "r1444",
+   "title": "رمضان ١٤٤٤",
+   "meta": "",
+   "planned": 0,
+   "soon": true
+  }
+ ],
+ "tracks": [
+  {
+   "id": "m1",
+   "section": "mushaf",
+   "title": "الفاتحة",
+   "kind": "",
+   "take": 0,
+   "seconds": 44,
+   "url": "https://archive.org/download/islam-othmanQuran/001.mp3",
+   "order": 1
+  },
+  {
+   "id": "m2",
+   "section": "mushaf",
+   "title": "البقرة",
+   "kind": "",
+   "take": 0,
+   "seconds": 7086,
+   "url": "https://archive.org/download/islam-othmanQuran/002.mp3",
+   "order": 2
+  },
+  {
+   "id": "m3",
+   "section": "mushaf",
+   "title": "آل عمران",
+   "kind": "",
+   "take": 0,
+   "seconds": 4073,
+   "url": "https://archive.org/download/islam-othmanQuran/003.mp3",
+   "order": 3
+  },
+  {
+   "id": "m4",
+   "section": "mushaf",
+   "title": "النساء",
+   "kind": "",
+   "take": 0,
+   "seconds": 4210,
+   "url": "https://archive.org/download/islam-othmanQuran/004.mp3",
+   "order": 4
+  },
+  {
+   "id": "m5",
+   "section": "mushaf",
+   "title": "المائدة",
+   "kind": "",
+   "take": 0,
+   "seconds": 3168,
+   "url": "https://archive.org/download/islam-othmanQuran/005.mp3",
+   "order": 5
+  },
+  {
+   "id": "m6",
+   "section": "mushaf",
+   "title": "الأنعام",
+   "kind": "",
+   "take": 0,
+   "seconds": 3383,
+   "url": "https://archive.org/download/islam-othmanQuran/006.mp3",
+   "order": 6
+  },
+  {
+   "id": "m7",
+   "section": "mushaf",
+   "title": "الأعراف",
+   "kind": "",
+   "take": 0,
+   "seconds": 3753,
+   "url": "https://archive.org/download/islam-othmanQuran/007.mp3",
+   "order": 7
+  },
+  {
+   "id": "m8",
+   "section": "mushaf",
+   "title": "الأنفال",
+   "kind": "",
+   "take": 0,
+   "seconds": 1397,
+   "url": "https://archive.org/download/islam-othmanQuran/008.mp3",
+   "order": 8
+  },
+  {
+   "id": "m9",
+   "section": "mushaf",
+   "title": "التوبة",
+   "kind": "",
+   "take": 0,
+   "seconds": 2756,
+   "url": "https://archive.org/download/islam-othmanQuran/009.mp3",
+   "order": 9
+  },
+  {
+   "id": "m10",
+   "section": "mushaf",
+   "title": "يونس",
+   "kind": "",
+   "take": 0,
+   "seconds": 2107,
+   "url": "https://archive.org/download/islam-othmanQuran/010.mp3",
+   "order": 10
+  },
+  {
+   "id": "m11",
+   "section": "mushaf",
+   "title": "هود",
+   "kind": "",
+   "take": 0,
+   "seconds": 2222,
+   "url": "https://archive.org/download/islam-othmanQuran/011.mp3",
+   "order": 11
+  },
+  {
+   "id": "m12",
+   "section": "mushaf",
+   "title": "يوسف",
+   "kind": "",
+   "take": 0,
+   "seconds": 2209,
+   "url": "https://archive.org/download/islam-othmanQuran/012.mp3",
+   "order": 12
+  },
+  {
+   "id": "m13",
+   "section": "mushaf",
+   "title": "الرعد",
+   "kind": "",
+   "take": 0,
+   "seconds": 959,
+   "url": "https://archive.org/download/islam-othmanQuran/013.mp3",
+   "order": 13
+  },
+  {
+   "id": "m14",
+   "section": "mushaf",
+   "title": "إبراهيم",
+   "kind": "",
+   "take": 0,
+   "seconds": 1003,
+   "url": "https://archive.org/download/islam-othmanQuran/014.mp3",
+   "order": 14
+  },
+  {
+   "id": "m15",
+   "section": "mushaf",
+   "title": "الحجر",
+   "kind": "",
+   "take": 0,
+   "seconds": 778,
+   "url": "https://archive.org/download/islam-othmanQuran/015.mp3",
+   "order": 15
+  },
+  {
+   "id": "m16",
+   "section": "mushaf",
+   "title": "النحل",
+   "kind": "",
+   "take": 0,
+   "seconds": 2037,
+   "url": "https://archive.org/download/islam-othmanQuran/016.mp3",
+   "order": 16
+  },
+  {
+   "id": "m17",
+   "section": "mushaf",
+   "title": "الإسراء",
+   "kind": "",
+   "take": 0,
+   "seconds": 1697,
+   "url": "https://archive.org/download/islam-othmanQuran/017.mp3",
+   "order": 17
+  },
+  {
+   "id": "m18",
+   "section": "mushaf",
+   "title": "الكهف",
+   "kind": "",
+   "take": 0,
+   "seconds": 1750,
+   "url": "https://archive.org/download/islam-othmanQuran/018.mp3",
+   "order": 18
+  },
+  {
+   "id": "m19",
+   "section": "mushaf",
+   "title": "مريم",
+   "kind": "",
+   "take": 0,
+   "seconds": 1075,
+   "url": "https://archive.org/download/islam-othmanQuran/019.mp3",
+   "order": 19
+  },
+  {
+   "id": "m20",
+   "section": "mushaf",
+   "title": "طه",
+   "kind": "",
+   "take": 0,
+   "seconds": 1448,
+   "url": "https://archive.org/download/islam-othmanQuran/020.mp3",
+   "order": 20
+  },
+  {
+   "id": "m21",
+   "section": "mushaf",
+   "title": "الأنبياء",
+   "kind": "",
+   "take": 0,
+   "seconds": 1347,
+   "url": "https://archive.org/download/islam-othmanQuran/021.mp3",
+   "order": 21
+  },
+  {
+   "id": "m22",
+   "section": "mushaf",
+   "title": "الحج",
+   "kind": "",
+   "take": 0,
+   "seconds": 1355,
+   "url": "https://archive.org/download/islam-othmanQuran/022.mp3",
+   "order": 22
+  },
+  {
+   "id": "m23",
+   "section": "mushaf",
+   "title": "المؤمنون",
+   "kind": "",
+   "take": 0,
+   "seconds": 1189,
+   "url": "https://archive.org/download/islam-othmanQuran/023.mp3",
+   "order": 23
+  },
+  {
+   "id": "m24",
+   "section": "mushaf",
+   "title": "النور",
+   "kind": "",
+   "take": 0,
+   "seconds": 1519,
+   "url": "https://archive.org/download/islam-othmanQuran/024.mp3",
+   "order": 24
+  },
+  {
+   "id": "m25",
+   "section": "mushaf",
+   "title": "الفرقان",
+   "kind": "",
+   "take": 0,
+   "seconds": 990,
+   "url": "https://archive.org/download/islam-othmanQuran/025.mp3",
+   "order": 25
+  },
+  {
+   "id": "m26",
+   "section": "mushaf",
+   "title": "الشعراء",
+   "kind": "",
+   "take": 0,
+   "seconds": 1596,
+   "url": "https://archive.org/download/islam-othmanQuran/026.mp3",
+   "order": 26
+  },
+  {
+   "id": "m27",
+   "section": "mushaf",
+   "title": "النمل",
+   "kind": "",
+   "take": 0,
+   "seconds": 1360,
+   "url": "https://archive.org/download/islam-othmanQuran/027.mp3",
+   "order": 27
+  },
+  {
+   "id": "m28",
+   "section": "mushaf",
+   "title": "القصص",
+   "kind": "",
+   "take": 0,
+   "seconds": 1668,
+   "url": "https://archive.org/download/islam-othmanQuran/028.mp3",
+   "order": 28
+  },
+  {
+   "id": "m29",
+   "section": "mushaf",
+   "title": "العنكبوت",
+   "kind": "",
+   "take": 0,
+   "seconds": 1150,
+   "url": "https://archive.org/download/islam-othmanQuran/029.mp3",
+   "order": 29
+  },
+  {
+   "id": "m30",
+   "section": "mushaf",
+   "title": "الروم",
+   "kind": "",
+   "take": 0,
+   "seconds": 922,
+   "url": "https://archive.org/download/islam-othmanQuran/030.mp3",
+   "order": 30
+  },
+  {
+   "id": "m31",
+   "section": "mushaf",
+   "title": "لقمان",
+   "kind": "",
+   "take": 0,
+   "seconds": 596,
+   "url": "https://archive.org/download/islam-othmanQuran/031.mp3",
+   "order": 31
+  },
+  {
+   "id": "m32",
+   "section": "mushaf",
+   "title": "السجدة",
+   "kind": "",
+   "take": 0,
+   "seconds": 440,
+   "url": "https://archive.org/download/islam-othmanQuran/032.mp3",
+   "order": 32
+  },
+  {
+   "id": "m33",
+   "section": "mushaf",
+   "title": "الأحزاب",
+   "kind": "",
+   "take": 0,
+   "seconds": 1458,
+   "url": "https://archive.org/download/islam-othmanQuran/033.mp3",
+   "order": 33
+  },
+  {
+   "id": "m34",
+   "section": "mushaf",
+   "title": "سبأ",
+   "kind": "",
+   "take": 0,
+   "seconds": 942,
+   "url": "https://archive.org/download/islam-othmanQuran/034.mp3",
+   "order": 34
+  },
+  {
+   "id": "m35",
+   "section": "mushaf",
+   "title": "فاطر",
+   "kind": "",
+   "take": 0,
+   "seconds": 850,
+   "url": "https://archive.org/download/islam-othmanQuran/035.mp3",
+   "order": 35
+  },
+  {
+   "id": "m36",
+   "section": "mushaf",
+   "title": "يس",
+   "kind": "",
+   "take": 0,
+   "seconds": 819,
+   "url": "https://archive.org/download/islam-othmanQuran/036.mp3",
+   "order": 36
+  },
+  {
+   "id": "m37",
+   "section": "mushaf",
+   "title": "الصافات",
+   "kind": "",
+   "take": 0,
+   "seconds": 1055,
+   "url": "https://archive.org/download/islam-othmanQuran/037.mp3",
+   "order": 37
+  },
+  {
+   "id": "m38",
+   "section": "mushaf",
+   "title": "ص",
+   "kind": "",
+   "take": 0,
+   "seconds": 824,
+   "url": "https://archive.org/download/islam-othmanQuran/038.mp3",
+   "order": 38
+  },
+  {
+   "id": "m39",
+   "section": "mushaf",
+   "title": "الزمر",
+   "kind": "",
+   "take": 0,
+   "seconds": 1293,
+   "url": "https://archive.org/download/islam-othmanQuran/039.mp3",
+   "order": 39
+  },
+  {
+   "id": "m40",
+   "section": "mushaf",
+   "title": "غافر",
+   "kind": "",
+   "take": 0,
+   "seconds": 1270,
+   "url": "https://archive.org/download/islam-othmanQuran/040.mp3",
+   "order": 40
+  },
+  {
+   "id": "m41",
+   "section": "mushaf",
+   "title": "فصلت",
+   "kind": "",
+   "take": 0,
+   "seconds": 883,
+   "url": "https://archive.org/download/islam-othmanQuran/041.mp3",
+   "order": 41
+  },
+  {
+   "id": "m42",
+   "section": "mushaf",
+   "title": "الشورى",
+   "kind": "",
+   "take": 0,
+   "seconds": 863,
+   "url": "https://archive.org/download/islam-othmanQuran/042.mp3",
+   "order": 42
+  },
+  {
+   "id": "m43",
+   "section": "mushaf",
+   "title": "الزخرف",
+   "kind": "",
+   "take": 0,
+   "seconds": 888,
+   "url": "https://archive.org/download/islam-othmanQuran/043.mp3",
+   "order": 43
+  },
+  {
+   "id": "m44",
+   "section": "mushaf",
+   "title": "الدخان",
+   "kind": "",
+   "take": 0,
+   "seconds": 426,
+   "url": "https://archive.org/download/islam-othmanQuran/044.mp3",
+   "order": 44
+  },
+  {
+   "id": "m45",
+   "section": "mushaf",
+   "title": "الجاثية",
+   "kind": "",
+   "take": 0,
+   "seconds": 549,
+   "url": "https://archive.org/download/islam-othmanQuran/045.mp3",
+   "order": 45
+  },
+  {
+   "id": "m46",
+   "section": "mushaf",
+   "title": "الأحقاف",
+   "kind": "",
+   "take": 0,
+   "seconds": 649,
+   "url": "https://archive.org/download/islam-othmanQuran/046.mp3",
+   "order": 46
+  },
+  {
+   "id": "m47",
+   "section": "mushaf",
+   "title": "محمد",
+   "kind": "",
+   "take": 0,
+   "seconds": 549,
+   "url": "https://archive.org/download/islam-othmanQuran/047.mp3",
+   "order": 47
+  },
+  {
+   "id": "m48",
+   "section": "mushaf",
+   "title": "الفتح",
+   "kind": "",
+   "take": 0,
+   "seconds": 547,
+   "url": "https://archive.org/download/islam-othmanQuran/048.mp3",
+   "order": 48
+  },
+  {
+   "id": "m49",
+   "section": "mushaf",
+   "title": "الحجرات",
+   "kind": "",
+   "take": 0,
+   "seconds": 363,
+   "url": "https://archive.org/download/islam-othmanQuran/049.mp3",
+   "order": 49
+  },
+  {
+   "id": "m50",
+   "section": "mushaf",
+   "title": "ق",
+   "kind": "",
+   "take": 0,
+   "seconds": 390,
+   "url": "https://archive.org/download/islam-othmanQuran/050.mp3",
+   "order": 50
+  },
+  {
+   "id": "m51",
+   "section": "mushaf",
+   "title": "الذاريات",
+   "kind": "",
+   "take": 0,
+   "seconds": 384,
+   "url": "https://archive.org/download/islam-othmanQuran/051.mp3",
+   "order": 51
+  },
+  {
+   "id": "m52",
+   "section": "mushaf",
+   "title": "الطور",
+   "kind": "",
+   "take": 0,
+   "seconds": 361,
+   "url": "https://archive.org/download/islam-othmanQuran/052.mp3",
+   "order": 52
+  },
+  {
+   "id": "m53",
+   "section": "mushaf",
+   "title": "النجم",
+   "kind": "",
+   "take": 0,
+   "seconds": 386,
+   "url": "https://archive.org/download/islam-othmanQuran/053.mp3",
+   "order": 53
+  },
+  {
+   "id": "m54",
+   "section": "mushaf",
+   "title": "القمر",
+   "kind": "",
+   "take": 0,
+   "seconds": 380,
+   "url": "https://archive.org/download/islam-othmanQuran/054.mp3",
+   "order": 54
+  },
+  {
+   "id": "m55",
+   "section": "mushaf",
+   "title": "الرحمن",
+   "kind": "",
+   "take": 0,
+   "seconds": 507,
+   "url": "https://archive.org/download/islam-othmanQuran/055.mp3",
+   "order": 55
+  },
+  {
+   "id": "m56",
+   "section": "mushaf",
+   "title": "الواقعة",
+   "kind": "",
+   "take": 0,
+   "seconds": 518,
+   "url": "https://archive.org/download/islam-othmanQuran/056.mp3",
+   "order": 56
+  },
+  {
+   "id": "m57",
+   "section": "mushaf",
+   "title": "الحديد",
+   "kind": "",
+   "take": 0,
+   "seconds": 615,
+   "url": "https://archive.org/download/islam-othmanQuran/057.mp3",
+   "order": 57
+  },
+  {
+   "id": "m58",
+   "section": "mushaf",
+   "title": "المجادلة",
+   "kind": "",
+   "take": 0,
+   "seconds": 531,
+   "url": "https://archive.org/download/islam-othmanQuran/058.mp3",
+   "order": 58
+  },
+  {
+   "id": "m59",
+   "section": "mushaf",
+   "title": "الحشر",
+   "kind": "",
+   "take": 0,
+   "seconds": 495,
+   "url": "https://archive.org/download/islam-othmanQuran/059.mp3",
+   "order": 59
+  },
+  {
+   "id": "m60",
+   "section": "mushaf",
+   "title": "الممتحنة",
+   "kind": "",
+   "take": 0,
+   "seconds": 388,
+   "url": "https://archive.org/download/islam-othmanQuran/060.mp3",
+   "order": 60
+  },
+  {
+   "id": "m61",
+   "section": "mushaf",
+   "title": "الصف",
+   "kind": "",
+   "take": 0,
+   "seconds": 233,
+   "url": "https://archive.org/download/islam-othmanQuran/061.mp3",
+   "order": 61
+  },
+  {
+   "id": "m62",
+   "section": "mushaf",
+   "title": "الجمعة",
+   "kind": "",
+   "take": 0,
+   "seconds": 184,
+   "url": "https://archive.org/download/islam-othmanQuran/062.mp3",
+   "order": 62
+  },
+  {
+   "id": "m63",
+   "section": "mushaf",
+   "title": "المنافقون",
+   "kind": "",
+   "take": 0,
+   "seconds": 195,
+   "url": "https://archive.org/download/islam-othmanQuran/063.mp3",
+   "order": 63
+  },
+  {
+   "id": "m64",
+   "section": "mushaf",
+   "title": "التغابن",
+   "kind": "",
+   "take": 0,
+   "seconds": 260,
+   "url": "https://archive.org/download/islam-othmanQuran/064.mp3",
+   "order": 64
+  },
+  {
+   "id": "m65",
+   "section": "mushaf",
+   "title": "الطلاق",
+   "kind": "",
+   "take": 0,
+   "seconds": 307,
+   "url": "https://archive.org/download/islam-othmanQuran/065.mp3",
+   "order": 65
+  },
+  {
+   "id": "m66",
+   "section": "mushaf",
+   "title": "التحريم",
+   "kind": "",
+   "take": 0,
+   "seconds": 277,
+   "url": "https://archive.org/download/islam-othmanQuran/066.mp3",
+   "order": 66
+  },
+  {
+   "id": "m67",
+   "section": "mushaf",
+   "title": "الملك",
+   "kind": "",
+   "take": 0,
+   "seconds": 340,
+   "url": "https://archive.org/download/islam-othmanQuran/067.mp3",
+   "order": 67
+  },
+  {
+   "id": "m68",
+   "section": "mushaf",
+   "title": "القلم",
+   "kind": "",
+   "take": 0,
+   "seconds": 335,
+   "url": "https://archive.org/download/islam-othmanQuran/068.mp3",
+   "order": 68
+  },
+  {
+   "id": "m69",
+   "section": "mushaf",
+   "title": "الحاقة",
+   "kind": "",
+   "take": 0,
+   "seconds": 300,
+   "url": "https://archive.org/download/islam-othmanQuran/069.mp3",
+   "order": 69
+  },
+  {
+   "id": "m70",
+   "section": "mushaf",
+   "title": "المعارج",
+   "kind": "",
+   "take": 0,
+   "seconds": 248,
+   "url": "https://archive.org/download/islam-othmanQuran/070.mp3",
+   "order": 70
+  },
+  {
+   "id": "m71",
+   "section": "mushaf",
+   "title": "نوح",
+   "kind": "",
+   "take": 0,
+   "seconds": 235,
+   "url": "https://archive.org/download/islam-othmanQuran/071.mp3",
+   "order": 71
+  },
+  {
+   "id": "m72",
+   "section": "mushaf",
+   "title": "الجن",
+   "kind": "",
+   "take": 0,
+   "seconds": 279,
+   "url": "https://archive.org/download/islam-othmanQuran/072.mp3",
+   "order": 72
+  },
+  {
+   "id": "m73",
+   "section": "mushaf",
+   "title": "المزمل",
+   "kind": "",
+   "take": 0,
+   "seconds": 207,
+   "url": "https://archive.org/download/islam-othmanQuran/073.mp3",
+   "order": 73
+  },
+  {
+   "id": "m74",
+   "section": "mushaf",
+   "title": "المدثر",
+   "kind": "",
+   "take": 0,
+   "seconds": 276,
+   "url": "https://archive.org/download/islam-othmanQuran/074.mp3",
+   "order": 74
+  },
+  {
+   "id": "m75",
+   "section": "mushaf",
+   "title": "القيامة",
+   "kind": "",
+   "take": 0,
+   "seconds": 185,
+   "url": "https://archive.org/download/islam-othmanQuran/075.mp3",
+   "order": 75
+  },
+  {
+   "id": "m76",
+   "section": "mushaf",
+   "title": "الإنسان",
+   "kind": "",
+   "take": 0,
+   "seconds": 273,
+   "url": "https://archive.org/download/islam-othmanQuran/076.mp3",
+   "order": 76
+  },
+  {
+   "id": "m77",
+   "section": "mushaf",
+   "title": "المرسلات",
+   "kind": "",
+   "take": 0,
+   "seconds": 230,
+   "url": "https://archive.org/download/islam-othmanQuran/077.mp3",
+   "order": 77
+  },
+  {
+   "id": "m78",
+   "section": "mushaf",
+   "title": "النبأ",
+   "kind": "",
+   "take": 0,
+   "seconds": 217,
+   "url": "https://archive.org/download/islam-othmanQuran/078.mp3",
+   "order": 78
+  },
+  {
+   "id": "m79",
+   "section": "mushaf",
+   "title": "النازعات",
+   "kind": "",
+   "take": 0,
+   "seconds": 204,
+   "url": "https://archive.org/download/islam-othmanQuran/079.mp3",
+   "order": 79
+  },
+  {
+   "id": "m80",
+   "section": "mushaf",
+   "title": "عبس",
+   "kind": "",
+   "take": 0,
+   "seconds": 164,
+   "url": "https://archive.org/download/islam-othmanQuran/080.mp3",
+   "order": 80
+  },
+  {
+   "id": "m81",
+   "section": "mushaf",
+   "title": "التكوير",
+   "kind": "",
+   "take": 0,
+   "seconds": 123,
+   "url": "https://archive.org/download/islam-othmanQuran/081.mp3",
+   "order": 81
+  },
+  {
+   "id": "m82",
+   "section": "mushaf",
+   "title": "الانفطار",
+   "kind": "",
+   "take": 0,
+   "seconds": 100,
+   "url": "https://archive.org/download/islam-othmanQuran/082.mp3",
+   "order": 82
+  },
+  {
+   "id": "m83",
+   "section": "mushaf",
+   "title": "المطففين",
+   "kind": "",
+   "take": 0,
+   "seconds": 214,
+   "url": "https://archive.org/download/islam-othmanQuran/083.mp3",
+   "order": 83
+  },
+  {
+   "id": "m84",
+   "section": "mushaf",
+   "title": "الانشقاق",
+   "kind": "",
+   "take": 0,
+   "seconds": 125,
+   "url": "https://archive.org/download/islam-othmanQuran/084.mp3",
+   "order": 84
+  },
+  {
+   "id": "m85",
+   "section": "mushaf",
+   "title": "البروج",
+   "kind": "",
+   "take": 0,
+   "seconds": 133,
+   "url": "https://archive.org/download/islam-othmanQuran/085.mp3",
+   "order": 85
+  },
+  {
+   "id": "m86",
+   "section": "mushaf",
+   "title": "الطارق",
+   "kind": "",
+   "take": 0,
+   "seconds": 79,
+   "url": "https://archive.org/download/islam-othmanQuran/086.mp3",
+   "order": 86
+  },
+  {
+   "id": "m87",
+   "section": "mushaf",
+   "title": "الأعلى",
+   "kind": "",
+   "take": 0,
+   "seconds": 81,
+   "url": "https://archive.org/download/islam-othmanQuran/087.mp3",
+   "order": 87
+  },
+  {
+   "id": "m88",
+   "section": "mushaf",
+   "title": "الغاشية",
+   "kind": "",
+   "take": 0,
+   "seconds": 106,
+   "url": "https://archive.org/download/islam-othmanQuran/088.mp3",
+   "order": 88
+  },
+  {
+   "id": "m89",
+   "section": "mushaf",
+   "title": "الفجر",
+   "kind": "",
+   "take": 0,
+   "seconds": 168,
+   "url": "https://archive.org/download/islam-othmanQuran/089.mp3",
+   "order": 89
+  },
+  {
+   "id": "m90",
+   "section": "mushaf",
+   "title": "البلد",
+   "kind": "",
+   "take": 0,
+   "seconds": 94,
+   "url": "https://archive.org/download/islam-othmanQuran/090.mp3",
+   "order": 90
+  },
+  {
+   "id": "m91",
+   "section": "mushaf",
+   "title": "الشمس",
+   "kind": "",
+   "take": 0,
+   "seconds": 70,
+   "url": "https://archive.org/download/islam-othmanQuran/091.mp3",
+   "order": 91
+  },
+  {
+   "id": "m92",
+   "section": "mushaf",
+   "title": "الليل",
+   "kind": "",
+   "take": 0,
+   "seconds": 90,
+   "url": "https://archive.org/download/islam-othmanQuran/092.mp3",
+   "order": 92
+  },
+  {
+   "id": "m93",
+   "section": "mushaf",
+   "title": "الضحى",
+   "kind": "",
+   "take": 0,
+   "seconds": 54,
+   "url": "https://archive.org/download/islam-othmanQuran/093.mp3",
+   "order": 93
+  },
+  {
+   "id": "m94",
+   "section": "mushaf",
+   "title": "الشرح",
+   "kind": "",
+   "take": 0,
+   "seconds": 35,
+   "url": "https://archive.org/download/islam-othmanQuran/094.mp3",
+   "order": 94
+  },
+  {
+   "id": "m95",
+   "section": "mushaf",
+   "title": "التين",
+   "kind": "",
+   "take": 0,
+   "seconds": 45,
+   "url": "https://archive.org/download/islam-othmanQuran/095.mp3",
+   "order": 95
+  },
+  {
+   "id": "m96",
+   "section": "mushaf",
+   "title": "العلق",
+   "kind": "",
+   "take": 0,
+   "seconds": 78,
+   "url": "https://archive.org/download/islam-othmanQuran/096.mp3",
+   "order": 96
+  },
+  {
+   "id": "m97",
+   "section": "mushaf",
+   "title": "القدر",
+   "kind": "",
+   "take": 0,
+   "seconds": 38,
+   "url": "https://archive.org/download/islam-othmanQuran/097.mp3",
+   "order": 97
+  },
+  {
+   "id": "m98",
+   "section": "mushaf",
+   "title": "البينة",
+   "kind": "",
+   "take": 0,
+   "seconds": 99,
+   "url": "https://archive.org/download/islam-othmanQuran/098.mp3",
+   "order": 98
+  },
+  {
+   "id": "m99",
+   "section": "mushaf",
+   "title": "الزلزلة",
+   "kind": "",
+   "take": 0,
+   "seconds": 47,
+   "url": "https://archive.org/download/islam-othmanQuran/099.mp3",
+   "order": 99
+  },
+  {
+   "id": "m100",
+   "section": "mushaf",
+   "title": "العاديات",
+   "kind": "",
+   "take": 0,
+   "seconds": 51,
+   "url": "https://archive.org/download/islam-othmanQuran/100.mp3",
+   "order": 100
+  },
+  {
+   "id": "m101",
+   "section": "mushaf",
+   "title": "القارعة",
+   "kind": "",
+   "take": 0,
+   "seconds": 48,
+   "url": "https://archive.org/download/islam-othmanQuran/101.mp3",
+   "order": 101
+  },
+  {
+   "id": "m102",
+   "section": "mushaf",
+   "title": "التكاثر",
+   "kind": "",
+   "take": 0,
+   "seconds": 41,
+   "url": "https://archive.org/download/islam-othmanQuran/102.mp3",
+   "order": 102
+  },
+  {
+   "id": "m103",
+   "section": "mushaf",
+   "title": "العصر",
+   "kind": "",
+   "take": 0,
+   "seconds": 22,
+   "url": "https://archive.org/download/islam-othmanQuran/103.mp3",
+   "order": 103
+  },
+  {
+   "id": "m104",
+   "section": "mushaf",
+   "title": "الهمزة",
+   "kind": "",
+   "take": 0,
+   "seconds": 42,
+   "url": "https://archive.org/download/islam-othmanQuran/104.mp3",
+   "order": 104
+  },
+  {
+   "id": "m105",
+   "section": "mushaf",
+   "title": "الفيل",
+   "kind": "",
+   "take": 0,
+   "seconds": 32,
+   "url": "https://archive.org/download/islam-othmanQuran/105.mp3",
+   "order": 105
+  },
+  {
+   "id": "m106",
+   "section": "mushaf",
+   "title": "قريش",
+   "kind": "",
+   "take": 0,
+   "seconds": 32,
+   "url": "https://archive.org/download/islam-othmanQuran/106.mp3",
+   "order": 106
+  },
+  {
+   "id": "m107",
+   "section": "mushaf",
+   "title": "الماعون",
+   "kind": "",
+   "take": 0,
+   "seconds": 36,
+   "url": "https://archive.org/download/islam-othmanQuran/107.mp3",
+   "order": 107
+  },
+  {
+   "id": "m108",
+   "section": "mushaf",
+   "title": "الكوثر",
+   "kind": "",
+   "take": 0,
+   "seconds": 21,
+   "url": "https://archive.org/download/islam-othmanQuran/108.mp3",
+   "order": 108
+  },
+  {
+   "id": "m109",
+   "section": "mushaf",
+   "title": "الكافرون",
+   "kind": "",
+   "take": 0,
+   "seconds": 41,
+   "url": "https://archive.org/download/islam-othmanQuran/109.mp3",
+   "order": 109
+  },
+  {
+   "id": "m110",
+   "section": "mushaf",
+   "title": "النصر",
+   "kind": "",
+   "take": 0,
+   "seconds": 28,
+   "url": "https://archive.org/download/islam-othmanQuran/110.mp3",
+   "order": 110
+  },
+  {
+   "id": "m111",
+   "section": "mushaf",
+   "title": "المسد",
+   "kind": "",
+   "take": 0,
+   "seconds": 33,
+   "url": "https://archive.org/download/islam-othmanQuran/111.mp3",
+   "order": 111
+  },
+  {
+   "id": "m112",
+   "section": "mushaf",
+   "title": "الإخلاص",
+   "kind": "",
+   "take": 0,
+   "seconds": 20,
+   "url": "https://archive.org/download/islam-othmanQuran/112.mp3",
+   "order": 112
+  },
+  {
+   "id": "m113",
+   "section": "mushaf",
+   "title": "الفلق",
+   "kind": "",
+   "take": 0,
+   "seconds": 28,
+   "url": "https://archive.org/download/islam-othmanQuran/113.mp3",
+   "order": 113
+  },
+  {
+   "id": "m114",
+   "section": "mushaf",
+   "title": "الناس",
+   "kind": "",
+   "take": 0,
+   "seconds": 34,
+   "url": "https://archive.org/download/islam-othmanQuran/114.mp3",
+   "order": 114
+  },
+  {
+   "id": "r1447_1",
+   "section": "r1447",
+   "title": "ما تيسر من سورة البقرة",
+   "kind": "تهجد",
+   "take": 1,
+   "seconds": 1725,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/002%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A8%D9%82%D8%B1%D8%A9%20%28%D8%AA%D9%84%D8%A7%D9%88%D8%A9%201%29%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 1
+  },
+  {
+   "id": "r1447_2",
+   "section": "r1447",
+   "title": "ما تيسر من سورة البقرة",
+   "kind": "تهجد",
+   "take": 2,
+   "seconds": 1490,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/002%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A8%D9%82%D8%B1%D8%A9%20%28%D8%AA%D9%84%D8%A7%D9%88%D8%A9%202%29%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 2
+  },
+  {
+   "id": "r1447_3",
+   "section": "r1447",
+   "title": "أواخر سورة آل عمران",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 1453,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/003%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A2%D9%84%20%D8%B9%D9%85%D8%B1%D8%A7%D9%86%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 3
+  },
+  {
+   "id": "r1447_4",
+   "section": "r1447",
+   "title": "ما تيسر من سورة النساء",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 1655,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/004%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D8%B3%D8%A7%D8%A1%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 4
+  },
+  {
+   "id": "r1447_5",
+   "section": "r1447",
+   "title": "ما تيسر من سورة النساء",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 857,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/004%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D8%B3%D8%A7%D8%A1%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 5
+  },
+  {
+   "id": "r1447_6",
+   "section": "r1447",
+   "title": "أواخر سورة المائدة",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 357,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/005%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D8%AF%D8%A9%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 6
+  },
+  {
+   "id": "r1447_7",
+   "section": "r1447",
+   "title": "ما تيسر من سورة المائدة",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 966,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/005%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D8%AF%D8%A9%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 7
+  },
+  {
+   "id": "r1447_8",
+   "section": "r1447",
+   "title": "أوائل سورة الأنعام",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 1656,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/006%20-%20%D8%A3%D9%88%D8%A7%D8%A6%D9%84%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D9%86%D8%B9%D8%A7%D9%85%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 8
+  },
+  {
+   "id": "r1447_9",
+   "section": "r1447",
+   "title": "ما تيسر من سورة الأنعام",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 1655,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/006%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D9%86%D8%B9%D8%A7%D9%85%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 9
+  },
+  {
+   "id": "r1447_10",
+   "section": "r1447",
+   "title": "ما تيسر من سورة الأعراف",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 1611,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/007%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B9%D8%B1%D8%A7%D9%81%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 10
+  },
+  {
+   "id": "r1447_11",
+   "section": "r1447",
+   "title": "ما تيسر من سورة الأعراف",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 1964,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/007%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B9%D8%B1%D8%A7%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 11
+  },
+  {
+   "id": "r1447_12",
+   "section": "r1447",
+   "title": "أواخر سورة الأنفال",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 822,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/008%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D9%86%D9%81%D8%A7%D9%84%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 12
+  },
+  {
+   "id": "r1447_13",
+   "section": "r1447",
+   "title": "ما تيسر من سورة الأنفال",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 811,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/008%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D9%86%D9%81%D8%A7%D9%84%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 13
+  },
+  {
+   "id": "r1447_14",
+   "section": "r1447",
+   "title": "أوائل سورة التوبة",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 822,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/009%20-%20%D8%A3%D9%88%D8%A7%D8%A6%D9%84%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AA%D9%88%D8%A8%D8%A9%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 14
+  },
+  {
+   "id": "r1447_15",
+   "section": "r1447",
+   "title": "ما تيسر من سورة التوبة",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 953,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/009%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AA%D9%88%D8%A8%D8%A9%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 15
+  },
+  {
+   "id": "r1447_16",
+   "section": "r1447",
+   "title": "سورة يونس",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 2398,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/010%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%8A%D9%88%D9%86%D8%B3%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 16
+  },
+  {
+   "id": "r1447_17",
+   "section": "r1447",
+   "title": "ما تيسر من سورة يونس",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 1698,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/010%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%8A%D9%88%D9%86%D8%B3%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 17
+  },
+  {
+   "id": "r1447_18",
+   "section": "r1447",
+   "title": "ما تيسر من سورة هود",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 1747,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/011%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%87%D9%88%D8%AF%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 18
+  },
+  {
+   "id": "r1447_19",
+   "section": "r1447",
+   "title": "سورة يوسف",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 2172,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/012%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%8A%D9%88%D8%B3%D9%81%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 19
+  },
+  {
+   "id": "r1447_20",
+   "section": "r1447",
+   "title": "ما تيسر من سورة يوسف",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 289,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/012%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%8A%D9%88%D8%B3%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 20
+  },
+  {
+   "id": "r1447_21",
+   "section": "r1447",
+   "title": "سورة الرعد",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 1127,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/013%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B1%D8%B9%D8%AF%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 21
+  },
+  {
+   "id": "r1447_22",
+   "section": "r1447",
+   "title": "ما تيسر من سورة إبراهيم",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 440,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/014%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 22
+  },
+  {
+   "id": "r1447_23",
+   "section": "r1447",
+   "title": "ما تيسر من سورة النحل",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 1625,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/016%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D8%AD%D9%84%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 23
+  },
+  {
+   "id": "r1447_24",
+   "section": "r1447",
+   "title": "ما تيسر من سورة الإسراء",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 188,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/017%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A1%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 24
+  },
+  {
+   "id": "r1447_25",
+   "section": "r1447",
+   "title": "ما تيسر من سورة الكهف",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 1511,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/018%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%83%D9%87%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 25
+  },
+  {
+   "id": "r1447_26",
+   "section": "r1447",
+   "title": "سورة طه",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 1603,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/020%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%B7%D9%87%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 26
+  },
+  {
+   "id": "r1447_27",
+   "section": "r1447",
+   "title": "ما تيسر من سورة الأنبياء",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 816,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/021%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D9%8A%D8%A7%D8%A1%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 27
+  },
+  {
+   "id": "r1447_28",
+   "section": "r1447",
+   "title": "سورة الحج",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 1589,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/022%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AD%D8%AC%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 28
+  },
+  {
+   "id": "r1447_29",
+   "section": "r1447",
+   "title": "ما تيسر من سورة النور",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 1416,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/024%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D9%88%D8%B1%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 29
+  },
+  {
+   "id": "r1447_30",
+   "section": "r1447",
+   "title": "أوائل سورة الفرقان",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 355,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/025%20-%20%D8%A3%D9%88%D8%A7%D8%A6%D9%84%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D9%82%D8%A7%D9%86%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 30
+  },
+  {
+   "id": "r1447_31",
+   "section": "r1447",
+   "title": "ما تيسر من سورة الشعراء",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 850,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/026%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D8%A7%D8%A1%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 31
+  },
+  {
+   "id": "r1447_32",
+   "section": "r1447",
+   "title": "أوائل سورة النمل",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 915,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/027%20-%20%D8%A3%D9%88%D8%A7%D8%A6%D9%84%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D9%85%D9%84%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 32
+  },
+  {
+   "id": "r1447_33",
+   "section": "r1447",
+   "title": "أواخر سورة القصص",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 751,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/028%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%82%D8%B5%D8%B5%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 33
+  },
+  {
+   "id": "r1447_34",
+   "section": "r1447",
+   "title": "أوائل سورة العنكبوت",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 792,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/029%20-%20%D8%A3%D9%88%D8%A7%D8%A6%D9%84%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B9%D9%86%D9%83%D8%A8%D9%88%D8%AA%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 34
+  },
+  {
+   "id": "r1447_35",
+   "section": "r1447",
+   "title": "أواخر سورة لقمان",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 286,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/031%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%84%D9%82%D9%85%D8%A7%D9%86%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 35
+  },
+  {
+   "id": "r1447_36",
+   "section": "r1447",
+   "title": "سورة السجدة",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 491,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/032%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B3%D8%AC%D8%AF%D8%A9%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 36
+  },
+  {
+   "id": "r1447_37",
+   "section": "r1447",
+   "title": "أوائل سورة الأحزاب",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 567,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/033%20-%20%D8%A3%D9%88%D8%A7%D8%A6%D9%84%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D8%AD%D8%B2%D8%A7%D8%A8%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 37
+  },
+  {
+   "id": "r1447_38",
+   "section": "r1447",
+   "title": "أواخر سورة سبأ",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 508,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/034%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%B3%D8%A8%D8%A3%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 38
+  },
+  {
+   "id": "r1447_39",
+   "section": "r1447",
+   "title": "سورة فاطر",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 1023,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/035%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%81%D8%A7%D8%B7%D8%B1%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 39
+  },
+  {
+   "id": "r1447_40",
+   "section": "r1447",
+   "title": "أوائل سورة يس",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 334,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/036%20-%20%D8%A3%D9%88%D8%A7%D8%A6%D9%84%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%8A%D8%B3%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 40
+  },
+  {
+   "id": "r1447_41",
+   "section": "r1447",
+   "title": "أواخر سورة الصافات",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 268,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/037%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B5%D8%A7%D9%81%D8%A7%D8%AA%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 41
+  },
+  {
+   "id": "r1447_42",
+   "section": "r1447",
+   "title": "سورة ص",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 985,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/038%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%B5%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 42
+  },
+  {
+   "id": "r1447_43",
+   "section": "r1447",
+   "title": "أوائل سورة الزمر",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 569,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/039%20-%20%D8%A3%D9%88%D8%A7%D8%A6%D9%84%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B2%D9%85%D8%B1%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 43
+  },
+  {
+   "id": "r1447_44",
+   "section": "r1447",
+   "title": "أواخر سورة غافر",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 775,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/040%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%BA%D8%A7%D9%81%D8%B1%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 44
+  },
+  {
+   "id": "r1447_45",
+   "section": "r1447",
+   "title": "أوائل سورة فصلت",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 853,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/041%20-%20%D8%A3%D9%88%D8%A7%D8%A6%D9%84%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%81%D8%B5%D9%84%D8%AA%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 45
+  },
+  {
+   "id": "r1447_46",
+   "section": "r1447",
+   "title": "أواخر سورة الزخرف",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 816,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/043%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B2%D8%AE%D8%B1%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 46
+  },
+  {
+   "id": "r1447_47",
+   "section": "r1447",
+   "title": "سورة الدخان",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 478,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/044%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AF%D8%AE%D8%A7%D9%86%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 47
+  },
+  {
+   "id": "r1447_48",
+   "section": "r1447",
+   "title": "سورة الجاثية",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 649,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/045%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D8%A7%D8%AB%D9%8A%D8%A9%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 48
+  },
+  {
+   "id": "r1447_49",
+   "section": "r1447",
+   "title": "أواخر سورة الفتح",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 329,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/048%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%81%D8%AA%D8%AD%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 49
+  },
+  {
+   "id": "r1447_50",
+   "section": "r1447",
+   "title": "سورة الحجرات",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 460,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/049%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AD%D8%AC%D8%B1%D8%A7%D8%AA%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 50
+  },
+  {
+   "id": "r1447_51",
+   "section": "r1447",
+   "title": "سورة ق",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 482,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/050%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%82%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 51
+  },
+  {
+   "id": "r1447_52",
+   "section": "r1447",
+   "title": "سورة الرحمن",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 578,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/055%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 52
+  },
+  {
+   "id": "r1447_53",
+   "section": "r1447",
+   "title": "سورة الواقعة",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 573,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/056%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%88%D8%A7%D9%82%D8%B9%D8%A9%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 53
+  },
+  {
+   "id": "r1447_54",
+   "section": "r1447",
+   "title": "سورة الحديد",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 763,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/057%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 54
+  },
+  {
+   "id": "r1447_55",
+   "section": "r1447",
+   "title": "سورة الجمعة",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 207,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/062%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 55
+  },
+  {
+   "id": "r1447_56",
+   "section": "r1447",
+   "title": "سورة المنافقون",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 215,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/063%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%81%D9%82%D9%88%D9%86%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 56
+  },
+  {
+   "id": "r1447_57",
+   "section": "r1447",
+   "title": "سورة التغابن",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 275,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/064%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AA%D8%BA%D8%A7%D8%A8%D9%86%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 57
+  },
+  {
+   "id": "r1447_58",
+   "section": "r1447",
+   "title": "سورة الطلاق",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 326,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/065%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D9%82%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 58
+  },
+  {
+   "id": "r1447_59",
+   "section": "r1447",
+   "title": "سورة التحريم",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 298,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/066%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D9%85%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 59
+  },
+  {
+   "id": "r1447_60",
+   "section": "r1447",
+   "title": "سورة الجن",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 339,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/072%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D9%86%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 60
+  },
+  {
+   "id": "r1447_61",
+   "section": "r1447",
+   "title": "سورة المزمل",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 257,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/073%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%B2%D9%85%D9%84%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 61
+  },
+  {
+   "id": "r1447_62",
+   "section": "r1447",
+   "title": "سورة المدثر",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 335,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/074%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D8%AB%D8%B1%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 62
+  },
+  {
+   "id": "r1447_63",
+   "section": "r1447",
+   "title": "سورة القيامة",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 206,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/075%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D9%85%D8%A9%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 63
+  },
+  {
+   "id": "r1447_64",
+   "section": "r1447",
+   "title": "سورة الإنسان",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 341,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/076%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 64
+  },
+  {
+   "id": "r1447_65",
+   "section": "r1447",
+   "title": "سورة المرسلات",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 278,
+   "url": "https://archive.org/download/islam-othman-ramadan-1447/077%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%B1%D8%B3%D9%84%D8%A7%D8%AA%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201447.mp3",
+   "order": 65
+  },
+  {
+   "id": "r1446_1",
+   "section": "r1446",
+   "title": "ما تيسر من سورة البقرة",
+   "kind": "قيام",
+   "take": 1,
+   "seconds": 1632,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/002%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A8%D9%82%D8%B1%D8%A9%20%28%D8%AA%D9%84%D8%A7%D9%88%D8%A9%201%29%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 1
+  },
+  {
+   "id": "r1446_2",
+   "section": "r1446",
+   "title": "ما تيسر من سورة البقرة",
+   "kind": "قيام",
+   "take": 2,
+   "seconds": 1500,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/002%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A8%D9%82%D8%B1%D8%A9%20%28%D8%AA%D9%84%D8%A7%D9%88%D8%A9%202%29%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 2
+  },
+  {
+   "id": "r1446_3",
+   "section": "r1446",
+   "title": "ما تيسر من سورة البقرة",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 1695,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/002%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A8%D9%82%D8%B1%D8%A9%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 3
+  },
+  {
+   "id": "r1446_4",
+   "section": "r1446",
+   "title": "أواخر سورة آل عمران",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 667,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/003%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A2%D9%84%20%D8%B9%D9%85%D8%B1%D8%A7%D9%86%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 4
+  },
+  {
+   "id": "r1446_5",
+   "section": "r1446",
+   "title": "ما تيسر من سورة آل عمران",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 1685,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/003%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A2%D9%84%20%D8%B9%D9%85%D8%B1%D8%A7%D9%86%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 5
+  },
+  {
+   "id": "r1446_6",
+   "section": "r1446",
+   "title": "ما تيسر من سورة آل عمران",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 1682,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/003%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A2%D9%84%20%D8%B9%D9%85%D8%B1%D8%A7%D9%86%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 6
+  },
+  {
+   "id": "r1446_7",
+   "section": "r1446",
+   "title": "أوائل سورة النساء",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 830,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/004%20-%20%D8%A3%D9%88%D8%A7%D8%A6%D9%84%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D8%B3%D8%A7%D8%A1%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 7
+  },
+  {
+   "id": "r1446_8",
+   "section": "r1446",
+   "title": "ما تيسر من سورة النساء",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 1544,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/004%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D8%B3%D8%A7%D8%A1%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 8
+  },
+  {
+   "id": "r1446_9",
+   "section": "r1446",
+   "title": "ما تيسر من سورة النساء",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 1563,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/004%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D8%B3%D8%A7%D8%A1%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 9
+  },
+  {
+   "id": "r1446_10",
+   "section": "r1446",
+   "title": "ما تيسر من سورة المائدة",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 1639,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/005%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D8%AF%D8%A9%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 10
+  },
+  {
+   "id": "r1446_11",
+   "section": "r1446",
+   "title": "ما تيسر من سورة المائدة",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 1636,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/005%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D8%AF%D8%A9%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 11
+  },
+  {
+   "id": "r1446_12",
+   "section": "r1446",
+   "title": "ما تيسر من سورة الأنعام",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 1561,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/006%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D9%86%D8%B9%D8%A7%D9%85%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 12
+  },
+  {
+   "id": "r1446_13",
+   "section": "r1446",
+   "title": "ما تيسر من سورة الأنعام",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 1708,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/006%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D9%86%D8%B9%D8%A7%D9%85%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 13
+  },
+  {
+   "id": "r1446_14",
+   "section": "r1446",
+   "title": "أوائل سورة الأعراف",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 1968,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/007%20-%20%D8%A3%D9%88%D8%A7%D8%A6%D9%84%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B9%D8%B1%D8%A7%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 14
+  },
+  {
+   "id": "r1446_15",
+   "section": "r1446",
+   "title": "أواخر سورة الأعراف",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 651,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/007%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B9%D8%B1%D8%A7%D9%81%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 15
+  },
+  {
+   "id": "r1446_16",
+   "section": "r1446",
+   "title": "أواخر سورة الأعراف",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 678,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/007%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B9%D8%B1%D8%A7%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 16
+  },
+  {
+   "id": "r1446_17",
+   "section": "r1446",
+   "title": "أوائل سورة الأنفال",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 767,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/008%20-%20%D8%A3%D9%88%D8%A7%D8%A6%D9%84%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D9%86%D9%81%D8%A7%D9%84%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 17
+  },
+  {
+   "id": "r1446_18",
+   "section": "r1446",
+   "title": "أوائل سورة الأنفال",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 755,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/008%20-%20%D8%A3%D9%88%D8%A7%D8%A6%D9%84%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D9%86%D9%81%D8%A7%D9%84%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 18
+  },
+  {
+   "id": "r1446_19",
+   "section": "r1446",
+   "title": "أواخر سورة التوبة",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 877,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/009%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AA%D9%88%D8%A8%D8%A9%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 19
+  },
+  {
+   "id": "r1446_20",
+   "section": "r1446",
+   "title": "ما تيسر من سورة التوبة",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 1553,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/009%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AA%D9%88%D8%A8%D8%A9%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 20
+  },
+  {
+   "id": "r1446_21",
+   "section": "r1446",
+   "title": "أوائل سورة يونس",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 690,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/010%20-%20%D8%A3%D9%88%D8%A7%D8%A6%D9%84%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%8A%D9%88%D9%86%D8%B3%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 21
+  },
+  {
+   "id": "r1446_22",
+   "section": "r1446",
+   "title": "أواخر سورة يونس",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 1677,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/010%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%8A%D9%88%D9%86%D8%B3%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 22
+  },
+  {
+   "id": "r1446_23",
+   "section": "r1446",
+   "title": "أواخر سورة هود",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 675,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/011%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%87%D9%88%D8%AF%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 23
+  },
+  {
+   "id": "r1446_24",
+   "section": "r1446",
+   "title": "أواخر سورة هود",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 714,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/011%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%87%D9%88%D8%AF%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 24
+  },
+  {
+   "id": "r1446_25",
+   "section": "r1446",
+   "title": "أوائل سورة يوسف",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 1139,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/012%20-%20%D8%A3%D9%88%D8%A7%D8%A6%D9%84%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%8A%D9%88%D8%B3%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 25
+  },
+  {
+   "id": "r1446_26",
+   "section": "r1446",
+   "title": "أواخر سورة الرعد",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 563,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/013%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B1%D8%B9%D8%AF%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 26
+  },
+  {
+   "id": "r1446_27",
+   "section": "r1446",
+   "title": "سورة إبراهيم",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 980,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/014%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 27
+  },
+  {
+   "id": "r1446_28",
+   "section": "r1446",
+   "title": "سورة إبراهيم",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 1085,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/014%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 28
+  },
+  {
+   "id": "r1446_29",
+   "section": "r1446",
+   "title": "أواخر سورة النحل",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 1486,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/016%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D8%AD%D9%84%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 29
+  },
+  {
+   "id": "r1446_30",
+   "section": "r1446",
+   "title": "أواخر سورة الإسراء",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 182,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/017%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A1%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 30
+  },
+  {
+   "id": "r1446_31",
+   "section": "r1446",
+   "title": "أوائل سورة الكهف",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 1502,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/018%20-%20%D8%A3%D9%88%D8%A7%D8%A6%D9%84%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%83%D9%87%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 31
+  },
+  {
+   "id": "r1446_32",
+   "section": "r1446",
+   "title": "سورة طه",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 1520,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/020%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%B7%D9%87%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 32
+  },
+  {
+   "id": "r1446_33",
+   "section": "r1446",
+   "title": "سورة الحج (آخر ليلة تراويح)",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 1553,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/022%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AD%D8%AC%20%28%D8%A2%D8%AE%D8%B1%20%D9%84%D9%8A%D9%84%D8%A9%20%D8%AA%D8%B1%D8%A7%D9%88%D9%8A%D8%AD%29%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 33
+  },
+  {
+   "id": "r1446_34",
+   "section": "r1446",
+   "title": "سورة الحج",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 1622,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/022%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AD%D8%AC%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 34
+  },
+  {
+   "id": "r1446_35",
+   "section": "r1446",
+   "title": "أواخر سورة النور",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 1319,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/024%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D9%88%D8%B1%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 35
+  },
+  {
+   "id": "r1446_36",
+   "section": "r1446",
+   "title": "أوائل سورة الفرقان",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 335,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/025%20-%20%D8%A3%D9%88%D8%A7%D8%A6%D9%84%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D9%82%D8%A7%D9%86%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 36
+  },
+  {
+   "id": "r1446_37",
+   "section": "r1446",
+   "title": "أواخر سورة الشعراء",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 842,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/026%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D8%A7%D8%A1%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 37
+  },
+  {
+   "id": "r1446_38",
+   "section": "r1446",
+   "title": "أوائل سورة النمل",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 854,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/027%20-%20%D8%A3%D9%88%D8%A7%D8%A6%D9%84%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D9%85%D9%84%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 38
+  },
+  {
+   "id": "r1446_39",
+   "section": "r1446",
+   "title": "أواخر سورة القصص",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 760,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/028%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%82%D8%B5%D8%B5%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 39
+  },
+  {
+   "id": "r1446_40",
+   "section": "r1446",
+   "title": "أوائل سورة العنكبوت",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 849,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/029%20-%20%D8%A3%D9%88%D8%A7%D8%A6%D9%84%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B9%D9%86%D9%83%D8%A8%D9%88%D8%AA%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 40
+  },
+  {
+   "id": "r1446_41",
+   "section": "r1446",
+   "title": "أواخر سورة لقمان",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 308,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/031%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%84%D9%82%D9%85%D8%A7%D9%86%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 41
+  },
+  {
+   "id": "r1446_42",
+   "section": "r1446",
+   "title": "سورة السجدة",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 505,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/032%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B3%D8%AC%D8%AF%D8%A9%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 42
+  },
+  {
+   "id": "r1446_43",
+   "section": "r1446",
+   "title": "أوائل سورة الأحزاب",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 786,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/033%20-%20%D8%A3%D9%88%D8%A7%D8%A6%D9%84%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D8%AD%D8%B2%D8%A7%D8%A8%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 43
+  },
+  {
+   "id": "r1446_44",
+   "section": "r1446",
+   "title": "أواخر سورة سبأ",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 476,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/034%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%B3%D8%A8%D8%A3%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 44
+  },
+  {
+   "id": "r1446_45",
+   "section": "r1446",
+   "title": "سورة فاطر",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 971,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/035%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%81%D8%A7%D8%B7%D8%B1%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 45
+  },
+  {
+   "id": "r1446_46",
+   "section": "r1446",
+   "title": "أوائل سورة يس",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 325,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/036%20-%20%D8%A3%D9%88%D8%A7%D8%A6%D9%84%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%8A%D8%B3%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 46
+  },
+  {
+   "id": "r1446_47",
+   "section": "r1446",
+   "title": "أواخر سورة الصافات",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 272,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/037%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B5%D8%A7%D9%81%D8%A7%D8%AA%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 47
+  },
+  {
+   "id": "r1446_48",
+   "section": "r1446",
+   "title": "سورة ص",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 988,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/038%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%B5%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 48
+  },
+  {
+   "id": "r1446_49",
+   "section": "r1446",
+   "title": "أوائل سورة الزمر",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 727,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/039%20-%20%D8%A3%D9%88%D8%A7%D8%A6%D9%84%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B2%D9%85%D8%B1%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 49
+  },
+  {
+   "id": "r1446_50",
+   "section": "r1446",
+   "title": "أواخر سورة غافر",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 755,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/040%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%BA%D8%A7%D9%81%D8%B1%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 50
+  },
+  {
+   "id": "r1446_51",
+   "section": "r1446",
+   "title": "سورة فصلت",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 1005,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/041%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%81%D8%B5%D9%84%D8%AA%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 51
+  },
+  {
+   "id": "r1446_52",
+   "section": "r1446",
+   "title": "أواخر سورة الزخرف",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 810,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/043%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B2%D8%AE%D8%B1%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 52
+  },
+  {
+   "id": "r1446_53",
+   "section": "r1446",
+   "title": "سورة الدخان",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 468,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/044%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AF%D8%AE%D8%A7%D9%86%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 53
+  },
+  {
+   "id": "r1446_54",
+   "section": "r1446",
+   "title": "سورة الجاثية",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 628,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/045%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D8%A7%D8%AB%D9%8A%D8%A9%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 54
+  },
+  {
+   "id": "r1446_55",
+   "section": "r1446",
+   "title": "أواخر سورة الفتح",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 343,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/048%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%81%D8%AA%D8%AD%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 55
+  },
+  {
+   "id": "r1446_56",
+   "section": "r1446",
+   "title": "سورة الحجرات",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 465,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/049%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AD%D8%AC%D8%B1%D8%A7%D8%AA%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 56
+  },
+  {
+   "id": "r1446_57",
+   "section": "r1446",
+   "title": "سورة ق",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 503,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/050%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%82%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 57
+  },
+  {
+   "id": "r1446_58",
+   "section": "r1446",
+   "title": "سورة الرحمن",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 602,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/055%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 58
+  },
+  {
+   "id": "r1446_59",
+   "section": "r1446",
+   "title": "سورة الرحمن",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 594,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/055%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 59
+  },
+  {
+   "id": "r1446_60",
+   "section": "r1446",
+   "title": "سورة الواقعة",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 551,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/056%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%88%D8%A7%D9%82%D8%B9%D8%A9%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 60
+  },
+  {
+   "id": "r1446_61",
+   "section": "r1446",
+   "title": "سورة الواقعة",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 580,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/056%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%88%D8%A7%D9%82%D8%B9%D8%A9%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 61
+  },
+  {
+   "id": "r1446_62",
+   "section": "r1446",
+   "title": "سورة الحديد",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 717,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/057%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 62
+  },
+  {
+   "id": "r1446_63",
+   "section": "r1446",
+   "title": "سورة الجمعة",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 204,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/062%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 63
+  },
+  {
+   "id": "r1446_64",
+   "section": "r1446",
+   "title": "سورة المنافقون",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 236,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/063%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%81%D9%82%D9%88%D9%86%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 64
+  },
+  {
+   "id": "r1446_65",
+   "section": "r1446",
+   "title": "سورة التغابن",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 301,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/064%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AA%D8%BA%D8%A7%D8%A8%D9%86%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 65
+  },
+  {
+   "id": "r1446_66",
+   "section": "r1446",
+   "title": "سورة الطلاق",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 351,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/065%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D9%82%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 66
+  },
+  {
+   "id": "r1446_67",
+   "section": "r1446",
+   "title": "سورة التحريم",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 330,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/066%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D9%85%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 67
+  },
+  {
+   "id": "r1446_68",
+   "section": "r1446",
+   "title": "سورة الجن",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 337,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/072%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D9%86%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 68
+  },
+  {
+   "id": "r1446_69",
+   "section": "r1446",
+   "title": "سورة المزمل",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 243,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/073%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%B2%D9%85%D9%84%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 69
+  },
+  {
+   "id": "r1446_70",
+   "section": "r1446",
+   "title": "سورة المدثر",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 306,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/074%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D8%AB%D8%B1%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 70
+  },
+  {
+   "id": "r1446_71",
+   "section": "r1446",
+   "title": "سورة القيامة",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 197,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/075%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D9%85%D8%A9%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 71
+  },
+  {
+   "id": "r1446_72",
+   "section": "r1446",
+   "title": "سورة الإنسان",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 342,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/076%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 72
+  },
+  {
+   "id": "r1446_73",
+   "section": "r1446",
+   "title": "سورة المرسلات",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 269,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/077%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%B1%D8%B3%D9%84%D8%A7%D8%AA%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 73
+  },
+  {
+   "id": "r1446_74",
+   "section": "r1446",
+   "title": "سورة الأعلى",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 88,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/087%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 74
+  },
+  {
+   "id": "r1446_75",
+   "section": "r1446",
+   "title": "سورة الغاشية",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 115,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/088%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%BA%D8%A7%D8%B4%D9%8A%D8%A9%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 75
+  },
+  {
+   "id": "r1446_76",
+   "section": "r1446",
+   "title": "سورة الفجر",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 194,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/089%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%81%D8%AC%D8%B1%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 76
+  },
+  {
+   "id": "r1446_77",
+   "section": "r1446",
+   "title": "سورة البلد",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 98,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/090%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A8%D9%84%D8%AF%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 77
+  },
+  {
+   "id": "r1446_78",
+   "section": "r1446",
+   "title": "سورة الشمس",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 73,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/091%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B4%D9%85%D8%B3%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 78
+  },
+  {
+   "id": "r1446_79",
+   "section": "r1446",
+   "title": "سورة الليل",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 100,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/092%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%84%D9%8A%D9%84%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 79
+  },
+  {
+   "id": "r1446_80",
+   "section": "r1446",
+   "title": "سورة الضحى",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 56,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/093%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B6%D8%AD%D9%89%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 80
+  },
+  {
+   "id": "r1446_81",
+   "section": "r1446",
+   "title": "سورة الشرح",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 35,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/094%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B4%D8%B1%D8%AD%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 81
+  },
+  {
+   "id": "r1446_82",
+   "section": "r1446",
+   "title": "سورة التين",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 41,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/095%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AA%D9%8A%D9%86%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 82
+  },
+  {
+   "id": "r1446_83",
+   "section": "r1446",
+   "title": "سورة العلق",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 82,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/096%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D9%82%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 83
+  },
+  {
+   "id": "r1446_84",
+   "section": "r1446",
+   "title": "سورة القدر",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 31,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/097%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%82%D8%AF%D8%B1%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 84
+  },
+  {
+   "id": "r1446_85",
+   "section": "r1446",
+   "title": "سورة البينة",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 116,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/098%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A8%D9%8A%D9%86%D8%A9%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 85
+  },
+  {
+   "id": "r1446_86",
+   "section": "r1446",
+   "title": "سورة الزلزلة",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 48,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/099%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B2%D9%84%D8%B2%D9%84%D8%A9%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 86
+  },
+  {
+   "id": "r1446_87",
+   "section": "r1446",
+   "title": "سورة العاديات",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 54,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/100%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B9%D8%A7%D8%AF%D9%8A%D8%A7%D8%AA%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 87
+  },
+  {
+   "id": "r1446_88",
+   "section": "r1446",
+   "title": "سورة القارعة",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 47,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/101%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%B9%D8%A9%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 88
+  },
+  {
+   "id": "r1446_89",
+   "section": "r1446",
+   "title": "سورة التكاثر",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 43,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/102%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AA%D9%83%D8%A7%D8%AB%D8%B1%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 89
+  },
+  {
+   "id": "r1446_90",
+   "section": "r1446",
+   "title": "سورة العصر",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 17,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/103%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B5%D8%B1%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 90
+  },
+  {
+   "id": "r1446_91",
+   "section": "r1446",
+   "title": "سورة الهمزة",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 40,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/104%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%87%D9%85%D8%B2%D8%A9%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 91
+  },
+  {
+   "id": "r1446_92",
+   "section": "r1446",
+   "title": "سورة الفيل",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 30,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/105%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%81%D9%8A%D9%84%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 92
+  },
+  {
+   "id": "r1446_93",
+   "section": "r1446",
+   "title": "سورة قريش",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 25,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/106%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%82%D8%B1%D9%8A%D8%B4%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 93
+  },
+  {
+   "id": "r1446_94",
+   "section": "r1446",
+   "title": "سورة الماعون",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 33,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/107%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%A7%D8%B9%D9%88%D9%86%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 94
+  },
+  {
+   "id": "r1446_95",
+   "section": "r1446",
+   "title": "سورة الكوثر",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 14,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/108%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%83%D9%88%D8%AB%D8%B1%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 95
+  },
+  {
+   "id": "r1446_96",
+   "section": "r1446",
+   "title": "سورة الكافرون",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 28,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/109%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%83%D8%A7%D9%81%D8%B1%D9%88%D9%86%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 96
+  },
+  {
+   "id": "r1446_97",
+   "section": "r1446",
+   "title": "سورة النصر",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 26,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/110%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 97
+  },
+  {
+   "id": "r1446_98",
+   "section": "r1446",
+   "title": "سورة المسد",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 26,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/111%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D8%AF%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 98
+  },
+  {
+   "id": "r1446_99",
+   "section": "r1446",
+   "title": "سورة الإخلاص",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 15,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/112%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A5%D8%AE%D9%84%D8%A7%D8%B5%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 99
+  },
+  {
+   "id": "r1446_100",
+   "section": "r1446",
+   "title": "سورة الفلق",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 25,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/113%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%81%D9%84%D9%82%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 100
+  },
+  {
+   "id": "r1446_101",
+   "section": "r1446",
+   "title": "سورة الناس",
+   "kind": "تهجد",
+   "take": 0,
+   "seconds": 31,
+   "url": "https://archive.org/download/islam-othman-ramadan-1446/114%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D8%A7%D8%B3%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201446.mp3",
+   "order": 101
+  }
+ ]
+}
