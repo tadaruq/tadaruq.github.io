@@ -1,7 +1,6 @@
 <!DOCTYPE html>
-<html lang="ar">
+<html lang="ar" dir="rtl">
 <head>
-  <meta name="robots" content="noindex">
   <!--
     If you are serving your web app in a path other than the root, change the
     href value below to reflect the base path you are serving from.
@@ -18,8 +17,9 @@
   <base href="/apps/abbada/">
 
   <meta charset="UTF-8">
+  <meta name="robots" content="noindex">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="A new Flutter project.">
+  <meta name="description" content="تطبيق غير رسمي للاستماع إلى تلاوات الشيخ محمد عبادة، من مصادرها الأصلية على الإنترنت.">
 
   <!--
     Uncomment the tag below to lay the app out underneath the parts of the
@@ -35,14 +35,16 @@
 
   <!-- iOS meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="abbada">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#F3F7FB">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0F1722">
+  <meta name="apple-mobile-web-app-title" content="عبادة">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="favicon.png"/>
 
-  <title>abbada</title>
+  <title>تلاوات الشيخ محمد عبادة</title>
   <link rel="manifest" href="manifest.json">
 </head>
 <body>
@@ -50,13 +52,13 @@
   /* بيانات المستخدم الجاية من اللينك القديم: تتكتب مرة واحدة، ومن غير ما تمسح حاجة موجودة */
   (function(){
     if(location.hash.indexOf('#m=')!==0)return;
-    var K={"flutter.fav":"L","flutter.last":"N","flutter.speed":"N","flutter.sibhaCount":"N","flutter.sibhaTotal":"N","flutter.dhikr":"N","flutter.acWifi":"B"};
+    var K={"speed":"N","sibhaCount":"N","sibhaTotal":"N","dhikr":"N","acWifi":"B"};
     function ok(t,r){if(typeof r!=='string'||r.length>300000)return false;var v=JSON.parse(r);
       return t==='J'||(t==='L'?Array.isArray(v)&&v.every(function(x){return typeof x==='string'}):t==='N'?typeof v==='number':t==='B'?typeof v==='boolean':typeof v==='string')}
     try{
       var d=JSON.parse(decodeURIComponent(location.hash.slice(3)));
       Object.keys(K).forEach(function(k){
-        try{if(Object.prototype.hasOwnProperty.call(d,k)&&ok(K[k],d[k])&&localStorage.getItem(k)===null)localStorage.setItem(k,d[k])}catch(e){}
+        try{var o='flutter.'+k,n='abbada.'+k;if(Object.prototype.hasOwnProperty.call(d,o)&&ok(K[k],d[o])&&localStorage.getItem(n)===null)localStorage.setItem(n,d[o])}catch(e){}
       });
     }catch(e){}
     history.replaceState(null,'',location.pathname+location.search);

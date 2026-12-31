@@ -1,11 +1,11 @@
 {
-    "name": "abbada",
-    "short_name": "abbada",
+    "name": "تلاوات الشيخ محمد عبادة",
+    "short_name": "عبادة",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#F3F7FB",
+    "theme_color": "#2F6FA8",
+    "description": "تطبيق غير رسمي للاستماع إلى تلاوات الشيخ محمد عبادة.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
