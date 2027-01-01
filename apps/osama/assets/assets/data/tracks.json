@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "sections": [
   {
    "id": "tazkiyah",
@@ -452,6 +452,666 @@
    ]
   },
   {
+   "id": "khutab",
+   "title": "خطب الجمعة",
+   "kind": "groups",
+   "tracks": [
+    {
+     "id": 2201,
+     "t": "خطبة الجمعة الثانية من رمضان 1423هـ",
+     "u": "https://archive.org/download/osama-abdelazim_qrtoba-audio-series-23/0002-lesson-169.mp3",
+     "d": 2983,
+     "g": "خطب رمضان 1423هـ"
+    },
+    {
+     "id": 2202,
+     "t": "خطبة الجمعة الثالثة من رمضان 1423هـ",
+     "u": "https://archive.org/download/osama-abdelazim_qrtoba-audio-series-23/0003-lesson-170.mp3",
+     "d": 2965,
+     "g": "خطب رمضان 1423هـ"
+    },
+    {
+     "id": 2203,
+     "t": "خطبة الجمعة الرابعة من رمضان 1423هـ",
+     "u": "https://archive.org/download/osama-abdelazim_qrtoba-audio-series-23/0004-lesson-171.mp3",
+     "d": 5298,
+     "g": "خطب رمضان 1423هـ"
+    },
+    {
+     "id": 2001,
+     "t": "خطبة الجمعة 07-10-2016م",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/001%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2007-10-2016%D9%85.mp3",
+     "d": 2259,
+     "g": "خطب الجمعة 2016م",
+     "date": "2016-10-07"
+    },
+    {
+     "id": 2002,
+     "t": "خطبة الجمعة 07-04-2017م - عن أحداث الغاز السام لسوريا",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/002%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2007-04-2017%D9%85.mp3",
+     "d": 2332,
+     "g": "خطب الجمعة 2017م",
+     "date": "2017-04-07"
+    },
+    {
+     "id": 2003,
+     "t": "خطبة الجمعة 10-11-2017م",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/003%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2010-11-2017%D9%85.mp3",
+     "d": 2488,
+     "g": "خطب الجمعة 2017م",
+     "date": "2017-11-10"
+    },
+    {
+     "id": 2004,
+     "t": "خطبة الجمعة 17-11-2017م",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/004%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2017-11-2017%D9%85.mp3",
+     "d": 2621,
+     "g": "خطب الجمعة 2017م",
+     "date": "2017-11-17"
+    },
+    {
+     "id": 2005,
+     "t": "خطبة الجمعة 26-01-2018م، الموافق: 9 جمادى الأولى 1439 هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/005%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2026-01-2018%D9%85.mp3",
+     "d": 2355,
+     "g": "خطب الجمعة 2018م",
+     "date": "2018-01-26"
+    },
+    {
+     "id": 2006,
+     "t": "خطبة الجمعة 09-02-2018م، الموافق: 23 جمادى الأولى 1439 هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/006%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2009-02-2018%D9%85.mp3",
+     "d": 2532,
+     "g": "خطب الجمعة 2018م",
+     "date": "2018-02-09"
+    },
+    {
+     "id": 2007,
+     "t": "خطبة الجمعة 23-02-2018م، الموافق: 7 جمادى الآخرة 1439هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/007%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2023-02-2018%D9%85.mp3",
+     "d": 2811,
+     "g": "خطب الجمعة 2018م",
+     "date": "2018-02-23"
+    },
+    {
+     "id": 2008,
+     "t": "خطبة الجمعة 02-03-2018م، الموافق: 14 جمادى الآخرة 1439هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/008%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2002-03-2018%D9%85.mp3",
+     "d": 2621,
+     "g": "خطب الجمعة 2018م",
+     "date": "2018-03-02"
+    },
+    {
+     "id": 2009,
+     "t": "خطبة الجمعة 16-03-2018م، الموافق: 28 جمادى الآخرة 1439هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/009%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2016-03-2018%D9%85.mp3",
+     "d": 2168,
+     "g": "خطب الجمعة 2018م",
+     "date": "2018-03-16"
+    },
+    {
+     "id": 2010,
+     "t": "خطبة الجمعة 06-04-2018م، الموافق: 19 رجب 1439هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/010%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2006-04-2018%D9%85.mp3",
+     "d": 2300,
+     "g": "خطب الجمعة 2018م",
+     "date": "2018-04-06"
+    },
+    {
+     "id": 2011,
+     "t": "خطبة الجمعة 20-04-2018م، الموافق: 4 شعبان 1439هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/011%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2020-04-2018%D9%85.mp3",
+     "d": 2763,
+     "g": "خطب الجمعة 2018م",
+     "date": "2018-04-20"
+    },
+    {
+     "id": 2012,
+     "t": "خطبة الجمعة 11-05-2018م، الموافق: 25 شعبان 1439هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/012%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2011-05-2018%D9%85.mp3",
+     "d": 2556,
+     "g": "خطب الجمعة 2018م",
+     "date": "2018-05-11"
+    },
+    {
+     "id": 2013,
+     "t": "خطبة الجمعة 18-05-2018م، الموافق: 2 رمضان 1439هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/013%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2018-05-2018%D9%85.mp3",
+     "d": 2698,
+     "g": "خطب الجمعة 2018م",
+     "date": "2018-05-18"
+    },
+    {
+     "id": 2014,
+     "t": "خطبة الجمعة 25-05-2018م، الموافق: 9 رمضان 1439هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/014%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2025-05-2018%D9%85.mp3",
+     "d": 2123,
+     "g": "خطب الجمعة 2018م",
+     "date": "2018-05-25"
+    },
+    {
+     "id": 2015,
+     "t": "خطبة الجمعة 01-06-2018م، الموافق: 16 رمضان 1439هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/015%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2001-06-2018%D9%85.mp3",
+     "d": 2083,
+     "g": "خطب الجمعة 2018م",
+     "date": "2018-06-01"
+    },
+    {
+     "id": 2016,
+     "t": "خطبة الجمعة 08-06-2018م، الموافق: 23 رمضان 1439هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/016%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2008-06-2018%D9%85.mp3",
+     "d": 2508,
+     "g": "خطب الجمعة 2018م",
+     "date": "2018-06-08"
+    },
+    {
+     "id": 2017,
+     "t": "خطبة الجمعة 22-06-2018م، الموافق: 8 شوال 1439هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/017%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2022-06-2018%D9%85.mp3",
+     "d": 2781,
+     "g": "خطب الجمعة 2018م",
+     "date": "2018-06-22"
+    },
+    {
+     "id": 2018,
+     "t": "خطبة الجمعة 29-06-2018م، الموافق: 15 شوال 1439هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/018%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2029-06-2018%D9%85.mp3",
+     "d": 2411,
+     "g": "خطب الجمعة 2018م",
+     "date": "2018-06-29"
+    },
+    {
+     "id": 2019,
+     "t": "خطبة الجمعة 06-07-2018م، الموافق: 22 شوال 1439هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/019%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2006-07-2018%D9%85.mp3",
+     "d": 1682,
+     "g": "خطب الجمعة 2018م",
+     "date": "2018-07-06"
+    },
+    {
+     "id": 2020,
+     "t": "خطبة الجمعة 13-07-2018م، الموافق: 29 شوال 1439هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/020%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2013-07-2018%D9%85.mp3",
+     "d": 2188,
+     "g": "خطب الجمعة 2018م",
+     "date": "2018-07-13"
+    },
+    {
+     "id": 2021,
+     "t": "خطبة الجمعة 21-09-2018م، الموافق: 11 محرم 1440هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/021%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2021-09-2018%D9%85.mp3",
+     "d": 2053,
+     "g": "خطب الجمعة 2018م",
+     "date": "2018-09-21"
+    },
+    {
+     "id": 2022,
+     "t": "خطبة الجمعة 05-10-2018م، الموافق: 25 محرم 1440هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/022%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2005-10-2018%D9%85.mp3",
+     "d": 2591,
+     "g": "خطب الجمعة 2018م",
+     "date": "2018-10-05"
+    },
+    {
+     "id": 2023,
+     "t": "خطبة الجمعة 12-10-2018م، الموافق: 3 صفر 1440هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/023%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2012-10-2018%D9%85.mp3",
+     "d": 2136,
+     "g": "خطب الجمعة 2018م",
+     "date": "2018-10-12"
+    },
+    {
+     "id": 2024,
+     "t": "خطبة الجمعة 19-10-2018م، الموافق: 10 صفر 1440هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/024%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2019-10-2018%D9%85.mp3",
+     "d": 2262,
+     "g": "خطب الجمعة 2018م",
+     "date": "2018-10-19"
+    },
+    {
+     "id": 2025,
+     "t": "خطبة الجمعة 26-10-2018م، الموافق: 17 صفر 1440هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/025%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2026-10-2018%D9%85.mp3",
+     "d": 2294,
+     "g": "خطب الجمعة 2018م",
+     "date": "2018-10-26"
+    },
+    {
+     "id": 2026,
+     "t": "خطبة الجمعة 23-11-2018م، الموافق: 15 ربيع الأول 1440هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/026%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2023-11-2018%D9%85.mp3",
+     "d": 2674,
+     "g": "خطب الجمعة 2018م",
+     "date": "2018-11-23"
+    },
+    {
+     "id": 2027,
+     "t": "خطبة الجمعة 07-12-2018م، الموافق: 29 ربيع الأول 1440هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/027%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2007-12-2018%D9%85.mp3",
+     "d": 2553,
+     "g": "خطب الجمعة 2018م",
+     "date": "2018-12-07"
+    },
+    {
+     "id": 2028,
+     "t": "خطبة الجمعة 14-12-2018م، الموافق: 7 ربيع الآخر 1440هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/028%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2014-12-2018%D9%85.mp3",
+     "d": 1945,
+     "g": "خطب الجمعة 2018م",
+     "date": "2018-12-14"
+    },
+    {
+     "id": 2029,
+     "t": "خطبة الجمعة 21-12-2018م، الموافق: 14 ربيع الآخر 1440هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/029%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2021-12-2018%D9%85.mp3",
+     "d": 2147,
+     "g": "خطب الجمعة 2018م",
+     "date": "2018-12-21"
+    },
+    {
+     "id": 2030,
+     "t": "خطبة الجمعة 11-01-2019م، الموافق: 5 جمادى الأولى 1440هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/030%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2011-01-2019%D9%85.mp3",
+     "d": 2205,
+     "g": "خطب الجمعة 2019م",
+     "date": "2019-01-11"
+    },
+    {
+     "id": 2031,
+     "t": "خطبة الجمعة 18-01-2019م، الموافق: 12 جمادى الأولى 1440هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/031%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2018-01-2019%D9%85.mp3",
+     "d": 2152,
+     "g": "خطب الجمعة 2019م",
+     "date": "2019-01-18"
+    },
+    {
+     "id": 2032,
+     "t": "خطبة الجمعة 01-02-2019م، الموافق: 26 جمادى الأولى 1440هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/032%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2001-02-2019%D9%85.mp3",
+     "d": 2136,
+     "g": "خطب الجمعة 2019م",
+     "date": "2019-02-01"
+    },
+    {
+     "id": 2033,
+     "t": "خطبة الجمعة 15-02-2019م، الموافق: 10 جمادى الآخرة 1440هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/033%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2015-02-2019%D9%85.mp3",
+     "d": 2023,
+     "g": "خطب الجمعة 2019م",
+     "date": "2019-02-15"
+    },
+    {
+     "id": 2034,
+     "t": "خطبة الجمعة 01-03-2019م، الموافق: 24 جمادى الآخرة 1440هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/034%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2001-03-2019%D9%85.mp3",
+     "d": 2425,
+     "g": "خطب الجمعة 2019م",
+     "date": "2019-03-01"
+    },
+    {
+     "id": 2035,
+     "t": "خطبة الجمعة 15-03-2019م، الموافق: 7 رجب 1440هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/035%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2015-03-2019%D9%85.mp3",
+     "d": 1809,
+     "g": "خطب الجمعة 2019م",
+     "date": "2019-03-15"
+    },
+    {
+     "id": 2036,
+     "t": "خطبة الجمعة 22-03-2019م، الموافق: 15 رجب 1440هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/036%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2022-03-2019%D9%85.mp3",
+     "d": 2759,
+     "g": "خطب الجمعة 2019م",
+     "date": "2019-03-22"
+    },
+    {
+     "id": 2037,
+     "t": "خطبة الجمعة 29-03-2019م، الموافق: 22 رجب 1440هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/037%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2029-03-2019%D9%85.mp3",
+     "d": 2388,
+     "g": "خطب الجمعة 2019م",
+     "date": "2019-03-29"
+    },
+    {
+     "id": 2038,
+     "t": "خطبة الجمعة 05-04-2019م، الموافق: 29 رجب 1440هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/038%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2005-04-2019%D9%85.mp3",
+     "d": 2464,
+     "g": "خطب الجمعة 2019م",
+     "date": "2019-04-05"
+    },
+    {
+     "id": 2039,
+     "t": "خطبة الجمعة 03-05-2019م، الموافق: 27 شعبان 1440هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/039%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2003-05-2019%D9%85.mp3",
+     "d": 2971,
+     "g": "خطب الجمعة 2019م",
+     "date": "2019-05-03"
+    },
+    {
+     "id": 2040,
+     "t": "خطبة الجمعة 31-05-2019م، الموافق: 26 رمضان 1440هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/040%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2031-05-2019%D9%85.mp3",
+     "d": 2885,
+     "g": "خطب الجمعة 2019م",
+     "date": "2019-05-31"
+    },
+    {
+     "id": 2041,
+     "t": "خطبة الجمعة 26-07-2019م، الموافق: 24 ذى القعدة 1440هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/041%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2026-07-2019%D9%85.mp3",
+     "d": 2224,
+     "g": "خطب الجمعة 2019م",
+     "date": "2019-07-26"
+    },
+    {
+     "id": 2042,
+     "t": "خطبة الجمعة 02-08-2019م، الموافق: غرة ذى الحجة 1440هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/042%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2002-08-2019%D9%85.mp3",
+     "d": 2284,
+     "g": "خطب الجمعة 2019م",
+     "date": "2019-08-02"
+    },
+    {
+     "id": 2043,
+     "t": "خطبة الجمعة 27-09-2019م، الموافق: 28 محرم 1441هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/043%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2027-09-2019%D9%85.mp3",
+     "d": 2343,
+     "g": "خطب الجمعة 2019م",
+     "date": "2019-09-27"
+    },
+    {
+     "id": 2044,
+     "t": "خطبة الجمعة 04-10-2019م، الموافق: 5 صفر 1441هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/044%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2004-10-2019%D9%85.mp3",
+     "d": 2513,
+     "g": "خطب الجمعة 2019م",
+     "date": "2019-10-04"
+    },
+    {
+     "id": 2045,
+     "t": "خطبة الجمعة 18-10-2019م، الموافق: 19 صفر 1441هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/045%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2018-10-2019%D9%85.mp3",
+     "d": 2481,
+     "g": "خطب الجمعة 2019م",
+     "date": "2019-10-18"
+    },
+    {
+     "id": 2046,
+     "t": "خطبة الجمعة 01-11-2019م، الموافق: 4 ربيع الأول 1441هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/046%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2001-11-2019%D9%85.mp3",
+     "d": 2478,
+     "g": "خطب الجمعة 2019م",
+     "date": "2019-11-01"
+    },
+    {
+     "id": 2047,
+     "t": "خطبة الجمعة 15-11-2019م، الموافق: 18 ربيع الأول 1441هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/047%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2015-11-2019%D9%85.mp3",
+     "d": 2738,
+     "g": "خطب الجمعة 2019م",
+     "date": "2019-11-15"
+    },
+    {
+     "id": 2048,
+     "t": "خطبة الجمعة 22-11-2019م، الموافق: 25 ربيع الأول 1441هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/048%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2022-11-2019%D9%85.mp3",
+     "d": 2039,
+     "g": "خطب الجمعة 2019م",
+     "date": "2019-11-22"
+    },
+    {
+     "id": 2049,
+     "t": "خطبة الجمعة 29-11-2019م، الموافق: 2 ربيع الآخر 1441هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/049%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2029-11-2019%D9%85.mp3",
+     "d": 2947,
+     "g": "خطب الجمعة 2019م",
+     "date": "2019-11-29"
+    },
+    {
+     "id": 2050,
+     "t": "خطبة الجمعة 13-12-2019م، الموافق: 16 ربيع الآخر 1441هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/050%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2013-12-2019%D9%85.mp3",
+     "d": 2456,
+     "g": "خطب الجمعة 2019م",
+     "date": "2019-12-13"
+    },
+    {
+     "id": 2051,
+     "t": "خطبة الجمعة 20-12-2019م، الموافق: 23 ربيع الآخر 1441هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/051%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2020-12-2019%D9%85.mp3",
+     "d": 2539,
+     "g": "خطب الجمعة 2019م",
+     "date": "2019-12-20"
+    },
+    {
+     "id": 2052,
+     "t": "خطبة الجمعة 03-01-2020م، الموافق: 8 جمادى الأولى 1441هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/052%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2003-01-2020%D9%85.mp3",
+     "d": 2676,
+     "g": "خطب الجمعة 2020م",
+     "date": "2020-01-03"
+    },
+    {
+     "id": 2053,
+     "t": "خطبة الجمعة 10-01-2020م، الموافق: 15 جمادى الأولى 1441هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/053%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2010-01-2020%D9%85.mp3",
+     "d": 2352,
+     "g": "خطب الجمعة 2020م",
+     "date": "2020-01-10"
+    },
+    {
+     "id": 2054,
+     "t": "خطبة الجمعة 24-01-2020م، الموافق: 29 جمادى الأولى 1441هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/054%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2024-01-2020%D9%85.mp3",
+     "d": 2127,
+     "g": "خطب الجمعة 2020م",
+     "date": "2020-01-24"
+    },
+    {
+     "id": 2055,
+     "t": "خطبة الجمعة 07-02-2020م، الموافق: 13 جمادى الآخرة 1441هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/055%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2007-02-2020%D9%85.mp3",
+     "d": 1745,
+     "g": "خطب الجمعة 2020م",
+     "date": "2020-02-07"
+    },
+    {
+     "id": 2056,
+     "t": "خطبة الجمعة 14-02-2020م، الموافق: 20 جمادى الآخرة 1441هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/056%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2014-02-2020%D9%85.mp3",
+     "d": 2980,
+     "g": "خطب الجمعة 2020م",
+     "date": "2020-02-14"
+    },
+    {
+     "id": 2057,
+     "t": "خطبة الجمعة 21-02-2020م، الموافق: 27 جمادى الآخرة 1441هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/057%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2021-02-2020%D9%85.mp3",
+     "d": 2660,
+     "g": "خطب الجمعة 2020م",
+     "date": "2020-02-21"
+    },
+    {
+     "id": 2058,
+     "t": "خطبة الجمعة 28-02-2020م، الموافق: 4 رجب 1441هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/058%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2028-02-2020%D9%85.mp3",
+     "d": 2876,
+     "g": "خطب الجمعة 2020م",
+     "date": "2020-02-28"
+    },
+    {
+     "id": 2059,
+     "t": "خطبة الجمعة 06-03-2020م، الموافق: 11رجب 1441هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/059%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2006-03-2020%D9%85.mp3",
+     "d": 2558,
+     "g": "خطب الجمعة 2020م",
+     "date": "2020-03-06"
+    },
+    {
+     "id": 2060,
+     "t": "خطبة الجمعة 21-08-2020م، الموافق: 2 محرم 1442هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/060%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2021-08-2020%D9%85.mp3",
+     "d": 2617,
+     "g": "خطب الجمعة 2020م",
+     "date": "2020-08-21"
+    },
+    {
+     "id": 2061,
+     "t": "خطبة الجمعة 02-10-2020م، الموافق: 15 صفر 1442هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/061%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2002-10-2020%D9%85.mp3",
+     "d": 1432,
+     "g": "خطب الجمعة 2020م",
+     "date": "2020-10-02"
+    },
+    {
+     "id": 2062,
+     "t": "تجدد البلاء تكرار للاستدعاء، خطبة الجمعة 01-01-2021م",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/062%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2001-01-2021%D9%85.mp3",
+     "d": 1830,
+     "g": "خطب الجمعة 2021م",
+     "date": "2021-01-01"
+    },
+    {
+     "id": 2063,
+     "t": "خطبة الجمعة 26-02-2021م، الموافق: 14 رجب 1442هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/063%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2026-02-2021%D9%85.mp3",
+     "d": 1650,
+     "g": "خطب الجمعة 2021م",
+     "date": "2021-02-26"
+    },
+    {
+     "id": 2064,
+     "t": "خطبة الجمعة 19-11-2021م، الموافق: 14 ربيع الآخر 1443هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/064%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2019-11-2021%D9%85.mp3",
+     "d": 1351,
+     "g": "خطب الجمعة 2021م",
+     "date": "2021-11-19"
+    },
+    {
+     "id": 2065,
+     "t": "خطبة الجمعة 10-12-2021م، الموافق: 6 جمادى أول 1443هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/065%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2010-12-2021%D9%85.mp3",
+     "d": 1840,
+     "g": "خطب الجمعة 2021م",
+     "date": "2021-12-10"
+    },
+    {
+     "id": 2066,
+     "t": "خطبة الجمعة 17-12-2021م، الموافق: 13 جمادى الأولى 1443هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/066%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2017-12-2021%D9%85.mp3",
+     "d": 2053,
+     "g": "خطب الجمعة 2021م",
+     "date": "2021-12-17"
+    },
+    {
+     "id": 2067,
+     "t": "خطبة الجمعة 24-12-2021م، الموافق: 20 جمادى الأولى 1443هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/067%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2024-12-2021%D9%85.mp3",
+     "d": 2059,
+     "g": "خطب الجمعة 2021م",
+     "date": "2021-12-24"
+    },
+    {
+     "id": 2068,
+     "t": "خطبة الجمعة 04-02-2022م، الموافق: 3 رجب 1443هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/068%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2004-02-2022%D9%85.mp3",
+     "d": 1974,
+     "g": "خطب الجمعة 2022م",
+     "date": "2022-02-04"
+    },
+    {
+     "id": 2069,
+     "t": "خطبة الجمعة 11-02-2022م، الموافق: 10 رجب 1443هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/069%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2011-02-2022%D9%85.mp3",
+     "d": 2118,
+     "g": "خطب الجمعة 2022م",
+     "date": "2022-02-11"
+    },
+    {
+     "id": 2070,
+     "t": "خطبة الجمعة 25-02-2022م، الموافق: 24 رجب 1443هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/070%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2025-02-2022%D9%85.mp3",
+     "d": 1317,
+     "g": "خطب الجمعة 2022م",
+     "date": "2022-02-25"
+    },
+    {
+     "id": 2071,
+     "t": "خطبة الجمعة 04-03-2022م، الموافق: 1 شعبان 1443هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/071%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2004-03-2022%D9%85.mp3",
+     "d": 2133,
+     "g": "خطب الجمعة 2022م",
+     "date": "2022-03-04"
+    },
+    {
+     "id": 2072,
+     "t": "خطبة الجمعة 11-03-2022م، الموافق: 8 شعبان 1443هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/072%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2011-03-2022%D9%85.mp3",
+     "d": 3114,
+     "g": "خطب الجمعة 2022م",
+     "date": "2022-03-11"
+    },
+    {
+     "id": 2073,
+     "t": "خطبة الجمعة 15-04-2022م، الموافق: 14 رمضان 1443هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/073%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2015-04-2022%D9%85.mp3",
+     "d": 2011,
+     "g": "خطب الجمعة 2022م",
+     "date": "2022-04-15"
+    },
+    {
+     "id": 2074,
+     "t": "خطبة الجمعة 20-05-2022م، الموافق: 19 شوال 1443هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/074%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2020-05-2022%D9%85.mp3",
+     "d": 1721,
+     "g": "خطب الجمعة 2022م",
+     "date": "2022-05-20"
+    },
+    {
+     "id": 2075,
+     "t": "خطبة الجمعة 27-05-2022م، الموافق: 26 شوال 1443هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/075%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2027-05-2022%D9%85.mp3",
+     "d": 2382,
+     "g": "خطب الجمعة 2022م",
+     "date": "2022-05-27"
+    },
+    {
+     "id": 2076,
+     "t": "خطبة الجمعة 03-06-2022م، الموافق: 4 ذو القعدة 1443هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/076%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2003-06-2022%D9%85.mp3",
+     "d": 2041,
+     "g": "خطب الجمعة 2022م",
+     "date": "2022-06-03"
+    },
+    {
+     "id": 2077,
+     "t": "خطبة الجمعة 10-06-2022م، الموافق: 11 ذو القعدة 1443هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/077%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2010-06-2022%D9%85.mp3",
+     "d": 2947,
+     "g": "خطب الجمعة 2022م",
+     "date": "2022-06-10"
+    },
+    {
+     "id": 2078,
+     "t": "خطبة الجمعة 01-07-2022م، الموافق: 2 ذو الحجة 1443هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/078%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2001-07-2022%D9%85.mp3",
+     "d": 2603,
+     "g": "خطب الجمعة 2022م",
+     "date": "2022-07-01"
+    },
+    {
+     "id": 2079,
+     "t": "خطبة الجمعة 26-08-2022م، الموافق: 28 محرم 1444هـ",
+     "u": "https://archive.org/download/osama-abdelazim-khutab-jumaa/079%20-%20%D8%AE%D8%B7%D8%A8%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%2026-08-2022%D9%85.mp3",
+     "d": 1974,
+     "g": "خطب الجمعة 2022م",
+     "date": "2022-08-26"
+    }
+   ]
+  },
+  {
    "id": "misc",
    "title": "دروس ومحاضرات متفرقة",
    "kind": "groups",
@@ -787,6 +1447,125 @@
      "u": "https://archive.org/download/osama-abdelazim-mav2allgkmqc/037%20-%20%D9%8A%D8%B5%D9%81%20%D8%AF%D8%A7%D8%A1%20%D9%88%D8%AF%D9%88%D8%A7%D8%A1%20%D9%87%D8%B0%D9%87%20%D8%A7%D9%84%D8%A3%D9%85%D9%87%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D8%A3%D8%B3%D8%A7%D9%85%D8%A9%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%B9%D8%B8%D9%8A%D9%85%20%D8%B1%D8%AD%D9%85%D9%87%20%D8%A7%D9%84%D9%84%D9%87.m4a",
      "d": 236,
      "g": "مقاطع مختارة"
+    },
+    {
+     "id": 2301,
+     "t": "ليلة النصف من شعبان",
+     "u": "https://archive.org/download/osama-abdelazim_qrtoba-audio-scholar-11-misc/audio-000469.mp3",
+     "d": 3566,
+     "g": "دروس منفردة"
+    },
+    {
+     "id": 2302,
+     "t": "لقاء مفتوح من دولة الكويت",
+     "u": "https://archive.org/download/osama-abdelazim_qrtoba-audio-scholar-11-misc/audio-000470.mp3",
+     "d": 2643,
+     "g": "دروس منفردة"
+    },
+    {
+     "id": 2303,
+     "t": "الزلزال وعتاب الرب",
+     "u": "https://archive.org/download/osama-abdelazim_qrtoba-audio-scholar-11-misc/audio-000474.mp3",
+     "d": 2217,
+     "g": "دروس منفردة"
+    },
+    {
+     "id": 2304,
+     "t": "هل نستحق نصر الله؟",
+     "u": "https://archive.org/download/osama-abdelazim_qrtoba-audio-scholar-11-misc/audio-000475.mp3",
+     "d": 1861,
+     "g": "دروس منفردة"
+    },
+    {
+     "id": 2305,
+     "t": "طريق الزهد",
+     "u": "https://archive.org/download/osama-abdelazim_qrtoba-audio-scholar-11-misc/audio-000482.mp3",
+     "d": 1943,
+     "g": "دروس منفردة"
+    },
+    {
+     "id": 2306,
+     "t": "فتاوى",
+     "u": "https://archive.org/download/osama-abdelazim_qrtoba-audio-scholar-11-misc/audio-000483.mp3",
+     "d": 1905,
+     "g": "دروس منفردة"
+    },
+    {
+     "id": 2307,
+     "t": "مشاهد الانتفاع بأذى الناس",
+     "u": "https://archive.org/download/osama-abdelazim_qrtoba-audio-scholar-11-misc/audio-000484.mp3",
+     "d": 3223,
+     "g": "دروس منفردة"
+    },
+    {
+     "id": 2308,
+     "t": "الوصول للمطلب الأعلى",
+     "u": "https://archive.org/download/osama-abdelazim_qrtoba-audio-scholar-11-misc/audio-000485.mp3",
+     "d": 1868,
+     "g": "دروس منفردة"
+    },
+    {
+     "id": 2309,
+     "t": "الموت",
+     "u": "https://archive.org/download/osama-abdelazim_qrtoba-audio-scholar-11-misc/audio-000486.mp3",
+     "d": 3703,
+     "g": "دروس منفردة"
+    },
+    {
+     "id": 2310,
+     "t": "مشاهد علاج أذى الخلق - الجزء الأول",
+     "u": "https://archive.org/download/osama-abdelazim_qrtoba-audio-series-19/0001-lesson-153.mp3",
+     "d": 3109,
+     "g": "مشاهد علاج أذى الخلق"
+    },
+    {
+     "id": 2311,
+     "t": "مشاهد علاج أذى الخلق - الجزء الثاني",
+     "u": "https://archive.org/download/osama-abdelazim_qrtoba-audio-series-19/0002-lesson-154.mp3",
+     "d": 3006,
+     "g": "مشاهد علاج أذى الخلق"
+    },
+    {
+     "id": 2312,
+     "t": "من معجزات النبي ﷺ - نبوته شجاعته وبركته وإخباره بالغيب",
+     "u": "https://archive.org/download/osama-abdelazim_qrtoba-audio-series-24/0001-lesson-172.mp3",
+     "d": 1484,
+     "g": "من معجزات النبي ﷺ"
+    },
+    {
+     "id": 2313,
+     "t": "من معجزات النبي ﷺ - إخباره بالغيب صلى الله عليه وسلم",
+     "u": "https://archive.org/download/osama-abdelazim_qrtoba-audio-series-24/0002-lesson-173.mp3",
+     "d": 1496,
+     "g": "من معجزات النبي ﷺ"
+    },
+    {
+     "id": 2314,
+     "t": "من معجزات النبي ﷺ - الجزء الثالث",
+     "u": "https://archive.org/download/osama-abdelazim_qrtoba-audio-series-24/0003-lesson-174.mp3",
+     "d": 2367,
+     "g": "من معجزات النبي ﷺ"
+    },
+    {
+     "id": 2315,
+     "t": "من معجزات النبي ﷺ - الجزء الرابع",
+     "u": "https://archive.org/download/osama-abdelazim_qrtoba-audio-series-24/0004-lesson-175.mp3",
+     "d": 1961,
+     "g": "من معجزات النبي ﷺ"
+    },
+    {
+     "id": 2316,
+     "t": "من معجزات النبي ﷺ - الجزء الخامس",
+     "u": "https://archive.org/download/osama-abdelazim_qrtoba-audio-series-24/0005-lesson-176.mp3",
+     "d": 1849,
+     "g": "من معجزات النبي ﷺ"
+    },
+    {
+     "id": 2317,
+     "t": "من معجزات النبي ﷺ - الجزء السادس",
+     "u": "https://archive.org/download/osama-abdelazim_qrtoba-audio-series-24/0006-lesson-177.mp3",
+     "d": 1448,
+     "g": "من معجزات النبي ﷺ"
     }
    ]
   },
