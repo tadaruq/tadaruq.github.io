@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "sections": [
   {
    "id": "mushaf",
@@ -28,8 +28,8 @@
   {
    "id": "r1445",
    "title": "رمضان ١٤٤٥",
-   "meta": "٥٩ تلاوة · قيام وتهجد",
-   "planned": 59,
+   "meta": "٦١ تلاوة · قيام وتهجد",
+   "planned": 61,
    "soon": false,
    "image": "https://tadaruq.github.io/apps/islamothman/images/ramadan1445.png"
   },
@@ -2934,6 +2934,16 @@
    "order": 9
   },
   {
+   "id": "r1445_60",
+   "section": "r1445",
+   "title": "ما تيسر من سورة المائدة",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 1718,
+   "url": "https://archive.org/download/islam-othman-ramadan-1445/005%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D8%AF%D8%A9%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
+   "order": 10
+  },
+  {
    "id": "r1445_10",
    "section": "r1445",
    "title": "ما تيسر من سورة المائدة",
@@ -2941,7 +2951,7 @@
    "take": 0,
    "seconds": 911,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/005%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D8%AF%D8%A9%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 10
+   "order": 11
   },
   {
    "id": "r1445_11",
@@ -2951,7 +2961,7 @@
    "take": 0,
    "seconds": 1799,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/006%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D9%86%D8%B9%D8%A7%D9%85%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 11
+   "order": 12
   },
   {
    "id": "r1445_12",
@@ -2961,7 +2971,7 @@
    "take": 0,
    "seconds": 1234,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/006%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D9%86%D8%B9%D8%A7%D9%85%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 12
+   "order": 13
   },
   {
    "id": "r1445_13",
@@ -2971,7 +2981,17 @@
    "take": 0,
    "seconds": 1944,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/007%20-%20%D8%A3%D9%88%D8%A7%D8%A6%D9%84%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B9%D8%B1%D8%A7%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 13
+   "order": 14
+  },
+  {
+   "id": "r1445_61",
+   "section": "r1445",
+   "title": "أواخر سورة الأعراف",
+   "kind": "قيام",
+   "take": 0,
+   "seconds": 688,
+   "url": "https://archive.org/download/islam-othman-ramadan-1445/007%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B9%D8%B1%D8%A7%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
+   "order": 15
   },
   {
    "id": "r1445_14",
@@ -2981,7 +3001,7 @@
    "take": 0,
    "seconds": 685,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/007%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B9%D8%B1%D8%A7%D9%81%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 14
+   "order": 16
   },
   {
    "id": "r1445_15",
@@ -2991,7 +3011,7 @@
    "take": 0,
    "seconds": 864,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/008%20-%20%D8%A3%D9%88%D8%A7%D8%A6%D9%84%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D9%86%D9%81%D8%A7%D9%84%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 15
+   "order": 17
   },
   {
    "id": "r1445_16",
@@ -3001,7 +3021,7 @@
    "take": 0,
    "seconds": 1620,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/009%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AA%D9%88%D8%A8%D8%A9%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 16
+   "order": 18
   },
   {
    "id": "r1445_17",
@@ -3011,7 +3031,7 @@
    "take": 0,
    "seconds": 964,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/009%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AA%D9%88%D8%A8%D8%A9%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 17
+   "order": 19
   },
   {
    "id": "r1445_18",
@@ -3021,7 +3041,7 @@
    "take": 0,
    "seconds": 1716,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/010%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%8A%D9%88%D9%86%D8%B3%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 18
+   "order": 20
   },
   {
    "id": "r1445_19",
@@ -3031,7 +3051,7 @@
    "take": 0,
    "seconds": 1094,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/011%20-%20%D8%A3%D9%88%D8%A7%D8%A6%D9%84%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%87%D9%88%D8%AF%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 19
+   "order": 21
   },
   {
    "id": "r1445_20",
@@ -3041,7 +3061,7 @@
    "take": 0,
    "seconds": 754,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/011%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%87%D9%88%D8%AF%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 20
+   "order": 22
   },
   {
    "id": "r1445_21",
@@ -3051,7 +3071,7 @@
    "take": 0,
    "seconds": 776,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/011%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%87%D9%88%D8%AF%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 21
+   "order": 23
   },
   {
    "id": "r1445_22",
@@ -3061,7 +3081,7 @@
    "take": 0,
    "seconds": 1193,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/012%20-%20%D8%A3%D9%88%D8%A7%D8%A6%D9%84%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%8A%D9%88%D8%B3%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 22
+   "order": 24
   },
   {
    "id": "r1445_23",
@@ -3071,7 +3091,7 @@
    "take": 0,
    "seconds": 570,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/013%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B1%D8%B9%D8%AF%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 23
+   "order": 25
   },
   {
    "id": "r1445_24",
@@ -3081,7 +3101,7 @@
    "take": 0,
    "seconds": 1095,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/014%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 24
+   "order": 26
   },
   {
    "id": "r1445_25",
@@ -3091,7 +3111,7 @@
    "take": 0,
    "seconds": 1589,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/016%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D8%AD%D9%84%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 25
+   "order": 27
   },
   {
    "id": "r1445_26",
@@ -3101,7 +3121,7 @@
    "take": 0,
    "seconds": 195,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/017%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A1%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 26
+   "order": 28
   },
   {
    "id": "r1445_27",
@@ -3111,7 +3131,7 @@
    "take": 0,
    "seconds": 1611,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/018%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%83%D9%87%D9%81%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 27
+   "order": 29
   },
   {
    "id": "r1445_28",
@@ -3121,7 +3141,7 @@
    "take": 0,
    "seconds": 1687,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/020%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%B7%D9%87%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 28
+   "order": 30
   },
   {
    "id": "r1445_29",
@@ -3131,7 +3151,7 @@
    "take": 0,
    "seconds": 1690,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/022%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AD%D8%AC%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 29
+   "order": 31
   },
   {
    "id": "r1445_30",
@@ -3141,7 +3161,7 @@
    "take": 0,
    "seconds": 1422,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/024%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D9%88%D8%B1%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 30
+   "order": 32
   },
   {
    "id": "r1445_31",
@@ -3151,7 +3171,7 @@
    "take": 0,
    "seconds": 362,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/025%20-%20%D8%A3%D9%88%D8%A7%D8%A6%D9%84%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D9%82%D8%A7%D9%86%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 31
+   "order": 33
   },
   {
    "id": "r1445_32",
@@ -3161,7 +3181,7 @@
    "take": 0,
    "seconds": 853,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/026%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D8%A7%D8%A1%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 32
+   "order": 34
   },
   {
    "id": "r1445_33",
@@ -3171,7 +3191,7 @@
    "take": 0,
    "seconds": 927,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/027%20-%20%D8%A3%D9%88%D8%A7%D8%A6%D9%84%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D9%85%D9%84%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 33
+   "order": 35
   },
   {
    "id": "r1445_34",
@@ -3181,7 +3201,7 @@
    "take": 0,
    "seconds": 751,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/028%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%82%D8%B5%D8%B5%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 34
+   "order": 36
   },
   {
    "id": "r1445_35",
@@ -3191,7 +3211,7 @@
    "take": 0,
    "seconds": 841,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/029%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B9%D9%86%D9%83%D8%A8%D9%88%D8%AA%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 35
+   "order": 37
   },
   {
    "id": "r1445_36",
@@ -3201,7 +3221,7 @@
    "take": 0,
    "seconds": 603,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/033%20-%20%D8%A3%D9%88%D8%A7%D8%A6%D9%84%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D8%AD%D8%B2%D8%A7%D8%A8%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 36
+   "order": 38
   },
   {
    "id": "r1445_37",
@@ -3211,7 +3231,7 @@
    "take": 0,
    "seconds": 327,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/036%20-%20%D8%A3%D9%88%D8%A7%D8%A6%D9%84%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%8A%D8%B3%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 37
+   "order": 39
   },
   {
    "id": "r1445_38",
@@ -3221,7 +3241,7 @@
    "take": 0,
    "seconds": 539,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/037%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B5%D8%A7%D9%81%D8%A7%D8%AA%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 38
+   "order": 40
   },
   {
    "id": "r1445_39",
@@ -3231,7 +3251,7 @@
    "take": 0,
    "seconds": 344,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/038%20-%20%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%B5%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 39
+   "order": 41
   },
   {
    "id": "r1445_40",
@@ -3241,7 +3261,7 @@
    "take": 0,
    "seconds": 1572,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/039%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B2%D9%85%D8%B1%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 40
+   "order": 42
   },
   {
    "id": "r1445_41",
@@ -3251,7 +3271,7 @@
    "take": 0,
    "seconds": 364,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/044%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AF%D8%AE%D8%A7%D9%86%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 41
+   "order": 43
   },
   {
    "id": "r1445_42",
@@ -3261,7 +3281,7 @@
    "take": 0,
    "seconds": 726,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/045%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D8%A7%D8%AB%D9%8A%D8%A9%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 42
+   "order": 44
   },
   {
    "id": "r1445_43",
@@ -3271,7 +3291,7 @@
    "take": 0,
    "seconds": 519,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/050%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%82%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 43
+   "order": 45
   },
   {
    "id": "r1445_44",
@@ -3281,7 +3301,7 @@
    "take": 0,
    "seconds": 284,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/051%20-%20%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B0%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 44
+   "order": 46
   },
   {
    "id": "r1445_45",
@@ -3291,7 +3311,7 @@
    "take": 0,
    "seconds": 616,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/055%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 45
+   "order": 47
   },
   {
    "id": "r1445_46",
@@ -3301,7 +3321,7 @@
    "take": 0,
    "seconds": 796,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/057%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 46
+   "order": 48
   },
   {
    "id": "r1445_47",
@@ -3311,7 +3331,7 @@
    "take": 0,
    "seconds": 383,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/065%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D9%82%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 47
+   "order": 49
   },
   {
    "id": "r1445_48",
@@ -3321,7 +3341,7 @@
    "take": 0,
    "seconds": 340,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/066%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D9%85%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 48
+   "order": 50
   },
   {
    "id": "r1445_49",
@@ -3331,7 +3351,7 @@
    "take": 0,
    "seconds": 341,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/074%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D8%AB%D8%B1%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 49
+   "order": 51
   },
   {
    "id": "r1445_50",
@@ -3341,7 +3361,7 @@
    "take": 0,
    "seconds": 224,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/075%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D9%85%D8%A9%20-%20%D9%82%D9%8A%D8%A7%D9%85%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 50
+   "order": 52
   },
   {
    "id": "r1445_51",
@@ -3351,7 +3371,7 @@
    "take": 0,
    "seconds": 275,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/078%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D8%A8%D8%A3%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 51
+   "order": 53
   },
   {
    "id": "r1445_52",
@@ -3361,7 +3381,7 @@
    "take": 0,
    "seconds": 261,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/079%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D8%A7%D8%B2%D8%B9%D8%A7%D8%AA%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 52
+   "order": 54
   },
   {
    "id": "r1445_53",
@@ -3371,7 +3391,7 @@
    "take": 0,
    "seconds": 214,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/080%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%B9%D8%A8%D8%B3%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 53
+   "order": 55
   },
   {
    "id": "r1445_54",
@@ -3381,7 +3401,7 @@
    "take": 0,
    "seconds": 152,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/081%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AA%D9%83%D9%88%D9%8A%D8%B1%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 54
+   "order": 56
   },
   {
    "id": "r1445_55",
@@ -3391,7 +3411,7 @@
    "take": 0,
    "seconds": 115,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/082%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A7%D9%86%D9%81%D8%B7%D8%A7%D8%B1%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 55
+   "order": 57
   },
   {
    "id": "r1445_56",
@@ -3401,7 +3421,7 @@
    "take": 0,
    "seconds": 255,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/083%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%B7%D9%81%D9%81%D9%8A%D9%86%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 56
+   "order": 58
   },
   {
    "id": "r1445_57",
@@ -3411,7 +3431,7 @@
    "take": 0,
    "seconds": 157,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/084%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A7%D9%86%D8%B4%D9%82%D8%A7%D9%82%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 57
+   "order": 59
   },
   {
    "id": "r1445_58",
@@ -3421,7 +3441,7 @@
    "take": 0,
    "seconds": 156,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/085%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D8%AC%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 58
+   "order": 60
   },
   {
    "id": "r1445_59",
@@ -3431,7 +3451,7 @@
    "take": 0,
    "seconds": 96,
    "url": "https://archive.org/download/islam-othman-ramadan-1445/086%20-%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B7%D8%A7%D8%B1%D9%82%20-%20%D8%AA%D9%87%D8%AC%D8%AF%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201445.mp3",
-   "order": 59
+   "order": 61
   },
   {
    "id": "r1444_1",
